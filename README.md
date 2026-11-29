@@ -1,3 +1,9 @@
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Online-brightgreen?style=for-the-badge&logo=streamlit)](https://folioforge-studio-lt2h2nhi7aasmcqyhehfst.streamlit.app/)
+
+[![Streamlit](https://img.shields.io/badge/Built%20with-Streamlit-red?style=for-the-badge&logo=streamlit)](https://streamlit.io/)
+
+
+
 FolioForge
 
 Give the factory a brief and a document directory. It compiles an evidence-backed agent, freezes a generated test set, measures the result, and tries targeted repairs. The deliverable is a portable "agent.json" plus the evidence for trusting or rejecting it. Start with "DESIGN.md" for the rationale.
