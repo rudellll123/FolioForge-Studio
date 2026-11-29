@@ -1,135 +1,620 @@
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-Online-brightgreen?style=for-the-badge&logo=streamlit)](https://folioforge-studio-lt2h2nhi7aasmcqyhehfst.streamlit.app/)
+# FolioForge
 
-[![Streamlit](https://img.shields.io/badge/Built%20with-Streamlit-red?style=for-the-badge&logo=streamlit)](https://streamlit.io/)
+<p align="center">
+  <strong>Evidence-Grounded AI Agent Engineering & Evaluation Studio</strong>
+</p>
 
+<p align="center">
+  <a href="https://folioforge-studio-lt2h2nhi7aasmcqyhehfst.streamlit.app/">
+    <img src="https://img.shields.io/badge/Studio-Live%20Demo-2E8B57?style=for-the-badge&logo=streamlit&logoColor=white" alt="Live Studio"/>
+  </a>
+  <a href="https://github.com/rudellll123/FolioForge-Studio">
+    <img src="https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
+  <img src="https://img.shields.io/badge/Python-3.10%2B-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/Interface-Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit"/>
+  <img src="https://img.shields.io/badge/LLM-Ollama%20Local-111827?style=for-the-badge" alt="Local LLM"/>
+</p>
 
+<p align="center">
+  <em>From source documents to evaluated, evidence-backed agents — with measurable quality, bounded optimization and inspectable artifacts.</em>
+</p>
 
-FolioForge
+---
 
-Give the factory a brief and a document directory. It compiles an evidence-backed agent, freezes a generated test set, measures the result, and tries targeted repairs. The deliverable is a portable "agent.json" plus the evidence for trusting or rejecting it. Start with "DESIGN.md" for the rationale.
+## Overview
 
-Run it in two minutes
+FolioForge is an AI agent engineering factory that transforms a business brief and a directory of documents into a portable, evidence-grounded agent definition.
 
-Unzip, enter the "folioforge" directory, and use Python 3.10+. The reference profile needs no downloads, API keys, model, or Python dependencies.
+Instead of treating an AI agent as simply a prompt and a model, FolioForge treats agent development as an engineering pipeline involving requirements compilation, evidence ingestion, agent synthesis, test generation, evaluation, targeted optimization and auditing.
 
-python -m folio chat --agent runs/film/agent.json --question "What is the screening limit for Glass Tram?"
-python -m folio chat --agent runs/loom/agent.json --question "What is the session cap for Mica Frame?" --json
-python -m folio build --brief demos/film/brief.txt --docs demos/film/docs --out scratch/film
-python -m folio build --brief demos/loom/brief.txt --docs demos/loom/docs --out scratch/loom
+The factory produces a portable `agent.json` alongside the artifacts required to inspect, evaluate, accept or reject the generated agent.
+
+> **Engineering principle:** An agent should not be accepted merely because it generates a convincing answer. Its behavior should be evaluated against evidence, measurable tests and explicit failure boundaries.
+
+---
+
+## System at a glance
+
+| Capability | Description |
+|---|---|
+| **Agent Compilation** | Converts briefs and source documents into constrained agent definitions. |
+| **Evidence Grounding** | Connects answers and generated tests to source evidence. |
+| **Evaluation** | Generates and freezes evaluation cases for measurable assessment. |
+| **Targeted Optimization** | Diagnoses failures and attempts scoped prompt or retrieval repairs. |
+| **Regression Control** | Rejects candidate changes that break previously passing development cases. |
+| **Audit Isolation** | Maintains a separate audit partition that is not used for optimization. |
+| **Artifact Transparency** | Persists requirements, agents, evaluations, scorecards and reports. |
+| **Local Model Execution** | Supports locally hosted models through Ollama. |
+| **Engineering Studio** | Provides a 12-page Streamlit interface over the existing CLI and artifacts. |
+
+---
+
+## Architecture
+
+### Factory lifecycle
+
+```mermaid
+flowchart TD
+    A["Business Brief"] --> C["Intake & Compilation"]
+    B["Document Directory"] --> C
+    C --> D["Requirements & Scope"]
+    D --> E["Agent Synthesis"]
+    B --> E
+    E --> F["Agent Definition"]
+    C --> G["Evaluation Generation"]
+    F --> H["Agent Execution"]
+    G --> I["Evaluation"]
+    H --> I
+    I --> J["Failure Diagnosis"]
+    J --> K["Targeted Repair"]
+    K --> L["Regression Validation"]
+    L --> M{"Improvement accepted?"}
+    M -->|Yes| N["Updated Agent"]
+    M -->|No| O["Reject Candidate"]
+    N --> P["Sealed Audit"]
+    O --> P
+    P --> Q["Reports & Evidence"]
+```
+
+### Engineering stages
+
+| Stage | Responsibility | Output |
+|---|---|---|
+| **01 — Intake** | Parse briefs and document sources, establish scope and requirements. | Requirements and source artifacts |
+| **02 — Compilation** | Construct a constrained agent definition from the brief and evidence. | Initial agent |
+| **03 — Evaluation Design** | Generate and freeze test cases. | Evaluation suite |
+| **04 — Execution** | Retrieve evidence and execute agent capabilities. | Answers and execution artifacts |
+| **05 — Judgment** | Evaluate answers against evidence and evaluation criteria. | Scorecards and failure classifications |
+| **06 — Optimization** | Diagnose failures and apply targeted changes. | Candidate agent |
+| **07 — Regression** | Compare candidate performance and protect passing cases. | Acceptance or rejection decision |
+| **08 — Audit** | Evaluate against the held-out audit partition. | Audit results |
+| **09 — Export** | Persist artifacts for review, analysis and reuse. | Portable agent and evidence bundle |
+
+---
+
+## Evaluation & optimization loop
+
+FolioForge implements a bounded development loop rather than unrestricted prompt rewriting.
+
+```mermaid
+flowchart TD
+    A["Frozen Development Suite"] --> B["Evaluate Baseline"]
+    B --> C["Classify Failures"]
+    C --> D["Generate Scoped Repair"]
+    D --> E["Evaluate Candidate"]
+    E --> F{"Strict improvement\nwithout regression?"}
+    F -->|Yes| G["Accept Candidate"]
+    F -->|No| H["Reject Candidate"]
+    G --> I["Next Round or Finalize"]
+    H --> I
+    I --> J["Sealed Audit"]
+```
+
+### Repair policy
+
+- Evaluate against frozen development cases.
+- Classify failures before selecting a repair.
+- Apply scoped changes rather than unrestricted rewriting.
+- Accept changes only on strict improvement without breaking previously passing development cases.
+- Keep the audit partition outside the optimization loop.
+- Report remaining failures instead of concealing them.
+
+The optimizer's failure classification is diagnostic evidence, not proof of the underlying cause.
+
+---
+
+## FolioForge Engineering Studio
+
+<p align="center">
+  <a href="https://folioforge-studio-lt2h2nhi7aasmcqyhehfst.streamlit.app/">
+    <img src="https://img.shields.io/badge/OPEN-FOLIOFORGE%20STUDIO-2E8B57?style=for-the-badge&logo=streamlit&logoColor=white" alt="Open FolioForge Studio"/>
+  </a>
+</p>
+
+The Streamlit Studio provides a graphical workspace over the existing FolioForge backend, CLI workflows and persisted artifacts.
+
+### Studio modules
+
+| Module | Purpose |
+|---|---|
+| **Command Center** | Overview of the engineering workspace and available workflows. |
+| **Agent Builder** | Initiate and configure agent-building workflows. |
+| **Intake Studio** | Work with briefs and source inputs. |
+| **Pipeline Monitor** | Inspect build workflow and artifact availability. |
+| **Agent Workspace** | Interact with selected agents through the existing chat workflow. |
+| **Evaluation Lab** | Inspect and work with evaluation artifacts. |
+| **Judge & Optimizer** | Review evaluation and optimization workflows. |
+| **Evidence Explorer** | Explore evidence and source-related artifacts. |
+| **Audit & Regression** | Inspect regression and audit artifacts. |
+| **Output Inspector** | Inspect generated output files. |
+| **Logs & Monitoring** | Review captured execution output. |
+| **Export & Deployment** | Package selected artifacts for export. |
+
+The Studio executes the existing `python -m folio build` and `python -m folio chat` paths. It does not substitute mock agent responses or fabricate pipeline progress.
+
+**Studio limitations:** The interface is a wrapper over local backend workflows. It does not independently host models or documents. Pipeline statuses are inferred from artifact availability rather than live telemetry. The hosted interface should not be assumed to support every local-model or filesystem-dependent workflow.
+
+---
+
+## Quickstart
+
+### Prerequisites
+
+- Python 3.10 or newer
+- Git
+- Optional: Ollama for model-backed workflows
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/rudellll123/FolioForge-Studio.git
+cd FolioForge-Studio
+```
+
+### 2. Run the reference-profile CLI
+
+The bundled reference profile does not require model downloads, API keys or additional Python dependencies.
+
+```bash
+python -m folio chat \
+  --agent runs/film/agent.json \
+  --question "What is the screening limit for Glass Tram?"
+```
+
+Example with JSON output:
+
+```bash
+python -m folio chat \
+  --agent runs/loom/agent.json \
+  --question "What is the session cap for Mica Frame?" \
+  --json
+```
+
+### 3. Build an agent
+
+```bash
+python -m folio build \
+  --brief demos/film/brief.txt \
+  --docs demos/film/docs \
+  --out scratch/film
+```
+
+Second demonstration:
+
+```bash
+python -m folio build \
+  --brief demos/loom/brief.txt \
+  --docs demos/loom/docs \
+  --out scratch/loom
+```
+
+> Output directories must be new. Existing evidence is preserved rather than overwritten.
+
+### 4. Run tests
+
+```bash
 python -m unittest discover -s tests -v
-
-Add "--checkpoint" to require human approval of requirements, agent and evaluation cases. Read "scratch/film/report.md". Output directories must be new; this preserves past evidence. Omit the question for interactive chat ("quit" to exit). Each turn stands alone; restate the full question when clarifying. Pass "--interview" (or "--interactive") at build time for up to five questions. Add "--checkpoint" to pause for approval of requirements, agent definition and evaluation suite. The unattended default never reads stdin. Generated definitions embed the source snapshot: treat them as sensitive if the input documents are sensitive.
-
-Human checkpoint and inference budget
-
-For an interactive, controlled build:
-
-```
-python -m folio build --profile ollama --brief YOUR_BRIEF.txt --docs YOUR_DOCS --out fresh-run --checkpoint --interview --max-model-calls 100 --max-estimated-tokens 120000
 ```
 
-Budget enforcement counts actual inference attempts, including schema-repair retries, and estimates input tokens conservatively from request characters. It is a guardrail, not a precise billing meter.
+---
 
-Regression and prompt tournament
+## Human-controlled compilation
 
-```
-python -m folio regression --baseline baseline-agent.json --candidate agent.json --evals frozen-evals.json --out regression.json
-python -m folio tournament --agent ollama-agent.json --evals frozen-evals.json --variants prompts/tournament-variants.json --out tournament.json
-```
+FolioForge supports interactive intake and approval checkpoints.
 
-Regression reports per-case changes. Prompt tournaments require an Ollama agent and score development cases only; they do not read the audit partition.
-
-FolioForge Agent Engineering Studio (Streamlit UI)
-
-Install the optional UI dependencies and launch the workspace:
-
-```powershell
-python -m pip install -r requirements-ui.txt
-streamlit run app.py
+```bash
+python -m folio build \
+  --profile ollama \
+  --brief YOUR_BRIEF.txt \
+  --docs YOUR_DOCS \
+  --out fresh-run \
+  --checkpoint \
+  --interview \
+  --max-model-calls 100 \
+  --max-estimated-tokens 120000
 ```
 
-The Studio provides a 12-page workspace over the existing backend and persisted run artifacts: Command Center, Agent Builder, Intake Studio, Pipeline Monitor, Agent Workspace, Evaluation Lab, Judge & Optimizer, Evidence Explorer, Audit & Regression, Output Inspector, Logs & Monitoring, and Export & Deployment. It executes the existing `python -m folio build` and `python -m folio chat` paths; it does not substitute mock agent responses or fabricate progress. The artifact explorer reads original files from the selected run and offers downloads. Export packages selected artifacts. Deployment is not implemented.
+| Option | Purpose |
+|---|---|
+| `--checkpoint` | Require human approval of requirements, agent definition and evaluation cases. |
+| `--interview` | Ask up to five intake questions. |
+| `--max-model-calls` | Bound inference attempts. |
+| `--max-estimated-tokens` | Bound the estimated input-token budget. |
 
-The UI is a local wrapper and does not host models or documents. Pipeline stage statuses are inferred only from artifact availability and are not live telemetry. A UI build execution captures stdout/stderr, but this workspace has not been tested interactively in every browser or screen size.
+Budget enforcement counts inference attempts, including schema-repair retries. Token estimates are conservative request-character estimates and are not a precise billing meter.
 
-Run with small open-weight models
+The unattended default does not read stdin.
 
-Install Ollama on the review laptop. Download the models in advance; then disconnect the network if desired. Start the local service ("ollama serve" if it isn't already running). In another terminal:
+---
 
+## Local model execution
+
+FolioForge supports locally hosted models through Ollama.
+
+### 1. Install and start Ollama
+
+Install Ollama and start its local service.
+
+### 2. Download models
+
+```bash
 ollama pull qwen2.5:3b
 ollama pull gemma3:4b
 ollama list
-python -m folio build --profile ollama --model qwen2.5:3b --judge-model gemma3:4b \
-  --brief demos/loom/brief.txt --docs demos/loom/docs --out local-runs/loom \
-  --max-model-calls 400 --max-estimated-tokens 800000 --max-seconds 7200
-python -m folio chat --agent local-runs/loom/agent.json
+```
 
-Use "--docs YOUR_FOLDER --brief YOUR_BRIEF.txt" for review. Both model tags must be installed; allow time for repeated local inference and model swaps. Use quantizations and context sizes your machine can run (the adapter asks for an 8192-token context). Save "ollama list" with the run to record installed model IDs; tags alone are mutable. The client only contacts loopback, with a 120-second timeout per request by default; set the environment variable FOLIO_OLLAMA_TIMEOUT (seconds) to raise it, since model loading and swaps can be slow on modest hardware. Malformed JSON or schema violations get one repair attempt. Connectivity errors stop the run; there is no silent fallback. Model licenses apply separately; no weights are redistributed.
+### 3. Run a model-backed build
 
-Evidence boundary: the bundled runs in runs/ (film, loom, unseen) use the deterministic reference backend; they validate the pipeline, not small-model accuracy. A live local-model run is stored in local-runs/loom-qwen-final (qwen2.5:3b builds, gemma3:4b judges; 136 model calls, about 45 minutes). Development scored 19/20 at round 0; the optimizer classified the failure (case-006) as a wrong refusal, applied one prompt patch, and the second round scored 20/20 with no regressions. The sealed audit scored 10/10 and was not used for patch selection. The split holds out questions, not documents, so this is encouraging evidence, not proof of general accuracy. A model-backed run needs a larger budget than the default of 100 calls: use --max-model-calls 400 --max-estimated-tokens 800000 --max-seconds 7200. A regression check of this build against its starting agent is in local-runs/loom-qwen-final/regression.json (baseline 29/30, candidate 30/30, no regressions, case-006 fixed). The prompt tournament was not re-run on this build; see FINAL_VALIDATION.md.
+```bash
+python -m folio build \
+  --profile ollama \
+  --model qwen2.5:3b \
+  --judge-model gemma3:4b \
+  --brief demos/loom/brief.txt \
+  --docs demos/loom/docs \
+  --out local-runs/loom \
+  --max-model-calls 400 \
+  --max-estimated-tokens 800000 \
+  --max-seconds 7200
+```
 
-Inputs and scope
+### 4. Chat with the generated agent
 
-- UTF-8 Markdown/text: headings set an entity; "field: value" lines preserve explicit relations. Other sentences are indexed verbatim. Ollama can label these for retrieval, constrained to source substrings. Labels are still fallible, particularly around negation and qualifications.
-- CSV: first column identifies the entity; each remaining nonempty cell is a fact. Use unique headers and unambiguous primary keys. Quoted CSV fields work.
-- Text PDFs: "python -m pip install -r requirements-pdf.txt". Locators include page and extracted line. Image-only pages require OCR first. Reading order, complex tables, long lines and columns need human inspection.
-- For the reference profile, write ordinary introductory prose followed by "Topics: field one, field two. Refuse: action one, action two." Optionally add "Audience:" and "Tone:". It deliberately does not guess semantic support from loose vocabulary overlap. Use Ollama for unstructured briefs.
-- Exact cross-file joins require one fact's value to match another entity. If no such link exists, the generator tries explicit two-part questions requiring one fact from each document. Collections too small or uniform for the requested coverage are reported rather than padded with duplicate tests. This design is best suited to compact document desks, not open-domain search.
+```bash
+python -m folio chat \
+  --agent local-runs/loom/agent.json
+```
 
-What to inspect
+### Model execution considerations
 
-Artifact under "runs/<demo>/"| Review question
-"manifest.json", "requirements.json"| What inputs and prompt hashes were used? Which parts of the brief are unsupported?
-"initial-agent.json", "agent.json", "reply.schema.json"| Exactly what changed? Which privileges did the definition receive?
-"evals.json"| Are the questions distinct? Are the expected source IDs and values defensible?
-"round-*.json", "iterations.json"| Which evidence was retrieved? Which edit targeted which failures? Were regressions rejected?
-"scorecards.json", "audit.json", "report.md"| What was measured on development versus held-out questions? What remains wrong?
-"error.json" (failed builds only)| Which stage stopped, and why was no agent shipped?
+- Both model tags must be installed.
+- Model loading and swapping can take time on resource-constrained machines.
+- The adapter requests an 8192-token context.
+- Model quantization and context sizes depend on available hardware.
+- The default request timeout is 120 seconds.
+- `FOLIO_OLLAMA_TIMEOUT` can be used to increase the timeout.
+- Malformed JSON and schema violations receive one repair attempt.
+- Connectivity errors stop the run; there is no silent fallback.
+- Model weights are not redistributed.
 
-"prompts/" contains the model prompts, deterministic eval recipe, and synthetic data design prompt. "schemas/" contains exported JSON Schemas ("python -m folio schemas" to regenerate). "folio/schema.py" is the executable source of truth. There are no demo-specific branches in the factory.
+---
 
-Implementation map
+## Regression & prompt tournament
 
-Module| Responsibility
-"corpus.py"| Source parsing, locators, stable IDs, input digests
-"compiler.py"| Bounded intake, evidence check, constrained synthesis
-"model.py"| Local model I/O, schema checks and bounded repair
-"evaluation.py"| Independent case construction, validation and judgment
-"runner.py"| Capability dispatch, evidence retrieval, action and answer
-"factory.py"| Orchestration, scoped edits, audit isolation and evidence export
-"__main__.py"| Build, chat and schema CLI
+### Regression
 
-Why these controls?
+```bash
+python -m folio regression \
+  --baseline baseline-agent.json \
+  --candidate agent.json \
+  --evals frozen-evals.json \
+  --out regression.json
+```
 
-"Zheng et al., Judging LLM-as-a-Judge" (https://arxiv.org/abs/2306.05685) document position, verbosity and self-enhancement biases. FolioForge avoids choosing between polished competing essays: the model sees an anonymous answer, evidence and a narrow rubric. The deterministic judge can veto uncited claims and missing atoms. A second family reduces shared stylistic preferences; it does not prove independence. Reversing evidence order probes sensitivity, not truth. Generated tests and their source share blind spots.
+Regression reports per-case changes between the baseline and candidate.
 
-"Ollama's structured-output guide" (https://docs.ollama.com/capabilities/structured-outputs) motivates passing JSON Schema in "format", low temperature and validation on receipt. Formatting guarantees do not guarantee factual support, so execution also checks evidence IDs and keeps the original quotes.
+### Prompt tournament
 
-Unseen review scenario
+```bash
+python -m folio tournament \
+  --agent ollama-agent.json \
+  --evals frozen-evals.json \
+  --variants prompts/tournament-variants.json \
+  --out tournament.json
+```
 
-A separate repair-desk brief and document set are included in `demos/unseen/`. Its generated artifacts are in `runs/unseen/`. A six-question manually authored suite in `demos/unseen/manual-evals.json` scores 6/6 in the reference profile, and `runs/unseen/manual-review.md` explains the boundary of that result.
+Prompt tournaments require an Ollama agent and score development cases only. They do not read the audit partition.
 
-Review checklist
+---
 
-1. Open each bundled report and inspect a join, a gap and a failed initial case.
-2. Chat with the selected agent using a fresh paragraph, not just an eval question.
-3. Run an unseen folder into a fresh output directory. Compare its declared scope with the original brief; even the intake model can omit a requested ability.
-4. Before a live hiring review, run both examples with the target Ollama installation and add those unedited outputs alongside the reference evidence. Report model errors, blocked builds and valid remaining failures as such.
+## Validation & experimental evidence
 
-Measured limitation outside the generated suite
+FolioForge includes deterministic reference demonstrations and a recorded local-model experiment. These are distinct evaluation contexts and should not be interpreted as equivalent evidence.
 
-The bundled deterministic reference runs currently score **20/20 development** and **10/10 sealed audit** for each demo. These are generated-suite acceptance results, not evidence of live model quality. The film chat resolves Glass Tram's screening limit to **one matinee** through the agreement link. The loom chat resolves Mica Frame's session cap to **90 minutes** through the reservation-band link. Ambiguous field-only questions now request clarification instead of refusing.
+### Deterministic reference runs
 
-Tools and repair policy
+| Evaluation | Result |
+|---|---:|
+| Film development suite | 20/20 |
+| Film sealed audit | 10/10 |
+| Loom development suite | 20/20 |
+| Loom sealed audit | 10/10 |
 
-The registry contains "csv_lookup: Subject | Field" (embedded CSV only), "calculator: 12 / 4" (two decimal operands) and "current_date" (UTC). All are allowlisted per definition. A natural-language CSV answer verifies its selected record through exact lookup when the tool is attached. Calculator and date are explicit commands; they are not substitutes for missing source material. Neither is exercised by these demo scorecards.
+The bundled reference runs validate the pipeline and acceptance behavior. They do not establish the accuracy of a live language model.
 
-One baseline and at most two candidate rounds means at most three development evaluations. Missing reference IDs in retrieval imply a retrieval miss; unsupported text is a hallucination; refusing despite available evidence is a wrong refusal; other action or selection errors are prompt defects. A candidate changes one field, is accepted only on strict improvement with no previously passing case broken, and never sees audit verdicts. Classification is diagnostic evidence, not a proof of the underlying cause. Audit failures are shipped visibly, not used to tune the agent.
+### Recorded local-model experiment
 
-Optimizer loop demonstration
+**Models:** Qwen 2.5 3B and Gemma 3 4B  
+**Experiment:** `local-runs/loom-qwen-final`
 
-The bundled reference runs pass at round 0, so their `iterations.json` files are empty. To show the critic-optimizer loop working, `demo_loop.py` deliberately starts the loom agent in a weakened state (`follow_links` off, `k=3`) and runs the normal build:
+| Metric | Recorded result |
+|---|---:|
+| Initial development score | 19/20 |
+| Optimized development score | 20/20 |
+| Sealed audit score | 10/10 |
+| Regression baseline | 29/30 |
+| Regression candidate | 30/30 |
+| Model calls | 136 |
+| Approximate execution time | 45 minutes |
 
+The optimizer classified case-006 as a wrong refusal, applied a prompt patch and improved the development score from 19/20 to 20/20 without development regressions.
+
+The sealed audit was not used for patch selection.
+
+The development and audit partitions hold out questions, not documents. These results are encouraging evidence for the recorded experiment, not proof of general accuracy, generalization or model reliability.
+
+The prompt tournament was not rerun on this experiment. Refer to `FINAL_VALIDATION.md`.
+
+---
+
+## Evidence & artifact inspection
+
+Every build produces artifacts intended for engineering inspection rather than just a final response.
+
+| Artifact | What to inspect |
+|---|---|
+| `manifest.json` | Inputs, metadata and prompt hashes. |
+| `requirements.json` | Compiled scope and requirements. |
+| `initial-agent.json` | Initial generated definition. |
+| `agent.json` | Final agent definition. |
+| `reply.schema.json` | Expected response schema. |
+| `evals.json` | Generated evaluation cases. |
+| `round-*.json` | Per-round evaluation outputs. |
+| `iterations.json` | Optimization history. |
+| `scorecards.json` | Development evaluation scores. |
+| `audit.json` | Sealed audit results. |
+| `report.md` | Consolidated report. |
+| `error.json` | Failure details for failed builds. |
+
+### Questions a reviewer should ask
+
+- What inputs were used?
+- Which requirements were unsupported?
+- What capabilities were granted to the agent?
+- Are evaluation questions distinct and defensible?
+- Which evidence was retrieved?
+- Which repairs were applied?
+- Were previously passing cases broken?
+- What was measured on development versus audit?
+- What failures remain?
+
+---
+
+## Supported inputs & scope
+
+| Input | Handling |
+|---|---|
+| **Markdown / UTF-8 text** | Heading-based entities, explicit field-value relations and verbatim sentence indexing. |
+| **CSV** | First-column entity identification and remaining nonempty cells as facts. |
+| **Text PDFs** | Optional PDF dependencies, page and line locators for extracted text. |
+
+### Document limitations
+
+- Image-only PDFs require OCR.
+- Complex tables, reading order, columns and long lines require human inspection.
+- CSV inputs should use unique headers and unambiguous primary keys.
+- Quoted CSV fields are supported.
+- Source labeling can be fallible, especially around negation and qualifications.
+- Exact cross-file joins depend on matching entity values.
+- Small or uniform collections may not support the requested evaluation coverage.
+
+### Reference-profile briefs
+
+For the deterministic reference profile, use introductory prose followed by:
+
+```text
+Topics: field one, field two.
+Refuse: action one, action two.
+Audience: intended audience.
+Tone: desired tone.
+```
+
+The reference profile deliberately avoids guessing semantic support from loose vocabulary overlap. Use the Ollama profile for unstructured briefs.
+
+---
+
+## Unseen scenario
+
+FolioForge includes a separate repair-desk scenario:
+
+```text
+demos/unseen/
+runs/unseen/
+```
+
+A manually authored six-question suite is included:
+
+```text
+demos/unseen/manual-evals.json
+```
+
+The recorded reference result is 6/6. The accompanying review:
+
+```text
+runs/unseen/manual-review.md
+```
+
+describes the result and its evaluation boundary.
+
+---
+
+## Optimizer demonstration
+
+The bundled reference runs pass at round zero, so their optimization histories are empty.
+
+To demonstrate the critic-optimizer workflow with a deliberately weakened starting agent:
+
+```bash
 python demo_loop.py
+```
 
-Result in `runs/loom-loop-demo/`: development 15/20 at round 0. Failures were classified as `retrieval miss`, one scoped patch (`retrieval.follow_links` false to true) was accepted in round 1 with no regressions, and development reached 20/20. Sealed audit: 10/10. The weakness is injected on purpose for the demonstration; it is not a natural failure of the generated agent.
+The demonstration writes artifacts to:
+
+```text
+runs/loom-loop-demo/
+```
+
+Recorded behavior:
+
+- Development begins at 15/20.
+- Failures are classified.
+- A scoped retrieval change is applied.
+- The candidate reaches 20/20 development.
+- The sealed audit scores 10/10.
+
+The weakness is injected deliberately for demonstration purposes. It is not a naturally occurring failure of the generated agent.
+
+---
+
+## Implementation map
+
+| Module | Responsibility |
+|---|---|
+| `folio/corpus.py` | Source parsing, locators, stable IDs and input digests. |
+| `folio/compiler.py` | Bounded intake, evidence checks and constrained synthesis. |
+| `folio/model.py` | Local model I/O, schema checks and bounded repair. |
+| `folio/evaluation.py` | Evaluation construction, validation and judgment. |
+| `folio/runner.py` | Capability dispatch, retrieval, actions and answers. |
+| `folio/factory.py` | Orchestration, scoped edits, audit isolation and evidence export. |
+| `folio/__main__.py` | CLI entry point, build, chat and schema commands. |
+| `app.py` | Streamlit Engineering Studio. |
+| `demo_loop.py` | Deliberately weakened optimizer demonstration. |
+| `prompts/` | Model prompts, evaluation recipe and synthetic-data design prompt. |
+| `schemas/` | Exported JSON Schemas. |
+| `tests/` | Test suite. |
+| `demos/` | Bundled demonstration briefs and documents. |
+| `runs/` | Reference run artifacts. |
+| `local-runs/` | Local-model experiment artifacts. |
+| `archive/` | Archived run material. |
+
+The executable schema source of truth is `folio/schema.py`.
+
+Regenerate exported schemas:
+
+```bash
+python -m folio schemas
+```
+
+---
+
+## Design decisions
+
+### Evidence over unsupported generation
+
+The system preserves evidence identifiers and original quotes, allowing answer support to be inspected rather than relying only on generated prose.
+
+### Structured outputs
+
+Ollama structured-output capabilities and JSON Schema are used to constrain model responses. Schema validity does not guarantee factual accuracy, so execution also checks evidence IDs and retains source quotes.
+
+### Bounded optimization
+
+The optimizer uses a limited development evaluation loop. A candidate must strictly improve and avoid breaking previously passing development cases.
+
+### Audit isolation
+
+The sealed audit partition is not used for prompt patch selection or development optimization. It provides a separate measurement boundary, although the partition still shares source documents with development.
+
+### Human control
+
+Approval checkpoints can pause compilation for review of requirements, agent definitions and evaluation cases.
+
+### Artifact-first engineering
+
+Build outputs preserve the inputs, definitions, evaluations, iterations, scorecards, audit results and reports needed for reproducibility and inspection.
+
+---
+
+## Tools & capabilities
+
+| Category | Technology / capability |
+|---|---|
+| Language | Python |
+| Interface | Streamlit |
+| Local inference | Ollama |
+| Structured output | JSON Schema |
+| Evaluation | Frozen evaluation suites |
+| Optimization | Scoped prompt and retrieval repairs |
+| Regression | Per-case baseline comparison |
+| Auditing | Sealed evaluation partition |
+| Artifacts | JSON, Markdown and persisted run outputs |
+
+---
+
+## Security & limitations
+
+- Generated definitions embed source snapshots. Treat agent artifacts as sensitive when source documents are sensitive.
+- The application does not establish correctness merely because an evaluation passes.
+- Evaluation generation and source documents can share blind spots.
+- The audit partition holds out questions rather than source documents.
+- A second judge family can reduce shared stylistic preferences but does not prove independence.
+- Reversing evidence order tests sensitivity, not truth.
+- The optimizer's failure classifications are diagnostic.
+- The local model client contacts loopback.
+- Model weights are not redistributed.
+- The hosted Studio does not automatically provide access to your locally installed Ollama models or local documents.
+
+---
+
+## Research references
+
+- **Judging LLM-as-a-Judge:** https://arxiv.org/abs/2306.05685
+- **Ollama Structured Outputs:** https://docs.ollama.com/capabilities/structured-outputs
+
+These references inform evaluation design, structured-output handling and the limitations of model-based judgment.
+
+---
+
+## Review checklist
+
+For a technical review:
+
+1. Open the bundled reference reports.
+2. Inspect an evidence join, an unsupported gap and a failed initial case.
+3. Chat with a generated agent using a fresh question.
+4. Build an agent from an unseen folder into a new output directory.
+5. Inspect the declared scope against the original brief.
+6. Run a model-backed example on the target Ollama installation.
+7. Inspect the unedited model outputs and remaining failures.
+8. Review development and sealed audit results independently.
+
+---
+
+## Repository
+
+<p align="center">
+  <a href="https://github.com/rudellll123/FolioForge-Studio">
+    <img src="https://img.shields.io/badge/Source-Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source Code"/>
+  </a>
+  <a href="https://folioforge-studio-lt2h2nhi7aasmcqyhehfst.streamlit.app/">
+    <img src="https://img.shields.io/badge/Launch-Studio-2E8B57?style=for-the-badge&logo=streamlit&logoColor=white" alt="Launch Studio"/>
+  </a>
+</p>
+
+---
+
+<p align="center">
+  <strong>FolioForge</strong><br/>
+  <em>Build agents. Measure behavior. Preserve evidence.</em>
+</p>
