@@ -3,7 +3,11 @@
 <p align="center">
   <strong>Evidence-Grounded AI Agent Engineering & Evaluation Studio</strong>
 </p>
+## 🎥 Project Demo
 
+[![FolioForge Studio Demo](https://img.shields.io/badge/Watch-Demo_Video-red?style=for-the-badge&logo=youtube)](https://github.com/rudellll123/FolioForge-Studio/blob/main/demo/FolioForge_Studio_Demo.mp4)
+
+[Download / Watch the Full Demo](demo/FolioForge_Studio_Demo.mp4)
 <p align="center">
   <a href="https://folioforge-studio-lt2h2nhi7aasmcqyhehfst.streamlit.app/">
     <img src="https://img.shields.io/badge/Studio-Live%20Demo-2E8B57?style=for-the-badge&logo=streamlit&logoColor=white" alt="Live Studio"/>
