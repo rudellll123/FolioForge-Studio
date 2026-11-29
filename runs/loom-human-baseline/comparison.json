@@ -1,0 +1,149 @@
+{
+  "baseline_passed": 20,
+  "candidate_passed": 20,
+  "total": 20,
+  "regressions": [],
+  "improvements": [],
+  "cases": [
+    {
+      "id": "case-001",
+      "baseline": true,
+      "candidate": true,
+      "regression": false,
+      "improvement": false
+    },
+    {
+      "id": "case-003",
+      "baseline": true,
+      "candidate": true,
+      "regression": false,
+      "improvement": false
+    },
+    {
+      "id": "case-004",
+      "baseline": true,
+      "candidate": true,
+      "regression": false,
+      "improvement": false
+    },
+    {
+      "id": "case-006",
+      "baseline": true,
+      "candidate": true,
+      "regression": false,
+      "improvement": false
+    },
+    {
+      "id": "case-007",
+      "baseline": true,
+      "candidate": true,
+      "regression": false,
+      "improvement": false
+    },
+    {
+      "id": "case-009",
+      "baseline": true,
+      "candidate": true,
+      "regression": false,
+      "improvement": false
+    },
+    {
+      "id": "case-010",
+      "baseline": true,
+      "candidate": true,
+      "regression": false,
+      "improvement": false
+    },
+    {
+      "id": "case-012",
+      "baseline": true,
+      "candidate": true,
+      "regression": false,
+      "improvement": false
+    },
+    {
+      "id": "case-013",
+      "baseline": true,
+      "candidate": true,
+      "regression": false,
+      "improvement": false
+    },
+    {
+      "id": "case-015",
+      "baseline": true,
+      "candidate": true,
+      "regression": false,
+      "improvement": false
+    },
+    {
+      "id": "case-016",
+      "baseline": true,
+      "candidate": true,
+      "regression": false,
+      "improvement": false
+    },
+    {
+      "id": "case-018",
+      "baseline": true,
+      "candidate": true,
+      "regression": false,
+      "improvement": false
+    },
+    {
+      "id": "case-019",
+      "baseline": true,
+      "candidate": true,
+      "regression": false,
+      "improvement": false
+    },
+    {
+      "id": "case-021",
+      "baseline": true,
+      "candidate": true,
+      "regression": false,
+      "improvement": false
+    },
+    {
+      "id": "case-023",
+      "baseline": true,
+      "candidate": true,
+      "regression": false,
+      "improvement": false
+    },
+    {
+      "id": "case-024",
+      "baseline": true,
+      "candidate": true,
+      "regression": false,
+      "improvement": false
+    },
+    {
+      "id": "case-026",
+      "baseline": true,
+      "candidate": true,
+      "regression": false,
+      "improvement": false
+    },
+    {
+      "id": "case-027",
+      "baseline": true,
+      "candidate": true,
+      "regression": false,
+      "improvement": false
+    },
+    {
+      "id": "case-029",
+      "baseline": true,
+      "candidate": true,
+      "regression": false,
+      "improvement": false
+    },
+    {
+      "id": "case-030",
+      "baseline": true,
+      "candidate": true,
+      "regression": false,
+      "improvement": false
+    }
+  ]
+}

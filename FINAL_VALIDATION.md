@@ -57,3 +57,10 @@
 - The generic prompt repair was validated on a single failing case.
 - The prompt tournament was not re-run on the final run.
 - Performance depends on installed Ollama models and hardware.
+
+## Human baseline comparison (runs/loom-human-baseline)
+- A separately hand-authored baseline system prompt was evaluated against the factory candidate on the same frozen 20-case development set.
+- Baseline: 20/20. Factory candidate: 20/20.
+- Regressions: none. Improvements: none.
+- The baseline uses the shared Folio retrieval, evidence and tool execution infrastructure; the comparison isolates the manually authored system prompt from the factory-generated prompt, not a standalone independently implemented agent.
+- Result: parity on this finite development set; no evidence of factory superiority from this comparison.
