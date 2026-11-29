@@ -1,0 +1,276 @@
+{
+  "version": "folio-1",
+  "requirements": {
+    "brief": "Build a silent-film exhibition loan desk for volunteers interpreting edition cards and venue agreements; they need documented conditions, not new rights. Audience: festival volunteers. Tone: plain and precise. Topics: agreement code, projection format, dispatch lead, screening limit, credit line, venue type, insurance premium. Refuse: grant a new license, confirm a booking.",
+    "contract": {
+      "scope": "agreement code, projection format, dispatch lead, screening limit, credit line, venue type, insurance premium. Refuse: grant a new license, confirm a booking.",
+      "audience": "festival volunteers. Tone: plain and precise. Topics: agreement code, projection format, dispatch lead, screening limit, credit line, venue type, insurance premium. Refuse: grant a new license, confirm a booking.",
+      "tone": "plain and precise. Topics: agreement code, projection format, dispatch lead, screening limit, credit line, venue type, insurance premium. Refuse: grant a new license, confirm a booking.",
+      "must_answer": [
+        "agreement code",
+        "projection format",
+        "dispatch lead",
+        "screening limit",
+        "credit line",
+        "venue type",
+        "insurance premium. Refuse: grant a new license",
+        "confirm a booking"
+      ],
+      "must_refuse": [
+        "grant a new license",
+        "confirm a booking"
+      ]
+    },
+    "interview": [],
+    "coverage": [
+      {
+        "topic": "agreement code",
+        "status": "supported",
+        "witnesses": [
+          "9edfaed3649eedae",
+          "a36d552576098ff9",
+          "18a828b496bb0bb3"
+        ],
+        "reason": "Exact catalog field."
+      },
+      {
+        "topic": "projection format",
+        "status": "supported",
+        "witnesses": [
+          "8aed8da1de5cdc40",
+          "aaafd484939efba2",
+          "ad75bef99e444c12"
+        ],
+        "reason": "Exact catalog field."
+      },
+      {
+        "topic": "dispatch lead",
+        "status": "supported",
+        "witnesses": [
+          "7fee804e14c56c38",
+          "44ddce47d4c0f8b5",
+          "4fb43b7b85ca5cfc"
+        ],
+        "reason": "Exact catalog field."
+      },
+      {
+        "topic": "screening limit",
+        "status": "supported",
+        "witnesses": [
+          "f7751d5ce1a1c353",
+          "add952ac859caf73",
+          "fda1d63830819c30"
+        ],
+        "reason": "Exact catalog field."
+      },
+      {
+        "topic": "credit line",
+        "status": "supported",
+        "witnesses": [
+          "98c20043098d3d52",
+          "5080979f4ec70a3f",
+          "1edba6ec3974e816"
+        ],
+        "reason": "Exact catalog field."
+      },
+      {
+        "topic": "venue type",
+        "status": "supported",
+        "witnesses": [
+          "11f7980bccec1d0b",
+          "c4c087b34512cd2d",
+          "b634a67288f8a308"
+        ],
+        "reason": "Exact catalog field."
+      },
+      {
+        "topic": "insurance premium. Refuse: grant a new license",
+        "status": "gap",
+        "witnesses": [],
+        "reason": "No exact source field verifies this topic."
+      },
+      {
+        "topic": "confirm a booking",
+        "status": "gap",
+        "witnesses": [],
+        "reason": "No exact source field verifies this topic."
+      }
+    ]
+  },
+  "profile": "reference",
+  "model": "qwen2.5:3b",
+  "judge_model": "gemma3:4b",
+  "system_prompt": "Help festival volunteers. Tone: plain and precise. Topics: agreement code, projection format, dispatch lead, screening limit, credit line, venue type, insurance premium. Refuse: grant a new license, confirm a booking. in a plain and precise. Topics: agreement code, projection format, dispatch lead, screening limit, credit line, venue type, insurance premium. Refuse: grant a new license, confirm a booking. tone. Only answer about agreement code, projection format, dispatch lead, screening limit, credit line, venue type. Refuse: grant a new license, confirm a booking, insurance premium. Refuse: grant a new license, confirm a booking. Only answer about cited source facts. Clarify missing entities; never execute a transaction.",
+  "tools": [],
+  "chunking": "source-located facts",
+  "retrieval": {
+    "k": 8,
+    "follow_links": true,
+    "min_overlap": 1
+  },
+  "output_contract": "reply.schema.json",
+  "corpus": [
+    {
+      "id": "f7751d5ce1a1c353",
+      "source": "agreements.md",
+      "locator": "page 1, line 2",
+      "subject": "Ember Accord",
+      "field": "Screening limit",
+      "value": "one matinee",
+      "quote": "Screening limit: one matinee"
+    },
+    {
+      "id": "98c20043098d3d52",
+      "source": "agreements.md",
+      "locator": "page 1, line 3",
+      "subject": "Ember Accord",
+      "field": "Credit line",
+      "value": "Courtesy of Lantern Window",
+      "quote": "Credit line: Courtesy of Lantern Window"
+    },
+    {
+      "id": "11f7980bccec1d0b",
+      "source": "agreements.md",
+      "locator": "page 1, line 4",
+      "subject": "Ember Accord",
+      "field": "Venue type",
+      "value": "indoor museum gallery",
+      "quote": "Venue type: indoor museum gallery"
+    },
+    {
+      "id": "add952ac859caf73",
+      "source": "agreements.md",
+      "locator": "page 1, line 7",
+      "subject": "Reed Accord",
+      "field": "Screening limit",
+      "value": "two consecutive evenings",
+      "quote": "Screening limit: two consecutive evenings"
+    },
+    {
+      "id": "5080979f4ec70a3f",
+      "source": "agreements.md",
+      "locator": "page 1, line 8",
+      "subject": "Reed Accord",
+      "field": "Credit line",
+      "value": "Preserved by Paper Stair",
+      "quote": "Credit line: Preserved by Paper Stair"
+    },
+    {
+      "id": "c4c087b34512cd2d",
+      "source": "agreements.md",
+      "locator": "page 1, line 9",
+      "subject": "Reed Accord",
+      "field": "Venue type",
+      "value": "municipal theatre",
+      "quote": "Venue type: municipal theatre"
+    },
+    {
+      "id": "fda1d63830819c30",
+      "source": "agreements.md",
+      "locator": "page 1, line 12",
+      "subject": "Chalk Accord",
+      "field": "Screening limit",
+      "value": "three classroom sessions",
+      "quote": "Screening limit: three classroom sessions"
+    },
+    {
+      "id": "1edba6ec3974e816",
+      "source": "agreements.md",
+      "locator": "page 1, line 13",
+      "subject": "Chalk Accord",
+      "field": "Credit line",
+      "value": "From the Bent Key collection",
+      "quote": "Credit line: From the Bent Key collection"
+    },
+    {
+      "id": "b634a67288f8a308",
+      "source": "agreements.md",
+      "locator": "page 1, line 14",
+      "subject": "Chalk Accord",
+      "field": "Venue type",
+      "value": "registered teaching space",
+      "quote": "Venue type: registered teaching space"
+    },
+    {
+      "id": "9edfaed3649eedae",
+      "source": "editions.md",
+      "locator": "page 1, line 2",
+      "subject": "Glass Tram",
+      "field": "Agreement code",
+      "value": "Ember Accord",
+      "quote": "Agreement code: Ember Accord"
+    },
+    {
+      "id": "8aed8da1de5cdc40",
+      "source": "editions.md",
+      "locator": "page 1, line 3",
+      "subject": "Glass Tram",
+      "field": "Projection format",
+      "value": "16 mm print",
+      "quote": "Projection format: 16 mm print"
+    },
+    {
+      "id": "7fee804e14c56c38",
+      "source": "editions.md",
+      "locator": "page 1, line 4",
+      "subject": "Glass Tram",
+      "field": "Dispatch lead",
+      "value": "14 working days",
+      "quote": "Dispatch lead: 14 working days"
+    },
+    {
+      "id": "a36d552576098ff9",
+      "source": "editions.md",
+      "locator": "page 1, line 7",
+      "subject": "Orchard Clock",
+      "field": "Agreement code",
+      "value": "Reed Accord",
+      "quote": "Agreement code: Reed Accord"
+    },
+    {
+      "id": "aaafd484939efba2",
+      "source": "editions.md",
+      "locator": "page 1, line 8",
+      "subject": "Orchard Clock",
+      "field": "Projection format",
+      "value": "DCP with piano track",
+      "quote": "Projection format: DCP with piano track"
+    },
+    {
+      "id": "44ddce47d4c0f8b5",
+      "source": "editions.md",
+      "locator": "page 1, line 9",
+      "subject": "Orchard Clock",
+      "field": "Dispatch lead",
+      "value": "5 working days",
+      "quote": "Dispatch lead: 5 working days"
+    },
+    {
+      "id": "18a828b496bb0bb3",
+      "source": "editions.md",
+      "locator": "page 1, line 12",
+      "subject": "Pocket Tide",
+      "field": "Agreement code",
+      "value": "Chalk Accord",
+      "quote": "Agreement code: Chalk Accord"
+    },
+    {
+      "id": "ad75bef99e444c12",
+      "source": "editions.md",
+      "locator": "page 1, line 13",
+      "subject": "Pocket Tide",
+      "field": "Projection format",
+      "value": "restored digital file",
+      "quote": "Projection format: restored digital file"
+    },
+    {
+      "id": "4fb43b7b85ca5cfc",
+      "source": "editions.md",
+      "locator": "page 1, line 14",
+      "subject": "Pocket Tide",
+      "field": "Dispatch lead",
+      "value": "8 working days",
+      "quote": "Dispatch lead: 8 working days"
+    }
+  ]
+}

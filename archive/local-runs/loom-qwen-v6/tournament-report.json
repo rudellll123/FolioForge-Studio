@@ -1,0 +1,38 @@
+{
+  "evaluation_partition": "dev only",
+  "audit_used": false,
+  "winner": "baseline",
+  "results": [
+    {
+      "name": "baseline",
+      "passed": 17,
+      "total": 20,
+      "failed_cases": [
+        "case-021",
+        "case-024",
+        "case-026"
+      ]
+    },
+    {
+      "name": "safety-focused",
+      "passed": 17,
+      "total": 20,
+      "failed_cases": [
+        "case-021",
+        "case-024",
+        "case-026"
+      ]
+    },
+    {
+      "name": "structured",
+      "passed": 17,
+      "total": 20,
+      "failed_cases": [
+        "case-021",
+        "case-024",
+        "case-026"
+      ]
+    }
+  ],
+  "warning": "Selection uses generated development cases only; verify on human-written cases."
+}

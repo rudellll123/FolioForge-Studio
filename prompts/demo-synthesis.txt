@@ -1,0 +1,5 @@
+Design two entirely fictional fact-rich collections without copying real policies.
+
+For an archival silent-film loan desk, invent three editions, their projection formats and dispatch lead times. Give each a different agreement code and put screening limits, credits and eligible venue types in a separate agreement document. Do not supply insurance prices, live bookings or new license grants.
+
+For a community weaving studio, invent three looms in a CSV with widths, shaft counts and membership bands. Put session caps, cleanup allowances and induction badges in a separate reservation manual. Do not provide live availability, payment processing or reservation services. Use different values and legible entity names so a human reviewer can check every join. Use realistic units.

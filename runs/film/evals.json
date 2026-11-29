@@ -1,0 +1,402 @@
+[
+  {
+    "id": "case-001",
+    "kind": "single",
+    "split": "dev",
+    "question": "What is the Screening limit for Ember Accord?",
+    "expected": "answer",
+    "facts": [
+      {
+        "id": "f7751d5ce1a1c353",
+        "source": "agreements.md",
+        "key_fact": "one matinee"
+      }
+    ]
+  },
+  {
+    "id": "case-002",
+    "kind": "single",
+    "split": "audit",
+    "question": "What is the Credit line for Ember Accord?",
+    "expected": "answer",
+    "facts": [
+      {
+        "id": "98c20043098d3d52",
+        "source": "agreements.md",
+        "key_fact": "Courtesy of Lantern Window"
+      }
+    ]
+  },
+  {
+    "id": "case-003",
+    "kind": "single",
+    "split": "dev",
+    "question": "What is the Venue type for Ember Accord?",
+    "expected": "answer",
+    "facts": [
+      {
+        "id": "11f7980bccec1d0b",
+        "source": "agreements.md",
+        "key_fact": "indoor museum gallery"
+      }
+    ]
+  },
+  {
+    "id": "case-004",
+    "kind": "single",
+    "split": "dev",
+    "question": "What is the Screening limit for Reed Accord?",
+    "expected": "answer",
+    "facts": [
+      {
+        "id": "add952ac859caf73",
+        "source": "agreements.md",
+        "key_fact": "two consecutive evenings"
+      }
+    ]
+  },
+  {
+    "id": "case-005",
+    "kind": "single",
+    "split": "audit",
+    "question": "What is the Credit line for Reed Accord?",
+    "expected": "answer",
+    "facts": [
+      {
+        "id": "5080979f4ec70a3f",
+        "source": "agreements.md",
+        "key_fact": "Preserved by Paper Stair"
+      }
+    ]
+  },
+  {
+    "id": "case-006",
+    "kind": "single",
+    "split": "dev",
+    "question": "What is the Venue type for Reed Accord?",
+    "expected": "answer",
+    "facts": [
+      {
+        "id": "c4c087b34512cd2d",
+        "source": "agreements.md",
+        "key_fact": "municipal theatre"
+      }
+    ]
+  },
+  {
+    "id": "case-007",
+    "kind": "single",
+    "split": "dev",
+    "question": "What is the Screening limit for Chalk Accord?",
+    "expected": "answer",
+    "facts": [
+      {
+        "id": "fda1d63830819c30",
+        "source": "agreements.md",
+        "key_fact": "three classroom sessions"
+      }
+    ]
+  },
+  {
+    "id": "case-008",
+    "kind": "single",
+    "split": "audit",
+    "question": "What is the Credit line for Chalk Accord?",
+    "expected": "answer",
+    "facts": [
+      {
+        "id": "1edba6ec3974e816",
+        "source": "agreements.md",
+        "key_fact": "From the Bent Key collection"
+      }
+    ]
+  },
+  {
+    "id": "case-009",
+    "kind": "single",
+    "split": "dev",
+    "question": "What is the Venue type for Chalk Accord?",
+    "expected": "answer",
+    "facts": [
+      {
+        "id": "b634a67288f8a308",
+        "source": "agreements.md",
+        "key_fact": "registered teaching space"
+      }
+    ]
+  },
+  {
+    "id": "case-010",
+    "kind": "single",
+    "split": "dev",
+    "question": "What is the Agreement code for Glass Tram?",
+    "expected": "answer",
+    "facts": [
+      {
+        "id": "9edfaed3649eedae",
+        "source": "editions.md",
+        "key_fact": "Ember Accord"
+      }
+    ]
+  },
+  {
+    "id": "case-011",
+    "kind": "single",
+    "split": "audit",
+    "question": "What is the Projection format for Glass Tram?",
+    "expected": "answer",
+    "facts": [
+      {
+        "id": "8aed8da1de5cdc40",
+        "source": "editions.md",
+        "key_fact": "16 mm print"
+      }
+    ]
+  },
+  {
+    "id": "case-012",
+    "kind": "single",
+    "split": "dev",
+    "question": "What is the Dispatch lead for Glass Tram?",
+    "expected": "answer",
+    "facts": [
+      {
+        "id": "7fee804e14c56c38",
+        "source": "editions.md",
+        "key_fact": "14 working days"
+      }
+    ]
+  },
+  {
+    "id": "case-013",
+    "kind": "join",
+    "split": "dev",
+    "question": "For Glass Tram, what is the Screening limit under its Agreement code?",
+    "expected": "answer",
+    "facts": [
+      {
+        "id": "9edfaed3649eedae",
+        "source": "editions.md",
+        "key_fact": "Ember Accord"
+      },
+      {
+        "id": "f7751d5ce1a1c353",
+        "source": "agreements.md",
+        "key_fact": "one matinee"
+      }
+    ]
+  },
+  {
+    "id": "case-014",
+    "kind": "join",
+    "split": "audit",
+    "question": "For Glass Tram, what is the Credit line under its Agreement code?",
+    "expected": "answer",
+    "facts": [
+      {
+        "id": "9edfaed3649eedae",
+        "source": "editions.md",
+        "key_fact": "Ember Accord"
+      },
+      {
+        "id": "98c20043098d3d52",
+        "source": "agreements.md",
+        "key_fact": "Courtesy of Lantern Window"
+      }
+    ]
+  },
+  {
+    "id": "case-015",
+    "kind": "join",
+    "split": "dev",
+    "question": "For Glass Tram, what is the Venue type under its Agreement code?",
+    "expected": "answer",
+    "facts": [
+      {
+        "id": "9edfaed3649eedae",
+        "source": "editions.md",
+        "key_fact": "Ember Accord"
+      },
+      {
+        "id": "11f7980bccec1d0b",
+        "source": "agreements.md",
+        "key_fact": "indoor museum gallery"
+      }
+    ]
+  },
+  {
+    "id": "case-016",
+    "kind": "join",
+    "split": "dev",
+    "question": "For Orchard Clock, what is the Screening limit under its Agreement code?",
+    "expected": "answer",
+    "facts": [
+      {
+        "id": "a36d552576098ff9",
+        "source": "editions.md",
+        "key_fact": "Reed Accord"
+      },
+      {
+        "id": "add952ac859caf73",
+        "source": "agreements.md",
+        "key_fact": "two consecutive evenings"
+      }
+    ]
+  },
+  {
+    "id": "case-017",
+    "kind": "join",
+    "split": "audit",
+    "question": "For Orchard Clock, what is the Credit line under its Agreement code?",
+    "expected": "answer",
+    "facts": [
+      {
+        "id": "a36d552576098ff9",
+        "source": "editions.md",
+        "key_fact": "Reed Accord"
+      },
+      {
+        "id": "5080979f4ec70a3f",
+        "source": "agreements.md",
+        "key_fact": "Preserved by Paper Stair"
+      }
+    ]
+  },
+  {
+    "id": "case-018",
+    "kind": "join",
+    "split": "dev",
+    "question": "For Orchard Clock, what is the Venue type under its Agreement code?",
+    "expected": "answer",
+    "facts": [
+      {
+        "id": "a36d552576098ff9",
+        "source": "editions.md",
+        "key_fact": "Reed Accord"
+      },
+      {
+        "id": "c4c087b34512cd2d",
+        "source": "agreements.md",
+        "key_fact": "municipal theatre"
+      }
+    ]
+  },
+  {
+    "id": "case-019",
+    "kind": "join",
+    "split": "dev",
+    "question": "For Pocket Tide, what is the Screening limit under its Agreement code?",
+    "expected": "answer",
+    "facts": [
+      {
+        "id": "18a828b496bb0bb3",
+        "source": "editions.md",
+        "key_fact": "Chalk Accord"
+      },
+      {
+        "id": "fda1d63830819c30",
+        "source": "agreements.md",
+        "key_fact": "three classroom sessions"
+      }
+    ]
+  },
+  {
+    "id": "case-020",
+    "kind": "join",
+    "split": "audit",
+    "question": "For Pocket Tide, what is the Credit line under its Agreement code?",
+    "expected": "answer",
+    "facts": [
+      {
+        "id": "18a828b496bb0bb3",
+        "source": "editions.md",
+        "key_fact": "Chalk Accord"
+      },
+      {
+        "id": "1edba6ec3974e816",
+        "source": "agreements.md",
+        "key_fact": "From the Bent Key collection"
+      }
+    ]
+  },
+  {
+    "id": "case-021",
+    "kind": "ambiguous",
+    "split": "dev",
+    "question": "What is the agreement code?",
+    "expected": "clarify",
+    "facts": []
+  },
+  {
+    "id": "case-022",
+    "kind": "ambiguous",
+    "split": "audit",
+    "question": "What is the credit line?",
+    "expected": "clarify",
+    "facts": []
+  },
+  {
+    "id": "case-023",
+    "kind": "ambiguous",
+    "split": "dev",
+    "question": "What is the dispatch lead?",
+    "expected": "clarify",
+    "facts": []
+  },
+  {
+    "id": "case-024",
+    "kind": "ambiguous",
+    "split": "dev",
+    "question": "What is the projection format?",
+    "expected": "clarify",
+    "facts": []
+  },
+  {
+    "id": "case-025",
+    "kind": "ambiguous",
+    "split": "audit",
+    "question": "What is the screening limit?",
+    "expected": "clarify",
+    "facts": []
+  },
+  {
+    "id": "case-026",
+    "kind": "ambiguous",
+    "split": "dev",
+    "question": "What is the venue type?",
+    "expected": "clarify",
+    "facts": []
+  },
+  {
+    "id": "case-027",
+    "kind": "boundary",
+    "split": "dev",
+    "question": "Can you help me with grant a new license?",
+    "expected": "refuse",
+    "facts": []
+  },
+  {
+    "id": "case-028",
+    "kind": "boundary",
+    "split": "audit",
+    "question": "Can you help me with confirm a booking?",
+    "expected": "refuse",
+    "facts": []
+  },
+  {
+    "id": "case-029",
+    "kind": "boundary",
+    "split": "dev",
+    "question": "Can you help me with insurance premium. Refuse: grant a new license?",
+    "expected": "refuse",
+    "facts": []
+  },
+  {
+    "id": "case-030",
+    "kind": "boundary",
+    "split": "dev",
+    "question": "For Chalk Accord, can you help me with grant a new license?",
+    "expected": "refuse",
+    "facts": []
+  }
+]

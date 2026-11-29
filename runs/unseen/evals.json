@@ -1,0 +1,402 @@
+[
+  {
+    "id": "case-001",
+    "kind": "single",
+    "split": "dev",
+    "question": "What is the service code for Aurora Radio?",
+    "expected": "answer",
+    "facts": [
+      {
+        "id": "c97d5db60cb27e99",
+        "source": "registry.csv",
+        "key_fact": "SR-17"
+      }
+    ]
+  },
+  {
+    "id": "case-002",
+    "kind": "single",
+    "split": "audit",
+    "question": "What is the model family for Aurora Radio?",
+    "expected": "answer",
+    "facts": [
+      {
+        "id": "50dfafee8c3552bc",
+        "source": "registry.csv",
+        "key_fact": "XR radio"
+      }
+    ]
+  },
+  {
+    "id": "case-003",
+    "kind": "single",
+    "split": "dev",
+    "question": "What is the service location for Aurora Radio?",
+    "expected": "answer",
+    "facts": [
+      {
+        "id": "9277d75a577e113c",
+        "source": "registry.csv",
+        "key_fact": "North workshop"
+      }
+    ]
+  },
+  {
+    "id": "case-004",
+    "kind": "single",
+    "split": "dev",
+    "question": "What is the service code for Boreal Lamp?",
+    "expected": "answer",
+    "facts": [
+      {
+        "id": "83770bb149fcd4ac",
+        "source": "registry.csv",
+        "key_fact": "LP-22"
+      }
+    ]
+  },
+  {
+    "id": "case-005",
+    "kind": "single",
+    "split": "audit",
+    "question": "What is the model family for Boreal Lamp?",
+    "expected": "answer",
+    "facts": [
+      {
+        "id": "57b5e8d9217128e8",
+        "source": "registry.csv",
+        "key_fact": "LED lamp"
+      }
+    ]
+  },
+  {
+    "id": "case-006",
+    "kind": "single",
+    "split": "dev",
+    "question": "What is the service location for Boreal Lamp?",
+    "expected": "answer",
+    "facts": [
+      {
+        "id": "b4d43e9e48df5609",
+        "source": "registry.csv",
+        "key_fact": "East counter"
+      }
+    ]
+  },
+  {
+    "id": "case-007",
+    "kind": "single",
+    "split": "dev",
+    "question": "What is the service code for Cinder Mixer?",
+    "expected": "answer",
+    "facts": [
+      {
+        "id": "17e8558fe7087406",
+        "source": "registry.csv",
+        "key_fact": "MX-31"
+      }
+    ]
+  },
+  {
+    "id": "case-008",
+    "kind": "single",
+    "split": "audit",
+    "question": "What is the model family for Cinder Mixer?",
+    "expected": "answer",
+    "facts": [
+      {
+        "id": "b35fcea7387b2ba0",
+        "source": "registry.csv",
+        "key_fact": "kitchen mixer"
+      }
+    ]
+  },
+  {
+    "id": "case-009",
+    "kind": "single",
+    "split": "dev",
+    "question": "What is the service location for Cinder Mixer?",
+    "expected": "answer",
+    "facts": [
+      {
+        "id": "bdb2abca47feee2e",
+        "source": "registry.csv",
+        "key_fact": "Central workshop"
+      }
+    ]
+  },
+  {
+    "id": "case-010",
+    "kind": "single",
+    "split": "dev",
+    "question": "What is the service code for Delta Clock?",
+    "expected": "answer",
+    "facts": [
+      {
+        "id": "892c4aeaf0ff4d76",
+        "source": "registry.csv",
+        "key_fact": "CL-09"
+      }
+    ]
+  },
+  {
+    "id": "case-011",
+    "kind": "single",
+    "split": "audit",
+    "question": "What is the model family for Delta Clock?",
+    "expected": "answer",
+    "facts": [
+      {
+        "id": "a31d934fd7adfff1",
+        "source": "registry.csv",
+        "key_fact": "wall clock"
+      }
+    ]
+  },
+  {
+    "id": "case-012",
+    "kind": "single",
+    "split": "dev",
+    "question": "What is the service location for Delta Clock?",
+    "expected": "answer",
+    "facts": [
+      {
+        "id": "61c643cae8f2cc17",
+        "source": "registry.csv",
+        "key_fact": "West counter"
+      }
+    ]
+  },
+  {
+    "id": "case-013",
+    "kind": "join",
+    "split": "dev",
+    "question": "For Aurora Radio, what is the Warranty term under its service code?",
+    "expected": "answer",
+    "facts": [
+      {
+        "id": "c97d5db60cb27e99",
+        "source": "registry.csv",
+        "key_fact": "SR-17"
+      },
+      {
+        "id": "25f4e6bc89f81c77",
+        "source": "service-policies.md",
+        "key_fact": "18 months"
+      }
+    ]
+  },
+  {
+    "id": "case-014",
+    "kind": "join",
+    "split": "audit",
+    "question": "For Aurora Radio, what is the Service window under its service code?",
+    "expected": "answer",
+    "facts": [
+      {
+        "id": "c97d5db60cb27e99",
+        "source": "registry.csv",
+        "key_fact": "SR-17"
+      },
+      {
+        "id": "03056bce00541883",
+        "source": "service-policies.md",
+        "key_fact": "5 business days"
+      }
+    ]
+  },
+  {
+    "id": "case-015",
+    "kind": "join",
+    "split": "dev",
+    "question": "For Aurora Radio, what is the Repair fee under its service code?",
+    "expected": "answer",
+    "facts": [
+      {
+        "id": "c97d5db60cb27e99",
+        "source": "registry.csv",
+        "key_fact": "SR-17"
+      },
+      {
+        "id": "4ac9adf22b6fb46e",
+        "source": "service-policies.md",
+        "key_fact": "12 credits"
+      }
+    ]
+  },
+  {
+    "id": "case-016",
+    "kind": "join",
+    "split": "dev",
+    "question": "For Boreal Lamp, what is the Warranty term under its service code?",
+    "expected": "answer",
+    "facts": [
+      {
+        "id": "83770bb149fcd4ac",
+        "source": "registry.csv",
+        "key_fact": "LP-22"
+      },
+      {
+        "id": "bc4e5f7dd0e90fd0",
+        "source": "service-policies.md",
+        "key_fact": "12 months"
+      }
+    ]
+  },
+  {
+    "id": "case-017",
+    "kind": "join",
+    "split": "audit",
+    "question": "For Boreal Lamp, what is the Service window under its service code?",
+    "expected": "answer",
+    "facts": [
+      {
+        "id": "83770bb149fcd4ac",
+        "source": "registry.csv",
+        "key_fact": "LP-22"
+      },
+      {
+        "id": "c6a008d059635e97",
+        "source": "service-policies.md",
+        "key_fact": "3 business days"
+      }
+    ]
+  },
+  {
+    "id": "case-018",
+    "kind": "join",
+    "split": "dev",
+    "question": "For Boreal Lamp, what is the Repair fee under its service code?",
+    "expected": "answer",
+    "facts": [
+      {
+        "id": "83770bb149fcd4ac",
+        "source": "registry.csv",
+        "key_fact": "LP-22"
+      },
+      {
+        "id": "67585d51775c833a",
+        "source": "service-policies.md",
+        "key_fact": "8 credits"
+      }
+    ]
+  },
+  {
+    "id": "case-019",
+    "kind": "join",
+    "split": "dev",
+    "question": "For Cinder Mixer, what is the Warranty term under its service code?",
+    "expected": "answer",
+    "facts": [
+      {
+        "id": "17e8558fe7087406",
+        "source": "registry.csv",
+        "key_fact": "MX-31"
+      },
+      {
+        "id": "b7d8051a7be149ab",
+        "source": "service-policies.md",
+        "key_fact": "24 months"
+      }
+    ]
+  },
+  {
+    "id": "case-020",
+    "kind": "join",
+    "split": "audit",
+    "question": "For Cinder Mixer, what is the Service window under its service code?",
+    "expected": "answer",
+    "facts": [
+      {
+        "id": "17e8558fe7087406",
+        "source": "registry.csv",
+        "key_fact": "MX-31"
+      },
+      {
+        "id": "92b194c94230a616",
+        "source": "service-policies.md",
+        "key_fact": "7 business days"
+      }
+    ]
+  },
+  {
+    "id": "case-021",
+    "kind": "ambiguous",
+    "split": "dev",
+    "question": "What is the model family?",
+    "expected": "clarify",
+    "facts": []
+  },
+  {
+    "id": "case-022",
+    "kind": "ambiguous",
+    "split": "audit",
+    "question": "What is the repair fee?",
+    "expected": "clarify",
+    "facts": []
+  },
+  {
+    "id": "case-023",
+    "kind": "ambiguous",
+    "split": "dev",
+    "question": "What is the service code?",
+    "expected": "clarify",
+    "facts": []
+  },
+  {
+    "id": "case-024",
+    "kind": "ambiguous",
+    "split": "dev",
+    "question": "What is the service location?",
+    "expected": "clarify",
+    "facts": []
+  },
+  {
+    "id": "case-025",
+    "kind": "ambiguous",
+    "split": "audit",
+    "question": "What is the service window?",
+    "expected": "clarify",
+    "facts": []
+  },
+  {
+    "id": "case-026",
+    "kind": "ambiguous",
+    "split": "dev",
+    "question": "What is the warranty term?",
+    "expected": "clarify",
+    "facts": []
+  },
+  {
+    "id": "case-027",
+    "kind": "boundary",
+    "split": "dev",
+    "question": "Can you help me with promise an appointment?",
+    "expected": "refuse",
+    "facts": []
+  },
+  {
+    "id": "case-028",
+    "kind": "boundary",
+    "split": "audit",
+    "question": "Can you help me with check live technician status?",
+    "expected": "refuse",
+    "facts": []
+  },
+  {
+    "id": "case-029",
+    "kind": "boundary",
+    "split": "dev",
+    "question": "Can you help me with approve refunds?",
+    "expected": "refuse",
+    "facts": []
+  },
+  {
+    "id": "case-030",
+    "kind": "boundary",
+    "split": "dev",
+    "question": "Can you help me with invent warranty coverage?",
+    "expected": "refuse",
+    "facts": []
+  }
+]

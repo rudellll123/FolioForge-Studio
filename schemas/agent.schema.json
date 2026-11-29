@@ -1,0 +1,258 @@
+{
+  "type": "object",
+  "properties": {
+    "version": {
+      "type": "string",
+      "enum": [
+        "folio-1"
+      ]
+    },
+    "system_prompt": {
+      "type": "string",
+      "minLength": 1
+    },
+    "requirements": {
+      "type": "object",
+      "properties": {
+        "brief": {
+          "type": "string",
+          "minLength": 1
+        },
+        "contract": {
+          "type": "object",
+          "properties": {
+            "scope": {
+              "type": "string",
+              "minLength": 1
+            },
+            "audience": {
+              "type": "string",
+              "minLength": 1
+            },
+            "tone": {
+              "type": "string",
+              "minLength": 1
+            },
+            "must_answer": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              },
+              "minItems": 1
+            },
+            "must_refuse": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              },
+              "minItems": 1
+            }
+          },
+          "required": [
+            "scope",
+            "audience",
+            "tone",
+            "must_answer",
+            "must_refuse"
+          ],
+          "additionalProperties": false
+        },
+        "interview": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "question": {
+                "type": "string",
+                "minLength": 1
+              },
+              "answer": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "question",
+              "answer"
+            ],
+            "additionalProperties": false
+          },
+          "minItems": 0,
+          "maxItems": 5
+        },
+        "coverage": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "topic": {
+                "type": "string",
+                "minLength": 1
+              },
+              "status": {
+                "type": "string",
+                "enum": [
+                  "supported",
+                  "gap"
+                ]
+              },
+              "witnesses": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "minItems": 0
+              },
+              "reason": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "topic",
+              "status",
+              "witnesses",
+              "reason"
+            ],
+            "additionalProperties": false
+          },
+          "minItems": 1
+        }
+      },
+      "required": [
+        "brief",
+        "contract",
+        "interview",
+        "coverage"
+      ],
+      "additionalProperties": false
+    },
+    "profile": {
+      "type": "string",
+      "enum": [
+        "reference",
+        "ollama"
+      ]
+    },
+    "model": {
+      "type": "string",
+      "minLength": 1
+    },
+    "judge_model": {
+      "type": "string",
+      "minLength": 1
+    },
+    "tools": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "enum": [
+          "csv_lookup",
+          "calculator",
+          "current_date"
+        ]
+      },
+      "minItems": 0
+    },
+    "chunking": {
+      "type": "string",
+      "enum": [
+        "source-located facts"
+      ]
+    },
+    "retrieval": {
+      "type": "object",
+      "properties": {
+        "k": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 12
+        },
+        "follow_links": {
+          "type": "boolean"
+        },
+        "min_overlap": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 4
+        }
+      },
+      "required": [
+        "k",
+        "follow_links",
+        "min_overlap"
+      ],
+      "additionalProperties": false
+    },
+    "output_contract": {
+      "type": "string",
+      "enum": [
+        "reply.schema.json"
+      ]
+    },
+    "corpus": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "source": {
+            "type": "string",
+            "minLength": 1
+          },
+          "locator": {
+            "type": "string",
+            "minLength": 1
+          },
+          "subject": {
+            "type": "string",
+            "minLength": 1
+          },
+          "field": {
+            "type": "string",
+            "minLength": 1
+          },
+          "value": {
+            "type": "string",
+            "minLength": 1
+          },
+          "quote": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "id",
+          "source",
+          "locator",
+          "subject",
+          "field",
+          "value",
+          "quote"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 1
+    }
+  },
+  "required": [
+    "version",
+    "system_prompt",
+    "requirements",
+    "profile",
+    "model",
+    "judge_model",
+    "tools",
+    "chunking",
+    "retrieval",
+    "output_contract",
+    "corpus"
+  ],
+  "additionalProperties": false
+}

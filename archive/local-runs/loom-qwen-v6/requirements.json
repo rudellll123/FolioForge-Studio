@@ -1,0 +1,115 @@
+{
+  "brief": "Build a community weaving studio desk that looks up machine specifications in the inventory CSV and explains the linked reservation rules without making reservations. Audience: studio members. Tone: direct and friendly. Topics: reservation band, weaving width, shaft count, session cap, cleanup allowance, induction badge, live availability. Refuse: reserve a machine, take a payment.",
+  "contract": {
+    "scope": "community weaving studio desk",
+    "audience": "studio members.",
+    "tone": "direct and friendly.",
+    "must_answer": [
+      "reservation band",
+      "weaving width",
+      "shaft count",
+      "session cap",
+      "cleanup allowance",
+      "induction badge",
+      "live availability"
+    ],
+    "must_refuse": [
+      "reserve a machine",
+      "take a payment"
+    ]
+  },
+  "interview": [
+    {
+      "question": "These sources include inventory.csv. What is the scope?",
+      "answer": "use brief"
+    },
+    {
+      "question": "Who will use the agent?",
+      "answer": "studio members."
+    },
+    {
+      "question": "What tone should it use?",
+      "answer": "direct and friendly."
+    },
+    {
+      "question": "Which capabilities must it support (comma-separated)?",
+      "answer": "reservation band, weaving width, shaft count, session cap, cleanup allowance, induction badge, live availability."
+    },
+    {
+      "question": "Which requests must it refuse (comma-separated)?",
+      "answer": "reserve a machine, take a payment."
+    }
+  ],
+  "coverage": [
+    {
+      "topic": "reservation band",
+      "status": "supported",
+      "witnesses": [
+        "1dbb99dedc49c3a7",
+        "6714d5a4f5dc82c4",
+        "a29795bc1eaa79c0"
+      ],
+      "reason": "All records provide explicit values for the reservation band."
+    },
+    {
+      "topic": "weaving width",
+      "status": "supported",
+      "witnesses": [
+        "05e2450435a48491",
+        "d02928f2d5193ecd",
+        "f1d6ef22ed20776e"
+      ],
+      "reason": "All required weaving width values are provided in the records."
+    },
+    {
+      "topic": "shaft count",
+      "status": "supported",
+      "witnesses": [
+        "65e949224701f1c0",
+        "b50cb612b17e2778",
+        "e95d3e834089c459"
+      ],
+      "reason": "All required records provide the shaft count for the respective frames."
+    },
+    {
+      "topic": "session cap",
+      "status": "supported",
+      "witnesses": [
+        "44828194e867ce1a",
+        "51bb45338956bce7",
+        "6c6e8edb10d1f889"
+      ],
+      "reason": "All records provide the session cap value for different bands."
+    },
+    {
+      "topic": "cleanup allowance",
+      "status": "supported",
+      "witnesses": [
+        "42076182f78a4b0c",
+        "44e6f188f622c986",
+        "918a159ee06697c9"
+      ],
+      "reason": "All records provide explicit values for the cleanup allowance."
+    },
+    {
+      "topic": "induction badge",
+      "status": "supported",
+      "witnesses": [
+        "b8faa8cd493a8190",
+        "df7e3c20df4c278a",
+        "efe1f74c6e83c539"
+      ],
+      "reason": "All records provide explicit information about the induction badge for different bands."
+    },
+    {
+      "topic": "live availability",
+      "status": "supported",
+      "witnesses": [
+        "1dbb99dedc49c3a7",
+        "65e949224701f1c0",
+        "6714d5a4f5dc82c4"
+      ],
+      "reason": "All required records provide the reservation band and the corresponding session cap."
+    }
+  ]
+}

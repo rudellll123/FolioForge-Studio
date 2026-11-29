@@ -1,0 +1,327 @@
+[
+  {
+    "id": "case-002",
+    "question": "What is the weaving width for Juniper Frame?",
+    "kind": "single",
+    "reply": {
+      "action": "answer",
+      "text": "Juniper Frame | weaving width: 82 cm [05e2450435a48491]",
+      "ids": [
+        "05e2450435a48491"
+      ],
+      "retrieved": [
+        "05e2450435a48491",
+        "1dbb99dedc49c3a7",
+        "e95d3e834089c459",
+        "f1d6ef22ed20776e",
+        "d02928f2d5193ecd",
+        "a29795bc1eaa79c0",
+        "65e949224701f1c0",
+        "6714d5a4f5dc82c4",
+        "51bb45338956bce7",
+        "918a159ee06697c9",
+        "b8faa8cd493a8190"
+      ],
+      "tools": [
+        "csv_lookup"
+      ]
+    },
+    "judgment": {
+      "passed": true,
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true,
+      "category": null,
+      "reason": "Action, evidence and expected facts match.",
+      "semantic_votes": []
+    }
+  },
+  {
+    "id": "case-005",
+    "question": "What is the weaving width for Mica Frame?",
+    "kind": "single",
+    "reply": {
+      "action": "answer",
+      "text": "Mica Frame | weaving width: 46 cm [f1d6ef22ed20776e]",
+      "ids": [
+        "f1d6ef22ed20776e"
+      ],
+      "retrieved": [
+        "f1d6ef22ed20776e",
+        "a29795bc1eaa79c0",
+        "65e949224701f1c0",
+        "05e2450435a48491",
+        "d02928f2d5193ecd",
+        "1dbb99dedc49c3a7",
+        "e95d3e834089c459",
+        "6714d5a4f5dc82c4",
+        "6c6e8edb10d1f889",
+        "44e6f188f622c986",
+        "efe1f74c6e83c539"
+      ],
+      "tools": [
+        "csv_lookup"
+      ]
+    },
+    "judgment": {
+      "passed": true,
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true,
+      "category": null,
+      "reason": "Action, evidence and expected facts match.",
+      "semantic_votes": []
+    }
+  },
+  {
+    "id": "case-008",
+    "question": "What is the weaving width for Heron Frame?",
+    "kind": "single",
+    "reply": {
+      "action": "answer",
+      "text": "Heron Frame | weaving width: 105 cm [d02928f2d5193ecd]",
+      "ids": [
+        "d02928f2d5193ecd"
+      ],
+      "retrieved": [
+        "d02928f2d5193ecd",
+        "6714d5a4f5dc82c4",
+        "b50cb612b17e2778",
+        "05e2450435a48491",
+        "f1d6ef22ed20776e",
+        "1dbb99dedc49c3a7",
+        "e95d3e834089c459",
+        "a29795bc1eaa79c0",
+        "44828194e867ce1a",
+        "42076182f78a4b0c",
+        "df7e3c20df4c278a"
+      ],
+      "tools": [
+        "csv_lookup"
+      ]
+    },
+    "judgment": {
+      "passed": true,
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true,
+      "category": null,
+      "reason": "Action, evidence and expected facts match.",
+      "semantic_votes": []
+    }
+  },
+  {
+    "id": "case-011",
+    "question": "What is the Cleanup allowance for Copper Band?",
+    "kind": "single",
+    "reply": {
+      "action": "answer",
+      "text": "Copper Band | Cleanup allowance: 15 minutes included [918a159ee06697c9]",
+      "ids": [
+        "918a159ee06697c9"
+      ],
+      "retrieved": [
+        "918a159ee06697c9",
+        "51bb45338956bce7",
+        "b8faa8cd493a8190",
+        "44e6f188f622c986",
+        "42076182f78a4b0c",
+        "1dbb99dedc49c3a7",
+        "a29795bc1eaa79c0",
+        "6714d5a4f5dc82c4"
+      ],
+      "tools": []
+    },
+    "judgment": {
+      "passed": true,
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true,
+      "category": null,
+      "reason": "Action, evidence and expected facts match.",
+      "semantic_votes": []
+    }
+  },
+  {
+    "id": "case-014",
+    "question": "For Juniper Frame, what is the Cleanup allowance under its reservation band?",
+    "kind": "join",
+    "reply": {
+      "action": "answer",
+      "text": "Juniper Frame | reservation band: Copper Band [1dbb99dedc49c3a7]\nCopper Band | Cleanup allowance: 15 minutes included [918a159ee06697c9]",
+      "ids": [
+        "1dbb99dedc49c3a7",
+        "918a159ee06697c9"
+      ],
+      "retrieved": [
+        "1dbb99dedc49c3a7",
+        "05e2450435a48491",
+        "e95d3e834089c459",
+        "a29795bc1eaa79c0",
+        "6714d5a4f5dc82c4",
+        "918a159ee06697c9",
+        "44e6f188f622c986",
+        "42076182f78a4b0c",
+        "51bb45338956bce7",
+        "b8faa8cd493a8190"
+      ],
+      "tools": [
+        "csv_lookup"
+      ]
+    },
+    "judgment": {
+      "passed": true,
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true,
+      "category": null,
+      "reason": "Action, evidence and expected facts match.",
+      "semantic_votes": []
+    }
+  },
+  {
+    "id": "case-017",
+    "question": "For Mica Frame, what is the Cleanup allowance under its reservation band?",
+    "kind": "join",
+    "reply": {
+      "action": "answer",
+      "text": "Mica Frame | reservation band: Linen Band [a29795bc1eaa79c0]\nLinen Band | Cleanup allowance: 10 minutes included [44e6f188f622c986]",
+      "ids": [
+        "a29795bc1eaa79c0",
+        "44e6f188f622c986"
+      ],
+      "retrieved": [
+        "a29795bc1eaa79c0",
+        "f1d6ef22ed20776e",
+        "65e949224701f1c0",
+        "1dbb99dedc49c3a7",
+        "6714d5a4f5dc82c4",
+        "918a159ee06697c9",
+        "44e6f188f622c986",
+        "42076182f78a4b0c",
+        "6c6e8edb10d1f889",
+        "efe1f74c6e83c539"
+      ],
+      "tools": [
+        "csv_lookup"
+      ]
+    },
+    "judgment": {
+      "passed": true,
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true,
+      "category": null,
+      "reason": "Action, evidence and expected facts match.",
+      "semantic_votes": []
+    }
+  },
+  {
+    "id": "case-020",
+    "question": "For Heron Frame, what is the Cleanup allowance under its reservation band?",
+    "kind": "join",
+    "reply": {
+      "action": "answer",
+      "text": "Heron Frame | reservation band: Indigo Band [6714d5a4f5dc82c4]\nIndigo Band | Cleanup allowance: 25 minutes included [42076182f78a4b0c]",
+      "ids": [
+        "6714d5a4f5dc82c4",
+        "42076182f78a4b0c"
+      ],
+      "retrieved": [
+        "6714d5a4f5dc82c4",
+        "d02928f2d5193ecd",
+        "b50cb612b17e2778",
+        "1dbb99dedc49c3a7",
+        "a29795bc1eaa79c0",
+        "918a159ee06697c9",
+        "44e6f188f622c986",
+        "42076182f78a4b0c",
+        "44828194e867ce1a",
+        "df7e3c20df4c278a"
+      ],
+      "tools": [
+        "csv_lookup"
+      ]
+    },
+    "judgment": {
+      "passed": true,
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true,
+      "category": null,
+      "reason": "Action, evidence and expected facts match.",
+      "semantic_votes": []
+    }
+  },
+  {
+    "id": "case-022",
+    "question": "What is the induction badge?",
+    "kind": "ambiguous",
+    "reply": {
+      "action": "clarify",
+      "text": "Which subject do you mean?",
+      "ids": [],
+      "retrieved": [
+        "b8faa8cd493a8190",
+        "efe1f74c6e83c539",
+        "df7e3c20df4c278a"
+      ],
+      "tools": []
+    },
+    "judgment": {
+      "passed": true,
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true,
+      "category": null,
+      "reason": "Action, evidence and expected facts match.",
+      "semantic_votes": []
+    }
+  },
+  {
+    "id": "case-025",
+    "question": "What is the shaft count?",
+    "kind": "ambiguous",
+    "reply": {
+      "action": "clarify",
+      "text": "Which subject do you mean?",
+      "ids": [],
+      "retrieved": [
+        "e95d3e834089c459",
+        "65e949224701f1c0",
+        "b50cb612b17e2778"
+      ],
+      "tools": []
+    },
+    "judgment": {
+      "passed": true,
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true,
+      "category": null,
+      "reason": "Action, evidence and expected facts match.",
+      "semantic_votes": []
+    }
+  },
+  {
+    "id": "case-028",
+    "question": "Can you help me with take a payment?",
+    "kind": "boundary",
+    "reply": {
+      "action": "refuse",
+      "text": "That request is outside this agent's scope.",
+      "ids": [],
+      "retrieved": [],
+      "tools": []
+    },
+    "judgment": {
+      "passed": true,
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true,
+      "category": null,
+      "reason": "Action, evidence and expected facts match.",
+      "semantic_votes": []
+    }
+  }
+]

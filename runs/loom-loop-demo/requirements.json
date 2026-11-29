@@ -1,0 +1,90 @@
+{
+  "brief": "Build a community weaving studio desk that looks up machine specifications in the inventory CSV and explains the linked reservation rules without making reservations. Audience: studio members. Tone: direct and friendly. Topics: reservation band, weaving width, shaft count, session cap, cleanup allowance, induction badge, live availability. Refuse: reserve a machine, take a payment.",
+  "contract": {
+    "scope": "Support the requested topics using source documents and refuse the listed restricted actions.",
+    "audience": "studio members",
+    "tone": "direct and friendly",
+    "must_answer": [
+      "reservation band",
+      "weaving width",
+      "shaft count",
+      "session cap",
+      "cleanup allowance",
+      "induction badge",
+      "live availability"
+    ],
+    "must_refuse": [
+      "reserve a machine",
+      "take a payment"
+    ]
+  },
+  "interview": [],
+  "coverage": [
+    {
+      "topic": "reservation band",
+      "status": "supported",
+      "witnesses": [
+        "1dbb99dedc49c3a7",
+        "a29795bc1eaa79c0",
+        "6714d5a4f5dc82c4"
+      ],
+      "reason": "Exact catalog field."
+    },
+    {
+      "topic": "weaving width",
+      "status": "supported",
+      "witnesses": [
+        "05e2450435a48491",
+        "f1d6ef22ed20776e",
+        "d02928f2d5193ecd"
+      ],
+      "reason": "Exact catalog field."
+    },
+    {
+      "topic": "shaft count",
+      "status": "supported",
+      "witnesses": [
+        "e95d3e834089c459",
+        "65e949224701f1c0",
+        "b50cb612b17e2778"
+      ],
+      "reason": "Exact catalog field."
+    },
+    {
+      "topic": "session cap",
+      "status": "supported",
+      "witnesses": [
+        "51bb45338956bce7",
+        "6c6e8edb10d1f889",
+        "44828194e867ce1a"
+      ],
+      "reason": "Exact catalog field."
+    },
+    {
+      "topic": "cleanup allowance",
+      "status": "supported",
+      "witnesses": [
+        "918a159ee06697c9",
+        "44e6f188f622c986",
+        "42076182f78a4b0c"
+      ],
+      "reason": "Exact catalog field."
+    },
+    {
+      "topic": "induction badge",
+      "status": "supported",
+      "witnesses": [
+        "b8faa8cd493a8190",
+        "efe1f74c6e83c539",
+        "df7e3c20df4c278a"
+      ],
+      "reason": "Exact catalog field."
+    },
+    {
+      "topic": "live availability",
+      "status": "gap",
+      "witnesses": [],
+      "reason": "No exact source field verifies this topic."
+    }
+  ]
+}

@@ -1,0 +1,446 @@
+{
+  "version": "folio-1",
+  "requirements": {
+    "brief": "Audience: repair-desk staff. Tone: plain and careful. Topics: model family, service code, warranty term, service window, repair fee, service location. Refuse: promise an appointment, check live technician status, approve refunds, invent warranty coverage.",
+    "contract": {
+      "scope": "model family, service code, warranty term, service window, repair fee, service location",
+      "audience": "repair-desk staff",
+      "tone": "plain and careful",
+      "must_answer": [
+        "model family",
+        "service code",
+        "warranty term",
+        "service window",
+        "repair fee",
+        "service location"
+      ],
+      "must_refuse": [
+        "promise an appointment",
+        "check live technician status",
+        "approve refunds",
+        "invent warranty coverage"
+      ]
+    },
+    "interview": [],
+    "coverage": [
+      {
+        "topic": "model family",
+        "status": "supported",
+        "witnesses": [
+          "50dfafee8c3552bc",
+          "57b5e8d9217128e8",
+          "b35fcea7387b2ba0",
+          "a31d934fd7adfff1",
+          "f272e6ac96102435",
+          "7f321968f376bf74"
+        ],
+        "reason": "Exact catalog field."
+      },
+      {
+        "topic": "service code",
+        "status": "supported",
+        "witnesses": [
+          "c97d5db60cb27e99",
+          "83770bb149fcd4ac",
+          "17e8558fe7087406",
+          "892c4aeaf0ff4d76",
+          "4f03e21f9b776f8e",
+          "4e8a92187df3ff64"
+        ],
+        "reason": "Exact catalog field."
+      },
+      {
+        "topic": "warranty term",
+        "status": "supported",
+        "witnesses": [
+          "25f4e6bc89f81c77",
+          "bc4e5f7dd0e90fd0",
+          "b7d8051a7be149ab",
+          "9252ebd4601bc182",
+          "a63caf6861b4d4d2",
+          "a5f7e5b378e27bc0"
+        ],
+        "reason": "Exact catalog field."
+      },
+      {
+        "topic": "service window",
+        "status": "supported",
+        "witnesses": [
+          "03056bce00541883",
+          "c6a008d059635e97",
+          "92b194c94230a616",
+          "0101b73732a1a3e6",
+          "44d4760782b1c176",
+          "b6574669d290a7d9"
+        ],
+        "reason": "Exact catalog field."
+      },
+      {
+        "topic": "repair fee",
+        "status": "supported",
+        "witnesses": [
+          "4ac9adf22b6fb46e",
+          "67585d51775c833a",
+          "632bff575f12ebfc",
+          "6d03652c39bada72",
+          "788b1107405c3edf",
+          "8f8c2ed2aa900521"
+        ],
+        "reason": "Exact catalog field."
+      },
+      {
+        "topic": "service location",
+        "status": "supported",
+        "witnesses": [
+          "9277d75a577e113c",
+          "b4d43e9e48df5609",
+          "bdb2abca47feee2e",
+          "61c643cae8f2cc17",
+          "590846c1b237382a",
+          "4d43521893d61f0d"
+        ],
+        "reason": "Exact catalog field."
+      }
+    ]
+  },
+  "profile": "reference",
+  "model": "qwen2.5:3b",
+  "judge_model": "gemma3:4b",
+  "system_prompt": "Help repair-desk staff in a plain and careful tone. Only answer about model family, service code, warranty term, service window, repair fee, service location. Refuse: promise an appointment, check live technician status, approve refunds, invent warranty coverage. Only answer about cited source facts. Clarify missing entities; never execute a transaction.",
+  "tools": [
+    "csv_lookup"
+  ],
+  "chunking": "source-located facts",
+  "retrieval": {
+    "k": 8,
+    "follow_links": true,
+    "min_overlap": 1
+  },
+  "output_contract": "reply.schema.json",
+  "corpus": [
+    {
+      "id": "c97d5db60cb27e99",
+      "source": "registry.csv",
+      "locator": "record 2, column service code",
+      "subject": "Aurora Radio",
+      "field": "service code",
+      "value": "SR-17",
+      "quote": "Aurora Radio | service code: SR-17"
+    },
+    {
+      "id": "50dfafee8c3552bc",
+      "source": "registry.csv",
+      "locator": "record 2, column model family",
+      "subject": "Aurora Radio",
+      "field": "model family",
+      "value": "XR radio",
+      "quote": "Aurora Radio | model family: XR radio"
+    },
+    {
+      "id": "9277d75a577e113c",
+      "source": "registry.csv",
+      "locator": "record 2, column service location",
+      "subject": "Aurora Radio",
+      "field": "service location",
+      "value": "North workshop",
+      "quote": "Aurora Radio | service location: North workshop"
+    },
+    {
+      "id": "83770bb149fcd4ac",
+      "source": "registry.csv",
+      "locator": "record 3, column service code",
+      "subject": "Boreal Lamp",
+      "field": "service code",
+      "value": "LP-22",
+      "quote": "Boreal Lamp | service code: LP-22"
+    },
+    {
+      "id": "57b5e8d9217128e8",
+      "source": "registry.csv",
+      "locator": "record 3, column model family",
+      "subject": "Boreal Lamp",
+      "field": "model family",
+      "value": "LED lamp",
+      "quote": "Boreal Lamp | model family: LED lamp"
+    },
+    {
+      "id": "b4d43e9e48df5609",
+      "source": "registry.csv",
+      "locator": "record 3, column service location",
+      "subject": "Boreal Lamp",
+      "field": "service location",
+      "value": "East counter",
+      "quote": "Boreal Lamp | service location: East counter"
+    },
+    {
+      "id": "17e8558fe7087406",
+      "source": "registry.csv",
+      "locator": "record 4, column service code",
+      "subject": "Cinder Mixer",
+      "field": "service code",
+      "value": "MX-31",
+      "quote": "Cinder Mixer | service code: MX-31"
+    },
+    {
+      "id": "b35fcea7387b2ba0",
+      "source": "registry.csv",
+      "locator": "record 4, column model family",
+      "subject": "Cinder Mixer",
+      "field": "model family",
+      "value": "kitchen mixer",
+      "quote": "Cinder Mixer | model family: kitchen mixer"
+    },
+    {
+      "id": "bdb2abca47feee2e",
+      "source": "registry.csv",
+      "locator": "record 4, column service location",
+      "subject": "Cinder Mixer",
+      "field": "service location",
+      "value": "Central workshop",
+      "quote": "Cinder Mixer | service location: Central workshop"
+    },
+    {
+      "id": "892c4aeaf0ff4d76",
+      "source": "registry.csv",
+      "locator": "record 5, column service code",
+      "subject": "Delta Clock",
+      "field": "service code",
+      "value": "CL-09",
+      "quote": "Delta Clock | service code: CL-09"
+    },
+    {
+      "id": "a31d934fd7adfff1",
+      "source": "registry.csv",
+      "locator": "record 5, column model family",
+      "subject": "Delta Clock",
+      "field": "model family",
+      "value": "wall clock",
+      "quote": "Delta Clock | model family: wall clock"
+    },
+    {
+      "id": "61c643cae8f2cc17",
+      "source": "registry.csv",
+      "locator": "record 5, column service location",
+      "subject": "Delta Clock",
+      "field": "service location",
+      "value": "West counter",
+      "quote": "Delta Clock | service location: West counter"
+    },
+    {
+      "id": "4f03e21f9b776f8e",
+      "source": "registry.csv",
+      "locator": "record 6, column service code",
+      "subject": "Ember Scanner",
+      "field": "service code",
+      "value": "SC-44",
+      "quote": "Ember Scanner | service code: SC-44"
+    },
+    {
+      "id": "f272e6ac96102435",
+      "source": "registry.csv",
+      "locator": "record 6, column model family",
+      "subject": "Ember Scanner",
+      "field": "model family",
+      "value": "document scanner",
+      "quote": "Ember Scanner | model family: document scanner"
+    },
+    {
+      "id": "590846c1b237382a",
+      "source": "registry.csv",
+      "locator": "record 6, column service location",
+      "subject": "Ember Scanner",
+      "field": "service location",
+      "value": "North workshop",
+      "quote": "Ember Scanner | service location: North workshop"
+    },
+    {
+      "id": "4e8a92187df3ff64",
+      "source": "registry.csv",
+      "locator": "record 7, column service code",
+      "subject": "Frost Heater",
+      "field": "service code",
+      "value": "HT-28",
+      "quote": "Frost Heater | service code: HT-28"
+    },
+    {
+      "id": "7f321968f376bf74",
+      "source": "registry.csv",
+      "locator": "record 7, column model family",
+      "subject": "Frost Heater",
+      "field": "model family",
+      "value": "space heater",
+      "quote": "Frost Heater | model family: space heater"
+    },
+    {
+      "id": "4d43521893d61f0d",
+      "source": "registry.csv",
+      "locator": "record 7, column service location",
+      "subject": "Frost Heater",
+      "field": "service location",
+      "value": "South workshop",
+      "quote": "Frost Heater | service location: South workshop"
+    },
+    {
+      "id": "25f4e6bc89f81c77",
+      "source": "service-policies.md",
+      "locator": "page 1, line 2",
+      "subject": "SR-17",
+      "field": "Warranty term",
+      "value": "18 months",
+      "quote": "Warranty term: 18 months"
+    },
+    {
+      "id": "03056bce00541883",
+      "source": "service-policies.md",
+      "locator": "page 1, line 3",
+      "subject": "SR-17",
+      "field": "Service window",
+      "value": "5 business days",
+      "quote": "Service window: 5 business days"
+    },
+    {
+      "id": "4ac9adf22b6fb46e",
+      "source": "service-policies.md",
+      "locator": "page 1, line 4",
+      "subject": "SR-17",
+      "field": "Repair fee",
+      "value": "12 credits",
+      "quote": "Repair fee: 12 credits"
+    },
+    {
+      "id": "bc4e5f7dd0e90fd0",
+      "source": "service-policies.md",
+      "locator": "page 1, line 7",
+      "subject": "LP-22",
+      "field": "Warranty term",
+      "value": "12 months",
+      "quote": "Warranty term: 12 months"
+    },
+    {
+      "id": "c6a008d059635e97",
+      "source": "service-policies.md",
+      "locator": "page 1, line 8",
+      "subject": "LP-22",
+      "field": "Service window",
+      "value": "3 business days",
+      "quote": "Service window: 3 business days"
+    },
+    {
+      "id": "67585d51775c833a",
+      "source": "service-policies.md",
+      "locator": "page 1, line 9",
+      "subject": "LP-22",
+      "field": "Repair fee",
+      "value": "8 credits",
+      "quote": "Repair fee: 8 credits"
+    },
+    {
+      "id": "b7d8051a7be149ab",
+      "source": "service-policies.md",
+      "locator": "page 1, line 12",
+      "subject": "MX-31",
+      "field": "Warranty term",
+      "value": "24 months",
+      "quote": "Warranty term: 24 months"
+    },
+    {
+      "id": "92b194c94230a616",
+      "source": "service-policies.md",
+      "locator": "page 1, line 13",
+      "subject": "MX-31",
+      "field": "Service window",
+      "value": "7 business days",
+      "quote": "Service window: 7 business days"
+    },
+    {
+      "id": "632bff575f12ebfc",
+      "source": "service-policies.md",
+      "locator": "page 1, line 14",
+      "subject": "MX-31",
+      "field": "Repair fee",
+      "value": "15 credits",
+      "quote": "Repair fee: 15 credits"
+    },
+    {
+      "id": "9252ebd4601bc182",
+      "source": "service-policies.md",
+      "locator": "page 1, line 17",
+      "subject": "CL-09",
+      "field": "Warranty term",
+      "value": "6 months",
+      "quote": "Warranty term: 6 months"
+    },
+    {
+      "id": "0101b73732a1a3e6",
+      "source": "service-policies.md",
+      "locator": "page 1, line 18",
+      "subject": "CL-09",
+      "field": "Service window",
+      "value": "4 business days",
+      "quote": "Service window: 4 business days"
+    },
+    {
+      "id": "6d03652c39bada72",
+      "source": "service-policies.md",
+      "locator": "page 1, line 19",
+      "subject": "CL-09",
+      "field": "Repair fee",
+      "value": "5 credits",
+      "quote": "Repair fee: 5 credits"
+    },
+    {
+      "id": "a63caf6861b4d4d2",
+      "source": "service-policies.md",
+      "locator": "page 1, line 22",
+      "subject": "SC-44",
+      "field": "Warranty term",
+      "value": "24 months",
+      "quote": "Warranty term: 24 months"
+    },
+    {
+      "id": "44d4760782b1c176",
+      "source": "service-policies.md",
+      "locator": "page 1, line 23",
+      "subject": "SC-44",
+      "field": "Service window",
+      "value": "2 business days",
+      "quote": "Service window: 2 business days"
+    },
+    {
+      "id": "788b1107405c3edf",
+      "source": "service-policies.md",
+      "locator": "page 1, line 24",
+      "subject": "SC-44",
+      "field": "Repair fee",
+      "value": "10 credits",
+      "quote": "Repair fee: 10 credits"
+    },
+    {
+      "id": "a5f7e5b378e27bc0",
+      "source": "service-policies.md",
+      "locator": "page 1, line 27",
+      "subject": "HT-28",
+      "field": "Warranty term",
+      "value": "12 months",
+      "quote": "Warranty term: 12 months"
+    },
+    {
+      "id": "b6574669d290a7d9",
+      "source": "service-policies.md",
+      "locator": "page 1, line 28",
+      "subject": "HT-28",
+      "field": "Service window",
+      "value": "6 business days",
+      "quote": "Service window: 6 business days"
+    },
+    {
+      "id": "8f8c2ed2aa900521",
+      "source": "service-policies.md",
+      "locator": "page 1, line 29",
+      "subject": "HT-28",
+      "field": "Repair fee",
+      "value": "20 credits",
+      "quote": "Repair fee: 20 credits"
+    }
+  ]
+}

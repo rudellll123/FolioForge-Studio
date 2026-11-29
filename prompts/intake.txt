@@ -1,0 +1,1 @@
+Extract every requested capability, including unsupported ones, from the brief and interview. Never infer requested topics from the source catalog alone. Each must_answer entry should be one short, independently checkable topic. Preserve scope exclusions, audience, tone and transactional limits.

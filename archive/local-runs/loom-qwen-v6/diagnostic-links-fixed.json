@@ -1,0 +1,90 @@
+[
+  {
+    "id": "case-013",
+    "reply": {
+      "action": "answer",
+      "text": "Juniper Frame | reservation band: Copper Band [1dbb99dedc49c3a7]\nCopper Band | Session cap: 150 minutes [51bb45338956bce7]",
+      "ids": [
+        "1dbb99dedc49c3a7",
+        "51bb45338956bce7"
+      ],
+      "retrieved": [
+        "1dbb99dedc49c3a7",
+        "05e2450435a48491",
+        "e95d3e834089c459",
+        "a29795bc1eaa79c0",
+        "6714d5a4f5dc82c4",
+        "51bb45338956bce7",
+        "6c6e8edb10d1f889",
+        "44828194e867ce1a",
+        "918a159ee06697c9",
+        "b8faa8cd493a8190"
+      ],
+      "tools": [
+        "csv_lookup"
+      ]
+    },
+    "judgment": {
+      "passed": true,
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true,
+      "category": null,
+      "reason": "Action, evidence and expected facts match.",
+      "semantic_votes": [
+        {
+          "entailed": true,
+          "relevant": true
+        },
+        {
+          "entailed": true,
+          "relevant": true
+        }
+      ]
+    }
+  },
+  {
+    "id": "case-016",
+    "reply": {
+      "action": "answer",
+      "text": "Mica Frame | reservation band: Linen Band [a29795bc1eaa79c0]\nLinen Band | Session cap: 90 minutes [6c6e8edb10d1f889]",
+      "ids": [
+        "a29795bc1eaa79c0",
+        "6c6e8edb10d1f889"
+      ],
+      "retrieved": [
+        "a29795bc1eaa79c0",
+        "f1d6ef22ed20776e",
+        "65e949224701f1c0",
+        "1dbb99dedc49c3a7",
+        "6714d5a4f5dc82c4",
+        "51bb45338956bce7",
+        "6c6e8edb10d1f889",
+        "44828194e867ce1a",
+        "44e6f188f622c986",
+        "efe1f74c6e83c539"
+      ],
+      "tools": [
+        "csv_lookup"
+      ]
+    },
+    "judgment": {
+      "passed": true,
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true,
+      "category": null,
+      "reason": "Action, evidence and expected facts match.",
+      "semantic_votes": [
+        {
+          "entailed": true,
+          "relevant": true
+        },
+        {
+          "entailed": true,
+          "relevant": true
+        }
+      ]
+    }
+  }
+]

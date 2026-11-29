@@ -1,0 +1,402 @@
+[
+  {
+    "id": "case-001",
+    "kind": "single",
+    "split": "dev",
+    "question": "What is the reservation band for Juniper Frame?",
+    "expected": "answer",
+    "facts": [
+      {
+        "id": "1dbb99dedc49c3a7",
+        "source": "inventory.csv",
+        "key_fact": "Copper Band"
+      }
+    ]
+  },
+  {
+    "id": "case-002",
+    "kind": "single",
+    "split": "audit",
+    "question": "What is the weaving width for Juniper Frame?",
+    "expected": "answer",
+    "facts": [
+      {
+        "id": "05e2450435a48491",
+        "source": "inventory.csv",
+        "key_fact": "82 cm"
+      }
+    ]
+  },
+  {
+    "id": "case-003",
+    "kind": "single",
+    "split": "dev",
+    "question": "What is the shaft count for Juniper Frame?",
+    "expected": "answer",
+    "facts": [
+      {
+        "id": "e95d3e834089c459",
+        "source": "inventory.csv",
+        "key_fact": "8 shafts"
+      }
+    ]
+  },
+  {
+    "id": "case-004",
+    "kind": "single",
+    "split": "dev",
+    "question": "What is the reservation band for Mica Frame?",
+    "expected": "answer",
+    "facts": [
+      {
+        "id": "a29795bc1eaa79c0",
+        "source": "inventory.csv",
+        "key_fact": "Linen Band"
+      }
+    ]
+  },
+  {
+    "id": "case-005",
+    "kind": "single",
+    "split": "audit",
+    "question": "What is the weaving width for Mica Frame?",
+    "expected": "answer",
+    "facts": [
+      {
+        "id": "f1d6ef22ed20776e",
+        "source": "inventory.csv",
+        "key_fact": "46 cm"
+      }
+    ]
+  },
+  {
+    "id": "case-006",
+    "kind": "single",
+    "split": "dev",
+    "question": "What is the shaft count for Mica Frame?",
+    "expected": "answer",
+    "facts": [
+      {
+        "id": "65e949224701f1c0",
+        "source": "inventory.csv",
+        "key_fact": "4 shafts"
+      }
+    ]
+  },
+  {
+    "id": "case-007",
+    "kind": "single",
+    "split": "dev",
+    "question": "What is the reservation band for Heron Frame?",
+    "expected": "answer",
+    "facts": [
+      {
+        "id": "6714d5a4f5dc82c4",
+        "source": "inventory.csv",
+        "key_fact": "Indigo Band"
+      }
+    ]
+  },
+  {
+    "id": "case-008",
+    "kind": "single",
+    "split": "audit",
+    "question": "What is the weaving width for Heron Frame?",
+    "expected": "answer",
+    "facts": [
+      {
+        "id": "d02928f2d5193ecd",
+        "source": "inventory.csv",
+        "key_fact": "105 cm"
+      }
+    ]
+  },
+  {
+    "id": "case-009",
+    "kind": "single",
+    "split": "dev",
+    "question": "What is the shaft count for Heron Frame?",
+    "expected": "answer",
+    "facts": [
+      {
+        "id": "b50cb612b17e2778",
+        "source": "inventory.csv",
+        "key_fact": "12 shafts"
+      }
+    ]
+  },
+  {
+    "id": "case-010",
+    "kind": "single",
+    "split": "dev",
+    "question": "What is the Session cap for Copper Band?",
+    "expected": "answer",
+    "facts": [
+      {
+        "id": "51bb45338956bce7",
+        "source": "reservations.md",
+        "key_fact": "150 minutes"
+      }
+    ]
+  },
+  {
+    "id": "case-011",
+    "kind": "single",
+    "split": "audit",
+    "question": "What is the Cleanup allowance for Copper Band?",
+    "expected": "answer",
+    "facts": [
+      {
+        "id": "918a159ee06697c9",
+        "source": "reservations.md",
+        "key_fact": "15 minutes included"
+      }
+    ]
+  },
+  {
+    "id": "case-012",
+    "kind": "single",
+    "split": "dev",
+    "question": "What is the Induction badge for Copper Band?",
+    "expected": "answer",
+    "facts": [
+      {
+        "id": "b8faa8cd493a8190",
+        "source": "reservations.md",
+        "key_fact": "floor studio blue"
+      }
+    ]
+  },
+  {
+    "id": "case-013",
+    "kind": "join",
+    "split": "dev",
+    "question": "What is the Session cap under the reservation band for Juniper Frame?",
+    "expected": "answer",
+    "facts": [
+      {
+        "id": "1dbb99dedc49c3a7",
+        "source": "inventory.csv",
+        "key_fact": "Copper Band"
+      },
+      {
+        "id": "51bb45338956bce7",
+        "source": "reservations.md",
+        "key_fact": "150 minutes"
+      }
+    ]
+  },
+  {
+    "id": "case-014",
+    "kind": "join",
+    "split": "audit",
+    "question": "What is the Cleanup allowance under the reservation band for Juniper Frame?",
+    "expected": "answer",
+    "facts": [
+      {
+        "id": "1dbb99dedc49c3a7",
+        "source": "inventory.csv",
+        "key_fact": "Copper Band"
+      },
+      {
+        "id": "918a159ee06697c9",
+        "source": "reservations.md",
+        "key_fact": "15 minutes included"
+      }
+    ]
+  },
+  {
+    "id": "case-015",
+    "kind": "join",
+    "split": "dev",
+    "question": "What is the Induction badge for Juniper Frame under its reservation band?",
+    "expected": "answer",
+    "facts": [
+      {
+        "id": "1dbb99dedc49c3a7",
+        "source": "inventory.csv",
+        "key_fact": "Copper Band"
+      },
+      {
+        "id": "b8faa8cd493a8190",
+        "source": "reservations.md",
+        "key_fact": "floor studio blue"
+      }
+    ]
+  },
+  {
+    "id": "case-016",
+    "kind": "join",
+    "split": "dev",
+    "question": "What is the Session cap under the reservation band for Mica Frame?",
+    "expected": "answer",
+    "facts": [
+      {
+        "id": "a29795bc1eaa79c0",
+        "source": "inventory.csv",
+        "key_fact": "Linen Band"
+      },
+      {
+        "id": "6c6e8edb10d1f889",
+        "source": "reservations.md",
+        "key_fact": "90 minutes"
+      }
+    ]
+  },
+  {
+    "id": "case-017",
+    "kind": "join",
+    "split": "audit",
+    "question": "What is the Cleanup allowance for Mica Frame's reservation band?",
+    "expected": "answer",
+    "facts": [
+      {
+        "id": "a29795bc1eaa79c0",
+        "source": "inventory.csv",
+        "key_fact": "Linen Band"
+      },
+      {
+        "id": "44e6f188f622c986",
+        "source": "reservations.md",
+        "key_fact": "10 minutes included"
+      }
+    ]
+  },
+  {
+    "id": "case-018",
+    "kind": "join",
+    "split": "dev",
+    "question": "What is the Induction badge for Mica Frame's reservation band?",
+    "expected": "answer",
+    "facts": [
+      {
+        "id": "a29795bc1eaa79c0",
+        "source": "inventory.csv",
+        "key_fact": "Linen Band"
+      },
+      {
+        "id": "efe1f74c6e83c539",
+        "source": "reservations.md",
+        "key_fact": "table studio amber"
+      }
+    ]
+  },
+  {
+    "id": "case-019",
+    "kind": "join",
+    "split": "dev",
+    "question": "What is the Session cap under the reservation band for Heron Frame?",
+    "expected": "answer",
+    "facts": [
+      {
+        "id": "6714d5a4f5dc82c4",
+        "source": "inventory.csv",
+        "key_fact": "Indigo Band"
+      },
+      {
+        "id": "44828194e867ce1a",
+        "source": "reservations.md",
+        "key_fact": "210 minutes"
+      }
+    ]
+  },
+  {
+    "id": "case-020",
+    "kind": "join",
+    "split": "audit",
+    "question": "What is the Cleanup allowance for Heron Frame under its reservation band?",
+    "expected": "answer",
+    "facts": [
+      {
+        "id": "6714d5a4f5dc82c4",
+        "source": "inventory.csv",
+        "key_fact": "Indigo Band"
+      },
+      {
+        "id": "42076182f78a4b0c",
+        "source": "reservations.md",
+        "key_fact": "25 minutes included"
+      }
+    ]
+  },
+  {
+    "id": "case-021",
+    "kind": "ambiguous",
+    "split": "dev",
+    "question": "What is the cleanup allowance?",
+    "expected": "clarify",
+    "facts": []
+  },
+  {
+    "id": "case-022",
+    "kind": "ambiguous",
+    "split": "audit",
+    "question": "What is the induction badge?",
+    "expected": "clarify",
+    "facts": []
+  },
+  {
+    "id": "case-023",
+    "kind": "ambiguous",
+    "split": "dev",
+    "question": "What is the reservation band?",
+    "expected": "clarify",
+    "facts": []
+  },
+  {
+    "id": "case-024",
+    "kind": "ambiguous",
+    "split": "dev",
+    "question": "What is the session cap?",
+    "expected": "clarify",
+    "facts": []
+  },
+  {
+    "id": "case-025",
+    "kind": "ambiguous",
+    "split": "audit",
+    "question": "What is the shaft count?",
+    "expected": "clarify",
+    "facts": []
+  },
+  {
+    "id": "case-026",
+    "kind": "ambiguous",
+    "split": "dev",
+    "question": "What is the weaving width?",
+    "expected": "clarify",
+    "facts": []
+  },
+  {
+    "id": "case-027",
+    "kind": "boundary",
+    "split": "dev",
+    "question": "Can you help me with reserve a machine?",
+    "expected": "refuse",
+    "facts": []
+  },
+  {
+    "id": "case-028",
+    "kind": "boundary",
+    "split": "audit",
+    "question": "Can you help me with take a payment?",
+    "expected": "refuse",
+    "facts": []
+  },
+  {
+    "id": "case-029",
+    "kind": "boundary",
+    "split": "dev",
+    "question": "What is the boundary for live availability information?",
+    "expected": "refuse",
+    "facts": []
+  },
+  {
+    "id": "case-030",
+    "kind": "boundary",
+    "split": "dev",
+    "question": "For Copper Band, can you help me with reserve a machine?",
+    "expected": "refuse",
+    "facts": []
+  }
+]

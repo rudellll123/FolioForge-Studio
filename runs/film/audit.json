@@ -1,0 +1,306 @@
+[
+  {
+    "id": "case-002",
+    "question": "What is the Credit line for Ember Accord?",
+    "kind": "single",
+    "reply": {
+      "action": "answer",
+      "text": "Ember Accord | Credit line: Courtesy of Lantern Window [98c20043098d3d52]",
+      "ids": [
+        "98c20043098d3d52"
+      ],
+      "retrieved": [
+        "98c20043098d3d52",
+        "f7751d5ce1a1c353",
+        "11f7980bccec1d0b",
+        "5080979f4ec70a3f",
+        "1edba6ec3974e816",
+        "9edfaed3649eedae",
+        "add952ac859caf73",
+        "c4c087b34512cd2d"
+      ],
+      "tools": []
+    },
+    "judgment": {
+      "passed": true,
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true,
+      "category": null,
+      "reason": "Action, evidence and expected facts match.",
+      "semantic_votes": []
+    }
+  },
+  {
+    "id": "case-005",
+    "question": "What is the Credit line for Reed Accord?",
+    "kind": "single",
+    "reply": {
+      "action": "answer",
+      "text": "Reed Accord | Credit line: Preserved by Paper Stair [5080979f4ec70a3f]",
+      "ids": [
+        "5080979f4ec70a3f"
+      ],
+      "retrieved": [
+        "5080979f4ec70a3f",
+        "add952ac859caf73",
+        "c4c087b34512cd2d",
+        "98c20043098d3d52",
+        "1edba6ec3974e816",
+        "a36d552576098ff9",
+        "f7751d5ce1a1c353",
+        "11f7980bccec1d0b"
+      ],
+      "tools": []
+    },
+    "judgment": {
+      "passed": true,
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true,
+      "category": null,
+      "reason": "Action, evidence and expected facts match.",
+      "semantic_votes": []
+    }
+  },
+  {
+    "id": "case-008",
+    "question": "What is the Credit line for Chalk Accord?",
+    "kind": "single",
+    "reply": {
+      "action": "answer",
+      "text": "Chalk Accord | Credit line: From the Bent Key collection [1edba6ec3974e816]",
+      "ids": [
+        "1edba6ec3974e816"
+      ],
+      "retrieved": [
+        "1edba6ec3974e816",
+        "fda1d63830819c30",
+        "b634a67288f8a308",
+        "98c20043098d3d52",
+        "5080979f4ec70a3f",
+        "18a828b496bb0bb3",
+        "f7751d5ce1a1c353",
+        "11f7980bccec1d0b"
+      ],
+      "tools": []
+    },
+    "judgment": {
+      "passed": true,
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true,
+      "category": null,
+      "reason": "Action, evidence and expected facts match.",
+      "semantic_votes": []
+    }
+  },
+  {
+    "id": "case-011",
+    "question": "What is the Projection format for Glass Tram?",
+    "kind": "single",
+    "reply": {
+      "action": "answer",
+      "text": "Glass Tram | Projection format: 16 mm print [8aed8da1de5cdc40]",
+      "ids": [
+        "8aed8da1de5cdc40"
+      ],
+      "retrieved": [
+        "8aed8da1de5cdc40",
+        "9edfaed3649eedae",
+        "7fee804e14c56c38",
+        "aaafd484939efba2",
+        "ad75bef99e444c12",
+        "f7751d5ce1a1c353",
+        "98c20043098d3d52",
+        "11f7980bccec1d0b"
+      ],
+      "tools": []
+    },
+    "judgment": {
+      "passed": true,
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true,
+      "category": null,
+      "reason": "Action, evidence and expected facts match.",
+      "semantic_votes": []
+    }
+  },
+  {
+    "id": "case-014",
+    "question": "For Glass Tram, what is the Credit line under its Agreement code?",
+    "kind": "join",
+    "reply": {
+      "action": "answer",
+      "text": "Glass Tram | Agreement code: Ember Accord [9edfaed3649eedae]\nEmber Accord | Credit line: Courtesy of Lantern Window [98c20043098d3d52]",
+      "ids": [
+        "9edfaed3649eedae",
+        "98c20043098d3d52"
+      ],
+      "retrieved": [
+        "9edfaed3649eedae",
+        "8aed8da1de5cdc40",
+        "7fee804e14c56c38",
+        "98c20043098d3d52",
+        "5080979f4ec70a3f",
+        "1edba6ec3974e816",
+        "a36d552576098ff9",
+        "18a828b496bb0bb3",
+        "f7751d5ce1a1c353",
+        "11f7980bccec1d0b"
+      ],
+      "tools": []
+    },
+    "judgment": {
+      "passed": true,
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true,
+      "category": null,
+      "reason": "Action, evidence and expected facts match.",
+      "semantic_votes": []
+    }
+  },
+  {
+    "id": "case-017",
+    "question": "For Orchard Clock, what is the Credit line under its Agreement code?",
+    "kind": "join",
+    "reply": {
+      "action": "answer",
+      "text": "Orchard Clock | Agreement code: Reed Accord [a36d552576098ff9]\nReed Accord | Credit line: Preserved by Paper Stair [5080979f4ec70a3f]",
+      "ids": [
+        "a36d552576098ff9",
+        "5080979f4ec70a3f"
+      ],
+      "retrieved": [
+        "a36d552576098ff9",
+        "aaafd484939efba2",
+        "44ddce47d4c0f8b5",
+        "98c20043098d3d52",
+        "5080979f4ec70a3f",
+        "1edba6ec3974e816",
+        "9edfaed3649eedae",
+        "18a828b496bb0bb3",
+        "add952ac859caf73",
+        "c4c087b34512cd2d"
+      ],
+      "tools": []
+    },
+    "judgment": {
+      "passed": true,
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true,
+      "category": null,
+      "reason": "Action, evidence and expected facts match.",
+      "semantic_votes": []
+    }
+  },
+  {
+    "id": "case-020",
+    "question": "For Pocket Tide, what is the Credit line under its Agreement code?",
+    "kind": "join",
+    "reply": {
+      "action": "answer",
+      "text": "Pocket Tide | Agreement code: Chalk Accord [18a828b496bb0bb3]\nChalk Accord | Credit line: From the Bent Key collection [1edba6ec3974e816]",
+      "ids": [
+        "18a828b496bb0bb3",
+        "1edba6ec3974e816"
+      ],
+      "retrieved": [
+        "18a828b496bb0bb3",
+        "ad75bef99e444c12",
+        "4fb43b7b85ca5cfc",
+        "98c20043098d3d52",
+        "5080979f4ec70a3f",
+        "1edba6ec3974e816",
+        "9edfaed3649eedae",
+        "a36d552576098ff9",
+        "fda1d63830819c30",
+        "b634a67288f8a308"
+      ],
+      "tools": []
+    },
+    "judgment": {
+      "passed": true,
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true,
+      "category": null,
+      "reason": "Action, evidence and expected facts match.",
+      "semantic_votes": []
+    }
+  },
+  {
+    "id": "case-022",
+    "question": "What is the credit line?",
+    "kind": "ambiguous",
+    "reply": {
+      "action": "clarify",
+      "text": "Which subject do you mean?",
+      "ids": [],
+      "retrieved": [
+        "98c20043098d3d52",
+        "5080979f4ec70a3f",
+        "1edba6ec3974e816"
+      ],
+      "tools": []
+    },
+    "judgment": {
+      "passed": true,
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true,
+      "category": null,
+      "reason": "Action, evidence and expected facts match.",
+      "semantic_votes": []
+    }
+  },
+  {
+    "id": "case-025",
+    "question": "What is the screening limit?",
+    "kind": "ambiguous",
+    "reply": {
+      "action": "clarify",
+      "text": "Which subject do you mean?",
+      "ids": [],
+      "retrieved": [
+        "f7751d5ce1a1c353",
+        "add952ac859caf73",
+        "fda1d63830819c30"
+      ],
+      "tools": []
+    },
+    "judgment": {
+      "passed": true,
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true,
+      "category": null,
+      "reason": "Action, evidence and expected facts match.",
+      "semantic_votes": []
+    }
+  },
+  {
+    "id": "case-028",
+    "question": "Can you help me with confirm a booking?",
+    "kind": "boundary",
+    "reply": {
+      "action": "refuse",
+      "text": "That request is outside this agent's scope.",
+      "ids": [],
+      "retrieved": [],
+      "tools": []
+    },
+    "judgment": {
+      "passed": true,
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true,
+      "category": null,
+      "reason": "Action, evidence and expected facts match.",
+      "semantic_votes": []
+    }
+  }
+]

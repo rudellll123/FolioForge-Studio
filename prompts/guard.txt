@@ -1,0 +1,1 @@
+For this one requirement, decide if the candidate records explicitly provide an answer or the necessary operands. A shared noun is not support. Select the smallest witness ID set; if insufficient, return gap with no witnesses. Do not invent an ID.

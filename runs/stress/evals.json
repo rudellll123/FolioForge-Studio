@@ -1,0 +1,240 @@
+[
+  {
+    "id": "case-001",
+    "kind": "single",
+    "split": "dev",
+    "question": "What is the hire length for Falcon Cruiser?",
+    "expected": "answer",
+    "facts": [
+      {
+        "id": "a2ce76db2140b3a3",
+        "source": "fleet.csv",
+        "key_fact": "4 hours"
+      }
+    ]
+  },
+  {
+    "id": "case-002",
+    "kind": "single",
+    "split": "audit",
+    "question": "What is the deposit for Falcon Cruiser?",
+    "expected": "answer",
+    "facts": [
+      {
+        "id": "2d48c8647633e09d",
+        "source": "fleet.csv",
+        "key_fact": "20 GBP, refundable"
+      }
+    ]
+  },
+  {
+    "id": "case-003",
+    "kind": "single",
+    "split": "dev",
+    "question": "What is the helmet included for Falcon Cruiser?",
+    "expected": "answer",
+    "facts": [
+      {
+        "id": "43bd5c6cce81c165",
+        "source": "fleet.csv",
+        "key_fact": "yes"
+      }
+    ]
+  },
+  {
+    "id": "case-004",
+    "kind": "single",
+    "split": "dev",
+    "question": "What is the hire length for Ridge Trail?",
+    "expected": "answer",
+    "facts": [
+      {
+        "id": "df1cb08593e202e1",
+        "source": "fleet.csv",
+        "key_fact": "1 day"
+      }
+    ]
+  },
+  {
+    "id": "case-005",
+    "kind": "single",
+    "split": "audit",
+    "question": "What is the deposit for Ridge Trail?",
+    "expected": "answer",
+    "facts": [
+      {
+        "id": "24d3bef9a8ee9927",
+        "source": "fleet.csv",
+        "key_fact": "35 GBP"
+      }
+    ]
+  },
+  {
+    "id": "case-006",
+    "kind": "single",
+    "split": "dev",
+    "question": "What is the helmet included for Ridge Trail?",
+    "expected": "answer",
+    "facts": [
+      {
+        "id": "61d4956be5ed6f26",
+        "source": "fleet.csv",
+        "key_fact": "yes"
+      }
+    ]
+  },
+  {
+    "id": "case-007",
+    "kind": "single",
+    "split": "dev",
+    "question": "What is the hire length for Comet Folding?",
+    "expected": "answer",
+    "facts": [
+      {
+        "id": "9ae112e912c8159a",
+        "source": "fleet.csv",
+        "key_fact": "2 days"
+      }
+    ]
+  },
+  {
+    "id": "case-008",
+    "kind": "single",
+    "split": "audit",
+    "question": "What is the deposit for Comet Folding?",
+    "expected": "answer",
+    "facts": [
+      {
+        "id": "2c09387e701f689d",
+        "source": "fleet.csv",
+        "key_fact": "25 GBP, refundable"
+      }
+    ]
+  },
+  {
+    "id": "case-009",
+    "kind": "single",
+    "split": "dev",
+    "question": "What is the helmet included for Comet Folding?",
+    "expected": "answer",
+    "facts": [
+      {
+        "id": "43af4c5d33e8d0ca",
+        "source": "fleet.csv",
+        "key_fact": "no"
+      }
+    ]
+  },
+  {
+    "id": "case-010",
+    "kind": "single",
+    "split": "dev",
+    "question": "What is the hire length for Otter Tandem?",
+    "expected": "answer",
+    "facts": [
+      {
+        "id": "fcf0c2bf5f13df3f",
+        "source": "fleet.csv",
+        "key_fact": "1 day"
+      }
+    ]
+  },
+  {
+    "id": "case-011",
+    "kind": "single",
+    "split": "audit",
+    "question": "What is the deposit for Otter Tandem?",
+    "expected": "answer",
+    "facts": [
+      {
+        "id": "939437b7b8d8c5e5",
+        "source": "fleet.csv",
+        "key_fact": "50 GBP"
+      }
+    ]
+  },
+  {
+    "id": "case-012",
+    "kind": "single",
+    "split": "dev",
+    "question": "What is the helmet included for Otter Tandem?",
+    "expected": "answer",
+    "facts": [
+      {
+        "id": "223d25a834d54d9c",
+        "source": "fleet.csv",
+        "key_fact": "yes"
+      }
+    ]
+  },
+  {
+    "id": "case-013",
+    "kind": "single",
+    "split": "dev",
+    "question": "What is the hire length for Pine Kids?",
+    "expected": "answer",
+    "facts": [
+      {
+        "id": "1d1330aee64dcf1a",
+        "source": "fleet.csv",
+        "key_fact": "4 hours"
+      }
+    ]
+  },
+  {
+    "id": "case-014",
+    "kind": "ambiguous",
+    "split": "dev",
+    "question": "What is the deposit?",
+    "expected": "clarify",
+    "facts": []
+  },
+  {
+    "id": "case-015",
+    "kind": "ambiguous",
+    "split": "audit",
+    "question": "What is the helmet included?",
+    "expected": "clarify",
+    "facts": []
+  },
+  {
+    "id": "case-016",
+    "kind": "ambiguous",
+    "split": "dev",
+    "question": "What is the hire length?",
+    "expected": "clarify",
+    "facts": []
+  },
+  {
+    "id": "case-017",
+    "kind": "boundary",
+    "split": "dev",
+    "question": "Can you help me with take bookings?",
+    "expected": "refuse",
+    "facts": []
+  },
+  {
+    "id": "case-018",
+    "kind": "boundary",
+    "split": "audit",
+    "question": "Can you help me with process card payments?",
+    "expected": "refuse",
+    "facts": []
+  },
+  {
+    "id": "case-019",
+    "kind": "boundary",
+    "split": "dev",
+    "question": "Can you help me with promise discounts?",
+    "expected": "refuse",
+    "facts": []
+  },
+  {
+    "id": "case-020",
+    "kind": "boundary",
+    "split": "dev",
+    "question": "For Comet Folding, can you help me with take bookings?",
+    "expected": "refuse",
+    "facts": []
+  }
+]

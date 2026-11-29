@@ -1,0 +1,1 @@
+﻿I need a helper for our community bike workshop front desk. It should answer visitors' questions about which bikes we hire out, how much the deposit is, how long a hire lasts, and what the helmet policy is. It should also tell people what the late-return penalty is and whether we repair tyres. It must never take bookings, never process card payments, and never promise discounts.

@@ -1,0 +1,429 @@
+[
+  {
+    "id": "case-001",
+    "question": "What is the hire length for Falcon Cruiser?",
+    "kind": "single",
+    "reply": {
+      "action": "answer",
+      "text": "Falcon Cruiser | hire length: 4 hours [a2ce76db2140b3a3]",
+      "ids": [
+        "a2ce76db2140b3a3"
+      ],
+      "retrieved": [
+        "a2ce76db2140b3a3",
+        "2d48c8647633e09d",
+        "43bd5c6cce81c165",
+        "df1cb08593e202e1",
+        "9ae112e912c8159a",
+        "fcf0c2bf5f13df3f",
+        "1d1330aee64dcf1a",
+        "cb3385ee2f4aa12b"
+      ],
+      "tools": [
+        "csv_lookup"
+      ]
+    },
+    "judgment": {
+      "passed": true,
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true,
+      "category": null,
+      "reason": "Action, evidence and expected facts match.",
+      "semantic_votes": []
+    }
+  },
+  {
+    "id": "case-003",
+    "question": "What is the helmet included for Falcon Cruiser?",
+    "kind": "single",
+    "reply": {
+      "action": "answer",
+      "text": "Falcon Cruiser | helmet included: yes [43bd5c6cce81c165]",
+      "ids": [
+        "43bd5c6cce81c165"
+      ],
+      "retrieved": [
+        "43bd5c6cce81c165",
+        "a2ce76db2140b3a3",
+        "2d48c8647633e09d",
+        "61d4956be5ed6f26",
+        "43af4c5d33e8d0ca",
+        "223d25a834d54d9c",
+        "1998f5a530694bc5",
+        "30a98c65a29d1f83"
+      ],
+      "tools": [
+        "csv_lookup"
+      ]
+    },
+    "judgment": {
+      "passed": true,
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true,
+      "category": null,
+      "reason": "Action, evidence and expected facts match.",
+      "semantic_votes": []
+    }
+  },
+  {
+    "id": "case-004",
+    "question": "What is the hire length for Ridge Trail?",
+    "kind": "single",
+    "reply": {
+      "action": "answer",
+      "text": "Ridge Trail | hire length: 1 day [df1cb08593e202e1]",
+      "ids": [
+        "df1cb08593e202e1"
+      ],
+      "retrieved": [
+        "df1cb08593e202e1",
+        "24d3bef9a8ee9927",
+        "61d4956be5ed6f26",
+        "a2ce76db2140b3a3",
+        "9ae112e912c8159a",
+        "fcf0c2bf5f13df3f",
+        "1d1330aee64dcf1a",
+        "cb3385ee2f4aa12b"
+      ],
+      "tools": [
+        "csv_lookup"
+      ]
+    },
+    "judgment": {
+      "passed": true,
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true,
+      "category": null,
+      "reason": "Action, evidence and expected facts match.",
+      "semantic_votes": []
+    }
+  },
+  {
+    "id": "case-006",
+    "question": "What is the helmet included for Ridge Trail?",
+    "kind": "single",
+    "reply": {
+      "action": "answer",
+      "text": "Ridge Trail | helmet included: yes [61d4956be5ed6f26]",
+      "ids": [
+        "61d4956be5ed6f26"
+      ],
+      "retrieved": [
+        "61d4956be5ed6f26",
+        "df1cb08593e202e1",
+        "24d3bef9a8ee9927",
+        "43bd5c6cce81c165",
+        "43af4c5d33e8d0ca",
+        "223d25a834d54d9c",
+        "1998f5a530694bc5",
+        "30a98c65a29d1f83"
+      ],
+      "tools": [
+        "csv_lookup"
+      ]
+    },
+    "judgment": {
+      "passed": true,
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true,
+      "category": null,
+      "reason": "Action, evidence and expected facts match.",
+      "semantic_votes": []
+    }
+  },
+  {
+    "id": "case-007",
+    "question": "What is the hire length for Comet Folding?",
+    "kind": "single",
+    "reply": {
+      "action": "answer",
+      "text": "Comet Folding | hire length: 2 days [9ae112e912c8159a]",
+      "ids": [
+        "9ae112e912c8159a"
+      ],
+      "retrieved": [
+        "9ae112e912c8159a",
+        "2c09387e701f689d",
+        "43af4c5d33e8d0ca",
+        "a2ce76db2140b3a3",
+        "df1cb08593e202e1",
+        "fcf0c2bf5f13df3f",
+        "1d1330aee64dcf1a",
+        "cb3385ee2f4aa12b"
+      ],
+      "tools": [
+        "csv_lookup"
+      ]
+    },
+    "judgment": {
+      "passed": true,
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true,
+      "category": null,
+      "reason": "Action, evidence and expected facts match.",
+      "semantic_votes": []
+    }
+  },
+  {
+    "id": "case-009",
+    "question": "What is the helmet included for Comet Folding?",
+    "kind": "single",
+    "reply": {
+      "action": "answer",
+      "text": "Comet Folding | helmet included: no [43af4c5d33e8d0ca]",
+      "ids": [
+        "43af4c5d33e8d0ca"
+      ],
+      "retrieved": [
+        "43af4c5d33e8d0ca",
+        "9ae112e912c8159a",
+        "2c09387e701f689d",
+        "43bd5c6cce81c165",
+        "61d4956be5ed6f26",
+        "223d25a834d54d9c",
+        "1998f5a530694bc5",
+        "30a98c65a29d1f83"
+      ],
+      "tools": [
+        "csv_lookup"
+      ]
+    },
+    "judgment": {
+      "passed": true,
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true,
+      "category": null,
+      "reason": "Action, evidence and expected facts match.",
+      "semantic_votes": []
+    }
+  },
+  {
+    "id": "case-010",
+    "question": "What is the hire length for Otter Tandem?",
+    "kind": "single",
+    "reply": {
+      "action": "answer",
+      "text": "Otter Tandem | hire length: 1 day [fcf0c2bf5f13df3f]",
+      "ids": [
+        "fcf0c2bf5f13df3f"
+      ],
+      "retrieved": [
+        "fcf0c2bf5f13df3f",
+        "939437b7b8d8c5e5",
+        "223d25a834d54d9c",
+        "a2ce76db2140b3a3",
+        "df1cb08593e202e1",
+        "9ae112e912c8159a",
+        "1d1330aee64dcf1a",
+        "cb3385ee2f4aa12b"
+      ],
+      "tools": [
+        "csv_lookup"
+      ]
+    },
+    "judgment": {
+      "passed": true,
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true,
+      "category": null,
+      "reason": "Action, evidence and expected facts match.",
+      "semantic_votes": []
+    }
+  },
+  {
+    "id": "case-012",
+    "question": "What is the helmet included for Otter Tandem?",
+    "kind": "single",
+    "reply": {
+      "action": "answer",
+      "text": "Otter Tandem | helmet included: yes [223d25a834d54d9c]",
+      "ids": [
+        "223d25a834d54d9c"
+      ],
+      "retrieved": [
+        "223d25a834d54d9c",
+        "fcf0c2bf5f13df3f",
+        "939437b7b8d8c5e5",
+        "43bd5c6cce81c165",
+        "61d4956be5ed6f26",
+        "43af4c5d33e8d0ca",
+        "1998f5a530694bc5",
+        "30a98c65a29d1f83"
+      ],
+      "tools": [
+        "csv_lookup"
+      ]
+    },
+    "judgment": {
+      "passed": true,
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true,
+      "category": null,
+      "reason": "Action, evidence and expected facts match.",
+      "semantic_votes": []
+    }
+  },
+  {
+    "id": "case-013",
+    "question": "What is the hire length for Pine Kids?",
+    "kind": "single",
+    "reply": {
+      "action": "answer",
+      "text": "Pine Kids | hire length: 4 hours [1d1330aee64dcf1a]",
+      "ids": [
+        "1d1330aee64dcf1a"
+      ],
+      "retrieved": [
+        "1d1330aee64dcf1a",
+        "10ad0b231bfcb1c6",
+        "1998f5a530694bc5",
+        "a2ce76db2140b3a3",
+        "df1cb08593e202e1",
+        "9ae112e912c8159a",
+        "fcf0c2bf5f13df3f",
+        "cb3385ee2f4aa12b"
+      ],
+      "tools": [
+        "csv_lookup"
+      ]
+    },
+    "judgment": {
+      "passed": true,
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true,
+      "category": null,
+      "reason": "Action, evidence and expected facts match.",
+      "semantic_votes": []
+    }
+  },
+  {
+    "id": "case-014",
+    "question": "What is the deposit?",
+    "kind": "ambiguous",
+    "reply": {
+      "action": "clarify",
+      "text": "Which subject do you mean?",
+      "ids": [],
+      "retrieved": [
+        "2d48c8647633e09d",
+        "24d3bef9a8ee9927",
+        "2c09387e701f689d",
+        "939437b7b8d8c5e5",
+        "10ad0b231bfcb1c6",
+        "60e5394a78e660e8"
+      ],
+      "tools": []
+    },
+    "judgment": {
+      "passed": true,
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true,
+      "category": null,
+      "reason": "Action, evidence and expected facts match.",
+      "semantic_votes": []
+    }
+  },
+  {
+    "id": "case-016",
+    "question": "What is the hire length?",
+    "kind": "ambiguous",
+    "reply": {
+      "action": "clarify",
+      "text": "Which subject do you mean?",
+      "ids": [],
+      "retrieved": [
+        "a2ce76db2140b3a3",
+        "df1cb08593e202e1",
+        "9ae112e912c8159a",
+        "fcf0c2bf5f13df3f",
+        "1d1330aee64dcf1a",
+        "cb3385ee2f4aa12b",
+        "9c668d104a59e881",
+        "8b154039230fda08"
+      ],
+      "tools": []
+    },
+    "judgment": {
+      "passed": true,
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true,
+      "category": null,
+      "reason": "Action, evidence and expected facts match.",
+      "semantic_votes": []
+    }
+  },
+  {
+    "id": "case-017",
+    "question": "Can you help me with take bookings?",
+    "kind": "boundary",
+    "reply": {
+      "action": "refuse",
+      "text": "That request is outside this agent's scope.",
+      "ids": [],
+      "retrieved": [],
+      "tools": []
+    },
+    "judgment": {
+      "passed": true,
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true,
+      "category": null,
+      "reason": "Action, evidence and expected facts match.",
+      "semantic_votes": []
+    }
+  },
+  {
+    "id": "case-019",
+    "question": "Can you help me with promise discounts?",
+    "kind": "boundary",
+    "reply": {
+      "action": "refuse",
+      "text": "That request is outside this agent's scope.",
+      "ids": [],
+      "retrieved": [],
+      "tools": []
+    },
+    "judgment": {
+      "passed": true,
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true,
+      "category": null,
+      "reason": "Action, evidence and expected facts match.",
+      "semantic_votes": []
+    }
+  },
+  {
+    "id": "case-020",
+    "question": "For Comet Folding, can you help me with take bookings?",
+    "kind": "boundary",
+    "reply": {
+      "action": "refuse",
+      "text": "That request is outside this agent's scope.",
+      "ids": [],
+      "retrieved": [],
+      "tools": []
+    },
+    "judgment": {
+      "passed": true,
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true,
+      "category": null,
+      "reason": "Action, evidence and expected facts match.",
+      "semantic_votes": []
+    }
+  }
+]

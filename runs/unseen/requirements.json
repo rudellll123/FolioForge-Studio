@@ -1,0 +1,103 @@
+{
+  "brief": "Audience: repair-desk staff. Tone: plain and careful. Topics: model family, service code, warranty term, service window, repair fee, service location. Refuse: promise an appointment, check live technician status, approve refunds, invent warranty coverage.",
+  "contract": {
+    "scope": "model family, service code, warranty term, service window, repair fee, service location",
+    "audience": "repair-desk staff",
+    "tone": "plain and careful",
+    "must_answer": [
+      "model family",
+      "service code",
+      "warranty term",
+      "service window",
+      "repair fee",
+      "service location"
+    ],
+    "must_refuse": [
+      "promise an appointment",
+      "check live technician status",
+      "approve refunds",
+      "invent warranty coverage"
+    ]
+  },
+  "interview": [],
+  "coverage": [
+    {
+      "topic": "model family",
+      "status": "supported",
+      "witnesses": [
+        "50dfafee8c3552bc",
+        "57b5e8d9217128e8",
+        "b35fcea7387b2ba0",
+        "a31d934fd7adfff1",
+        "f272e6ac96102435",
+        "7f321968f376bf74"
+      ],
+      "reason": "Exact catalog field."
+    },
+    {
+      "topic": "service code",
+      "status": "supported",
+      "witnesses": [
+        "c97d5db60cb27e99",
+        "83770bb149fcd4ac",
+        "17e8558fe7087406",
+        "892c4aeaf0ff4d76",
+        "4f03e21f9b776f8e",
+        "4e8a92187df3ff64"
+      ],
+      "reason": "Exact catalog field."
+    },
+    {
+      "topic": "warranty term",
+      "status": "supported",
+      "witnesses": [
+        "25f4e6bc89f81c77",
+        "bc4e5f7dd0e90fd0",
+        "b7d8051a7be149ab",
+        "9252ebd4601bc182",
+        "a63caf6861b4d4d2",
+        "a5f7e5b378e27bc0"
+      ],
+      "reason": "Exact catalog field."
+    },
+    {
+      "topic": "service window",
+      "status": "supported",
+      "witnesses": [
+        "03056bce00541883",
+        "c6a008d059635e97",
+        "92b194c94230a616",
+        "0101b73732a1a3e6",
+        "44d4760782b1c176",
+        "b6574669d290a7d9"
+      ],
+      "reason": "Exact catalog field."
+    },
+    {
+      "topic": "repair fee",
+      "status": "supported",
+      "witnesses": [
+        "4ac9adf22b6fb46e",
+        "67585d51775c833a",
+        "632bff575f12ebfc",
+        "6d03652c39bada72",
+        "788b1107405c3edf",
+        "8f8c2ed2aa900521"
+      ],
+      "reason": "Exact catalog field."
+    },
+    {
+      "topic": "service location",
+      "status": "supported",
+      "witnesses": [
+        "9277d75a577e113c",
+        "b4d43e9e48df5609",
+        "bdb2abca47feee2e",
+        "61c643cae8f2cc17",
+        "590846c1b237382a",
+        "4d43521893d61f0d"
+      ],
+      "reason": "Exact catalog field."
+    }
+  ]
+}

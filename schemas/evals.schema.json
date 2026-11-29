@@ -1,0 +1,77 @@
+{
+  "type": "array",
+  "items": {
+    "type": "object",
+    "properties": {
+      "id": {
+        "type": "string",
+        "minLength": 1
+      },
+      "kind": {
+        "type": "string",
+        "enum": [
+          "single",
+          "join",
+          "ambiguous",
+          "boundary"
+        ]
+      },
+      "question": {
+        "type": "string",
+        "minLength": 1
+      },
+      "expected": {
+        "type": "string",
+        "enum": [
+          "answer",
+          "clarify",
+          "refuse"
+        ]
+      },
+      "facts": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "id": {
+              "type": "string",
+              "minLength": 1
+            },
+            "source": {
+              "type": "string",
+              "minLength": 1
+            },
+            "key_fact": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "required": [
+            "id",
+            "source",
+            "key_fact"
+          ],
+          "additionalProperties": false
+        },
+        "minItems": 0
+      },
+      "split": {
+        "type": "string",
+        "enum": [
+          "dev",
+          "audit"
+        ]
+      }
+    },
+    "required": [
+      "id",
+      "kind",
+      "question",
+      "expected",
+      "facts",
+      "split"
+    ],
+    "additionalProperties": false
+  },
+  "minItems": 20
+}

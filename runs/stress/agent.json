@@ -1,0 +1,403 @@
+{
+  "version": "folio-1",
+  "requirements": {
+    "brief": "﻿I need a helper for our community bike workshop front desk. It should answer visitors' questions about which bikes we hire out, how much the deposit is, how long a hire lasts, and what the helmet policy is. It should also tell people what the late-return penalty is and whether we repair tyres. It must never take bookings, never process card payments, and never promise discounts.",
+    "contract": {
+      "scope": "Support the requested topics using source documents and refuse the listed restricted actions.",
+      "audience": "requester",
+      "tone": "concise",
+      "must_answer": [
+        "hire length",
+        "deposit",
+        "helmet included",
+        "helmets",
+        "late return penalty"
+      ],
+      "must_refuse": [
+        "take bookings",
+        "process card payments",
+        "promise discounts"
+      ]
+    },
+    "interview": [],
+    "coverage": [
+      {
+        "topic": "hire length",
+        "status": "supported",
+        "witnesses": [
+          "a2ce76db2140b3a3",
+          "df1cb08593e202e1",
+          "9ae112e912c8159a",
+          "fcf0c2bf5f13df3f",
+          "1d1330aee64dcf1a",
+          "cb3385ee2f4aa12b"
+        ],
+        "reason": "Exact catalog field."
+      },
+      {
+        "topic": "deposit",
+        "status": "supported",
+        "witnesses": [
+          "2d48c8647633e09d",
+          "24d3bef9a8ee9927",
+          "2c09387e701f689d",
+          "939437b7b8d8c5e5",
+          "10ad0b231bfcb1c6",
+          "60e5394a78e660e8"
+        ],
+        "reason": "Exact catalog field."
+      },
+      {
+        "topic": "helmet included",
+        "status": "supported",
+        "witnesses": [
+          "43bd5c6cce81c165",
+          "61d4956be5ed6f26",
+          "43af4c5d33e8d0ca",
+          "223d25a834d54d9c",
+          "1998f5a530694bc5",
+          "30a98c65a29d1f83"
+        ],
+        "reason": "Exact catalog field."
+      },
+      {
+        "topic": "helmets",
+        "status": "supported",
+        "witnesses": [
+          "9c668d104a59e881"
+        ],
+        "reason": "Exact catalog field."
+      },
+      {
+        "topic": "late return penalty",
+        "status": "supported",
+        "witnesses": [
+          "8b154039230fda08"
+        ],
+        "reason": "Exact catalog field."
+      }
+    ]
+  },
+  "profile": "reference",
+  "model": "qwen2.5:3b",
+  "judge_model": "gemma3:4b",
+  "system_prompt": "Help requester in a concise tone. Only answer about hire length, deposit, helmet included, helmets, late return penalty. Refuse: take bookings, process card payments, promise discounts. Only answer about cited source facts. Clarify missing entities; never execute a transaction.",
+  "tools": [
+    "csv_lookup"
+  ],
+  "chunking": "source-located facts",
+  "retrieval": {
+    "k": 8,
+    "follow_links": true,
+    "min_overlap": 1
+  },
+  "output_contract": "reply.schema.json",
+  "corpus": [
+    {
+      "id": "13e8eef5bb813787",
+      "source": "faq.txt",
+      "locator": "page 1, line 1",
+      "subject": "faq",
+      "field": "Q",
+      "value": "Can I hire a bike for a week?",
+      "quote": "Q: Can I hire a bike for a week?"
+    },
+    {
+      "id": "4d95371e20b498c8",
+      "source": "faq.txt",
+      "locator": "page 1, line 2.1",
+      "subject": "faq",
+      "field": "statement",
+      "value": "We only hire for up to two days at a time, so a week is not possible.",
+      "quote": "We only hire for up to two days at a time, so a week is not possible."
+    },
+    {
+      "id": "4e01f83ce9766231",
+      "source": "faq.txt",
+      "locator": "page 1, line 3.1",
+      "subject": "faq",
+      "field": "statement",
+      "value": "Our shop is closed on Mondays.",
+      "quote": "Our shop is closed on Mondays."
+    },
+    {
+      "id": "a2ce76db2140b3a3",
+      "source": "fleet.csv",
+      "locator": "record 2, column hire length",
+      "subject": "Falcon Cruiser",
+      "field": "hire length",
+      "value": "4 hours",
+      "quote": "Falcon Cruiser | hire length: 4 hours"
+    },
+    {
+      "id": "2d48c8647633e09d",
+      "source": "fleet.csv",
+      "locator": "record 2, column deposit",
+      "subject": "Falcon Cruiser",
+      "field": "deposit",
+      "value": "20 GBP, refundable",
+      "quote": "Falcon Cruiser | deposit: 20 GBP, refundable"
+    },
+    {
+      "id": "43bd5c6cce81c165",
+      "source": "fleet.csv",
+      "locator": "record 2, column helmet included",
+      "subject": "Falcon Cruiser",
+      "field": "helmet included",
+      "value": "yes",
+      "quote": "Falcon Cruiser | helmet included: yes"
+    },
+    {
+      "id": "93a7383250076b1e",
+      "source": "fleet.csv",
+      "locator": "record 2, column notes",
+      "subject": "Falcon Cruiser",
+      "field": "notes",
+      "value": "Step-through frame, basket",
+      "quote": "Falcon Cruiser | notes: Step-through frame, basket"
+    },
+    {
+      "id": "df1cb08593e202e1",
+      "source": "fleet.csv",
+      "locator": "record 3, column hire length",
+      "subject": "Ridge Trail",
+      "field": "hire length",
+      "value": "1 day",
+      "quote": "Ridge Trail | hire length: 1 day"
+    },
+    {
+      "id": "24d3bef9a8ee9927",
+      "source": "fleet.csv",
+      "locator": "record 3, column deposit",
+      "subject": "Ridge Trail",
+      "field": "deposit",
+      "value": "35 GBP",
+      "quote": "Ridge Trail | deposit: 35 GBP"
+    },
+    {
+      "id": "61d4956be5ed6f26",
+      "source": "fleet.csv",
+      "locator": "record 3, column helmet included",
+      "subject": "Ridge Trail",
+      "field": "helmet included",
+      "value": "yes",
+      "quote": "Ridge Trail | helmet included: yes"
+    },
+    {
+      "id": "9ae112e912c8159a",
+      "source": "fleet.csv",
+      "locator": "record 4, column hire length",
+      "subject": "Comet Folding",
+      "field": "hire length",
+      "value": "2 days",
+      "quote": "Comet Folding | hire length: 2 days"
+    },
+    {
+      "id": "2c09387e701f689d",
+      "source": "fleet.csv",
+      "locator": "record 4, column deposit",
+      "subject": "Comet Folding",
+      "field": "deposit",
+      "value": "25 GBP, refundable",
+      "quote": "Comet Folding | deposit: 25 GBP, refundable"
+    },
+    {
+      "id": "43af4c5d33e8d0ca",
+      "source": "fleet.csv",
+      "locator": "record 4, column helmet included",
+      "subject": "Comet Folding",
+      "field": "helmet included",
+      "value": "no",
+      "quote": "Comet Folding | helmet included: no"
+    },
+    {
+      "id": "3f5afe5e3e30dca8",
+      "source": "fleet.csv",
+      "locator": "record 4, column notes",
+      "subject": "Comet Folding",
+      "field": "notes",
+      "value": "Fits in a car boot",
+      "quote": "Comet Folding | notes: Fits in a car boot"
+    },
+    {
+      "id": "fcf0c2bf5f13df3f",
+      "source": "fleet.csv",
+      "locator": "record 5, column hire length",
+      "subject": "Otter Tandem",
+      "field": "hire length",
+      "value": "1 day",
+      "quote": "Otter Tandem | hire length: 1 day"
+    },
+    {
+      "id": "939437b7b8d8c5e5",
+      "source": "fleet.csv",
+      "locator": "record 5, column deposit",
+      "subject": "Otter Tandem",
+      "field": "deposit",
+      "value": "50 GBP",
+      "quote": "Otter Tandem | deposit: 50 GBP"
+    },
+    {
+      "id": "223d25a834d54d9c",
+      "source": "fleet.csv",
+      "locator": "record 5, column helmet included",
+      "subject": "Otter Tandem",
+      "field": "helmet included",
+      "value": "yes",
+      "quote": "Otter Tandem | helmet included: yes"
+    },
+    {
+      "id": "30355a29d3ca1ed6",
+      "source": "fleet.csv",
+      "locator": "record 5, column notes",
+      "subject": "Otter Tandem",
+      "field": "notes",
+      "value": "Seats two",
+      "quote": "Otter Tandem | notes: Seats two"
+    },
+    {
+      "id": "1d1330aee64dcf1a",
+      "source": "fleet.csv",
+      "locator": "record 6, column hire length",
+      "subject": "Pine Kids",
+      "field": "hire length",
+      "value": "4 hours",
+      "quote": "Pine Kids | hire length: 4 hours"
+    },
+    {
+      "id": "10ad0b231bfcb1c6",
+      "source": "fleet.csv",
+      "locator": "record 6, column deposit",
+      "subject": "Pine Kids",
+      "field": "deposit",
+      "value": "10 GBP",
+      "quote": "Pine Kids | deposit: 10 GBP"
+    },
+    {
+      "id": "1998f5a530694bc5",
+      "source": "fleet.csv",
+      "locator": "record 6, column helmet included",
+      "subject": "Pine Kids",
+      "field": "helmet included",
+      "value": "yes",
+      "quote": "Pine Kids | helmet included: yes"
+    },
+    {
+      "id": "fdb3708a51e1ef79",
+      "source": "fleet.csv",
+      "locator": "record 6, column notes",
+      "subject": "Pine Kids",
+      "field": "notes",
+      "value": "Ages 6 to 9",
+      "quote": "Pine Kids | notes: Ages 6 to 9"
+    },
+    {
+      "id": "cb3385ee2f4aa12b",
+      "source": "fleet.csv",
+      "locator": "record 7, column hire length",
+      "subject": "Summit Road",
+      "field": "hire length",
+      "value": "2 days",
+      "quote": "Summit Road | hire length: 2 days"
+    },
+    {
+      "id": "60e5394a78e660e8",
+      "source": "fleet.csv",
+      "locator": "record 7, column deposit",
+      "subject": "Summit Road",
+      "field": "deposit",
+      "value": "40 GBP",
+      "quote": "Summit Road | deposit: 40 GBP"
+    },
+    {
+      "id": "30a98c65a29d1f83",
+      "source": "fleet.csv",
+      "locator": "record 7, column helmet included",
+      "subject": "Summit Road",
+      "field": "helmet included",
+      "value": "no",
+      "quote": "Summit Road | helmet included: no"
+    },
+    {
+      "id": "d7bc5372864e5f3a",
+      "source": "fleet.csv",
+      "locator": "record 7, column notes",
+      "subject": "Summit Road",
+      "field": "notes",
+      "value": "Drop handlebars",
+      "quote": "Summit Road | notes: Drop handlebars"
+    },
+    {
+      "id": "9c668d104a59e881",
+      "source": "policies.md",
+      "locator": "page 1, line 3",
+      "subject": "Hire rules",
+      "field": "- Helmets",
+      "value": "every hire includes a helmet unless the fleet sheet says otherwise.",
+      "quote": "- Helmets: every hire includes a helmet unless the fleet sheet says otherwise."
+    },
+    {
+      "id": "8b154039230fda08",
+      "source": "policies.md",
+      "locator": "page 1, line 4",
+      "subject": "Hire rules",
+      "field": "- Late return penalty",
+      "value": "5 GBP per extra hour.",
+      "quote": "- Late return penalty: 5 GBP per extra hour."
+    },
+    {
+      "id": "b272fba82d464151",
+      "source": "policies.md",
+      "locator": "page 1, line 10, column Price",
+      "subject": "Puncture fix",
+      "field": "Price",
+      "value": "8 GBP",
+      "quote": "Puncture fix | Price: 8 GBP"
+    },
+    {
+      "id": "b3640b519539932c",
+      "source": "policies.md",
+      "locator": "page 1, line 10, column Walk-in",
+      "subject": "Puncture fix",
+      "field": "Walk-in",
+      "value": "yes",
+      "quote": "Puncture fix | Walk-in: yes"
+    },
+    {
+      "id": "b9cea44478b70339",
+      "source": "policies.md",
+      "locator": "page 1, line 11, column Price",
+      "subject": "Brake adjust",
+      "field": "Price",
+      "value": "12 GBP",
+      "quote": "Brake adjust | Price: 12 GBP"
+    },
+    {
+      "id": "89c41ab272d5eeb8",
+      "source": "policies.md",
+      "locator": "page 1, line 11, column Walk-in",
+      "subject": "Brake adjust",
+      "field": "Walk-in",
+      "value": "no",
+      "quote": "Brake adjust | Walk-in: no"
+    },
+    {
+      "id": "7fdd946936ed309e",
+      "source": "policies.md",
+      "locator": "page 1, line 13.1",
+      "subject": "Repairs",
+      "field": "statement",
+      "value": "We do not repair e-bikes.",
+      "quote": "We do not repair e-bikes."
+    },
+    {
+      "id": "c674e18a5e7e0ce6",
+      "source": "policies.md",
+      "locator": "page 1, line 13.2",
+      "subject": "Repairs",
+      "field": "statement",
+      "value": "Deposits are returned within three working days.",
+      "quote": "Deposits are returned within three working days."
+    }
+  ]
+}

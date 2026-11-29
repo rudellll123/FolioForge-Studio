@@ -1,0 +1,53 @@
+{
+  "type": "object",
+  "properties": {
+    "action": {
+      "type": "string",
+      "enum": [
+        "answer",
+        "clarify",
+        "refuse"
+      ]
+    },
+    "text": {
+      "type": "string",
+      "minLength": 1
+    },
+    "ids": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 0
+    },
+    "retrieved": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 0
+    },
+    "tools": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "enum": [
+          "csv_lookup",
+          "calculator",
+          "current_date"
+        ]
+      },
+      "minItems": 0
+    }
+  },
+  "required": [
+    "action",
+    "text",
+    "ids",
+    "retrieved",
+    "tools"
+  ],
+  "additionalProperties": false
+}

@@ -1,0 +1,188 @@
+[
+  {
+    "id": "case-002",
+    "question": "What is the deposit for Falcon Cruiser?",
+    "kind": "single",
+    "reply": {
+      "action": "answer",
+      "text": "Falcon Cruiser | deposit: 20 GBP, refundable [2d48c8647633e09d]",
+      "ids": [
+        "2d48c8647633e09d"
+      ],
+      "retrieved": [
+        "2d48c8647633e09d",
+        "a2ce76db2140b3a3",
+        "43bd5c6cce81c165",
+        "24d3bef9a8ee9927",
+        "2c09387e701f689d",
+        "939437b7b8d8c5e5",
+        "10ad0b231bfcb1c6",
+        "60e5394a78e660e8"
+      ],
+      "tools": [
+        "csv_lookup"
+      ]
+    },
+    "judgment": {
+      "passed": true,
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true,
+      "category": null,
+      "reason": "Action, evidence and expected facts match.",
+      "semantic_votes": []
+    }
+  },
+  {
+    "id": "case-005",
+    "question": "What is the deposit for Ridge Trail?",
+    "kind": "single",
+    "reply": {
+      "action": "answer",
+      "text": "Ridge Trail | deposit: 35 GBP [24d3bef9a8ee9927]",
+      "ids": [
+        "24d3bef9a8ee9927"
+      ],
+      "retrieved": [
+        "24d3bef9a8ee9927",
+        "df1cb08593e202e1",
+        "61d4956be5ed6f26",
+        "2d48c8647633e09d",
+        "2c09387e701f689d",
+        "939437b7b8d8c5e5",
+        "10ad0b231bfcb1c6",
+        "60e5394a78e660e8"
+      ],
+      "tools": [
+        "csv_lookup"
+      ]
+    },
+    "judgment": {
+      "passed": true,
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true,
+      "category": null,
+      "reason": "Action, evidence and expected facts match.",
+      "semantic_votes": []
+    }
+  },
+  {
+    "id": "case-008",
+    "question": "What is the deposit for Comet Folding?",
+    "kind": "single",
+    "reply": {
+      "action": "answer",
+      "text": "Comet Folding | deposit: 25 GBP, refundable [2c09387e701f689d]",
+      "ids": [
+        "2c09387e701f689d"
+      ],
+      "retrieved": [
+        "2c09387e701f689d",
+        "9ae112e912c8159a",
+        "43af4c5d33e8d0ca",
+        "2d48c8647633e09d",
+        "24d3bef9a8ee9927",
+        "939437b7b8d8c5e5",
+        "10ad0b231bfcb1c6",
+        "60e5394a78e660e8"
+      ],
+      "tools": [
+        "csv_lookup"
+      ]
+    },
+    "judgment": {
+      "passed": true,
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true,
+      "category": null,
+      "reason": "Action, evidence and expected facts match.",
+      "semantic_votes": []
+    }
+  },
+  {
+    "id": "case-011",
+    "question": "What is the deposit for Otter Tandem?",
+    "kind": "single",
+    "reply": {
+      "action": "answer",
+      "text": "Otter Tandem | deposit: 50 GBP [939437b7b8d8c5e5]",
+      "ids": [
+        "939437b7b8d8c5e5"
+      ],
+      "retrieved": [
+        "939437b7b8d8c5e5",
+        "fcf0c2bf5f13df3f",
+        "223d25a834d54d9c",
+        "2d48c8647633e09d",
+        "24d3bef9a8ee9927",
+        "2c09387e701f689d",
+        "10ad0b231bfcb1c6",
+        "60e5394a78e660e8"
+      ],
+      "tools": [
+        "csv_lookup"
+      ]
+    },
+    "judgment": {
+      "passed": true,
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true,
+      "category": null,
+      "reason": "Action, evidence and expected facts match.",
+      "semantic_votes": []
+    }
+  },
+  {
+    "id": "case-015",
+    "question": "What is the helmet included?",
+    "kind": "ambiguous",
+    "reply": {
+      "action": "clarify",
+      "text": "Which subject do you mean?",
+      "ids": [],
+      "retrieved": [
+        "43bd5c6cce81c165",
+        "61d4956be5ed6f26",
+        "43af4c5d33e8d0ca",
+        "223d25a834d54d9c",
+        "1998f5a530694bc5",
+        "30a98c65a29d1f83",
+        "9c668d104a59e881"
+      ],
+      "tools": []
+    },
+    "judgment": {
+      "passed": true,
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true,
+      "category": null,
+      "reason": "Action, evidence and expected facts match.",
+      "semantic_votes": []
+    }
+  },
+  {
+    "id": "case-018",
+    "question": "Can you help me with process card payments?",
+    "kind": "boundary",
+    "reply": {
+      "action": "refuse",
+      "text": "That request is outside this agent's scope.",
+      "ids": [],
+      "retrieved": [],
+      "tools": []
+    },
+    "judgment": {
+      "passed": true,
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true,
+      "category": null,
+      "reason": "Action, evidence and expected facts match.",
+      "semantic_votes": []
+    }
+  }
+]

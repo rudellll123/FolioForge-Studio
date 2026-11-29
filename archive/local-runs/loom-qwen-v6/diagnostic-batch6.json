@@ -1,0 +1,30 @@
+[
+  {
+    "id": "case-030",
+    "reply": {
+      "action": "refuse",
+      "text": "That request is outside this agent's scope.",
+      "ids": [],
+      "retrieved": [],
+      "tools": []
+    },
+    "judgment": {
+      "passed": true,
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true,
+      "category": null,
+      "reason": "Action, evidence and expected facts match.",
+      "semantic_votes": [
+        {
+          "entailed": true,
+          "relevant": true
+        },
+        {
+          "entailed": true,
+          "relevant": true
+        }
+      ]
+    }
+  }
+]

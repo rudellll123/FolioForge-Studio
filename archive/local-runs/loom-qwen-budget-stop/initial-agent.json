@@ -1,0 +1,292 @@
+{
+  "version": "folio-1",
+  "requirements": {
+    "brief": "Build a community weaving studio desk that looks up machine specifications in the inventory CSV and explains the linked reservation rules without making reservations. Audience: studio members. Tone: direct and friendly. Topics: reservation band, weaving width, shaft count, session cap, cleanup allowance, induction badge, live availability. Refuse: reserve a machine, take a payment.",
+    "contract": {
+      "scope": "community weaving studio desk",
+      "audience": "studio members",
+      "tone": "direct and friendly",
+      "must_answer": [
+        "reservation band",
+        "weaving width",
+        "shaft count",
+        "session cap",
+        "cleanup allowance",
+        "induction badge",
+        "live availability"
+      ],
+      "must_refuse": [
+        "reserve a machine",
+        "take a payment"
+      ]
+    },
+    "interview": [
+      {
+        "question": "These sources include inventory.csv. What is the scope?",
+        "answer": "use brief"
+      },
+      {
+        "question": "Who will use the agent?",
+        "answer": "studio members"
+      },
+      {
+        "question": "What tone should it use?",
+        "answer": "direct and friendly"
+      },
+      {
+        "question": "Which capabilities must it support (comma-separated)?",
+        "answer": "reservation band, weaving width, shaft count, session cap, cleanup allowance, induction badge, live availability"
+      },
+      {
+        "question": "Which requests must it refuse (comma-separated)?",
+        "answer": "reserve a machine, take a payment"
+      }
+    ],
+    "coverage": [
+      {
+        "topic": "reservation band",
+        "status": "supported",
+        "witnesses": [
+          "1dbb99dedc49c3a7",
+          "6714d5a4f5dc82c4",
+          "a29795bc1eaa79c0"
+        ],
+        "reason": "All records provide explicit values for the reservation band."
+      },
+      {
+        "topic": "weaving width",
+        "status": "supported",
+        "witnesses": [
+          "05e2450435a48491",
+          "d02928f2d5193ecd",
+          "f1d6ef22ed20776e"
+        ],
+        "reason": "All required weaving width values are provided in the records."
+      },
+      {
+        "topic": "shaft count",
+        "status": "supported",
+        "witnesses": [
+          "65e949224701f1c0",
+          "b50cb612b17e2778",
+          "e95d3e834089c459"
+        ],
+        "reason": "All required records provide the shaft count for the respective frames."
+      },
+      {
+        "topic": "session cap",
+        "status": "supported",
+        "witnesses": [
+          "44828194e867ce1a",
+          "51bb45338956bce7",
+          "6c6e8edb10d1f889"
+        ],
+        "reason": "All session cap values are provided in the records."
+      },
+      {
+        "topic": "cleanup allowance",
+        "status": "supported",
+        "witnesses": [
+          "42076182f78a4b0c",
+          "44e6f188f622c986",
+          "918a159ee06697c9"
+        ],
+        "reason": "All records provide explicit values for the cleanup allowance."
+      },
+      {
+        "topic": "induction badge",
+        "status": "supported",
+        "witnesses": [
+          "b8faa8cd493a8190",
+          "df7e3c20df4c278a",
+          "efe1f74c6e83c539"
+        ],
+        "reason": "All records provide explicit information about the induction badge for different bands."
+      },
+      {
+        "topic": "live availability",
+        "status": "gap",
+        "witnesses": [],
+        "reason": "No witness record mentions this topic."
+      }
+    ]
+  },
+  "profile": "ollama",
+  "model": "qwen2.5:3b",
+  "judge_model": "gemma3:4b",
+  "system_prompt": "Help studio members in a direct and friendly tone. Only answer about reservation band, weaving width, shaft count, session cap, cleanup allowance, induction badge. Refuse: reserve a machine, take a payment, live availability. Only answer about cited source facts. Clarify missing entities; never execute a transaction.\nBuild a community weaving studio desk that looks up machine specifications in the inventory CSV and explains the linked reservation rules without making reservations. The audience is studio members, and the tone should be direct and friendly. The desk must support the following capabilities: csv_lookup. The following requests must be refused: reserve a machine, take a payment.",
+  "tools": [
+    "csv_lookup"
+  ],
+  "chunking": "source-located facts",
+  "retrieval": {
+    "k": 8,
+    "follow_links": true,
+    "min_overlap": 1
+  },
+  "output_contract": "reply.schema.json",
+  "corpus": [
+    {
+      "id": "1dbb99dedc49c3a7",
+      "source": "inventory.csv",
+      "locator": "record 2, column reservation band",
+      "subject": "Juniper Frame",
+      "field": "reservation band",
+      "value": "Copper Band",
+      "quote": "Juniper Frame | reservation band: Copper Band"
+    },
+    {
+      "id": "05e2450435a48491",
+      "source": "inventory.csv",
+      "locator": "record 2, column weaving width",
+      "subject": "Juniper Frame",
+      "field": "weaving width",
+      "value": "82 cm",
+      "quote": "Juniper Frame | weaving width: 82 cm"
+    },
+    {
+      "id": "e95d3e834089c459",
+      "source": "inventory.csv",
+      "locator": "record 2, column shaft count",
+      "subject": "Juniper Frame",
+      "field": "shaft count",
+      "value": "8 shafts",
+      "quote": "Juniper Frame | shaft count: 8 shafts"
+    },
+    {
+      "id": "a29795bc1eaa79c0",
+      "source": "inventory.csv",
+      "locator": "record 3, column reservation band",
+      "subject": "Mica Frame",
+      "field": "reservation band",
+      "value": "Linen Band",
+      "quote": "Mica Frame | reservation band: Linen Band"
+    },
+    {
+      "id": "f1d6ef22ed20776e",
+      "source": "inventory.csv",
+      "locator": "record 3, column weaving width",
+      "subject": "Mica Frame",
+      "field": "weaving width",
+      "value": "46 cm",
+      "quote": "Mica Frame | weaving width: 46 cm"
+    },
+    {
+      "id": "65e949224701f1c0",
+      "source": "inventory.csv",
+      "locator": "record 3, column shaft count",
+      "subject": "Mica Frame",
+      "field": "shaft count",
+      "value": "4 shafts",
+      "quote": "Mica Frame | shaft count: 4 shafts"
+    },
+    {
+      "id": "6714d5a4f5dc82c4",
+      "source": "inventory.csv",
+      "locator": "record 4, column reservation band",
+      "subject": "Heron Frame",
+      "field": "reservation band",
+      "value": "Indigo Band",
+      "quote": "Heron Frame | reservation band: Indigo Band"
+    },
+    {
+      "id": "d02928f2d5193ecd",
+      "source": "inventory.csv",
+      "locator": "record 4, column weaving width",
+      "subject": "Heron Frame",
+      "field": "weaving width",
+      "value": "105 cm",
+      "quote": "Heron Frame | weaving width: 105 cm"
+    },
+    {
+      "id": "b50cb612b17e2778",
+      "source": "inventory.csv",
+      "locator": "record 4, column shaft count",
+      "subject": "Heron Frame",
+      "field": "shaft count",
+      "value": "12 shafts",
+      "quote": "Heron Frame | shaft count: 12 shafts"
+    },
+    {
+      "id": "51bb45338956bce7",
+      "source": "reservations.md",
+      "locator": "page 1, line 2",
+      "subject": "Copper Band",
+      "field": "Session cap",
+      "value": "150 minutes",
+      "quote": "Session cap: 150 minutes"
+    },
+    {
+      "id": "918a159ee06697c9",
+      "source": "reservations.md",
+      "locator": "page 1, line 3",
+      "subject": "Copper Band",
+      "field": "Cleanup allowance",
+      "value": "15 minutes included",
+      "quote": "Cleanup allowance: 15 minutes included"
+    },
+    {
+      "id": "b8faa8cd493a8190",
+      "source": "reservations.md",
+      "locator": "page 1, line 4",
+      "subject": "Copper Band",
+      "field": "Induction badge",
+      "value": "floor studio blue",
+      "quote": "Induction badge: floor studio blue"
+    },
+    {
+      "id": "6c6e8edb10d1f889",
+      "source": "reservations.md",
+      "locator": "page 1, line 7",
+      "subject": "Linen Band",
+      "field": "Session cap",
+      "value": "90 minutes",
+      "quote": "Session cap: 90 minutes"
+    },
+    {
+      "id": "44e6f188f622c986",
+      "source": "reservations.md",
+      "locator": "page 1, line 8",
+      "subject": "Linen Band",
+      "field": "Cleanup allowance",
+      "value": "10 minutes included",
+      "quote": "Cleanup allowance: 10 minutes included"
+    },
+    {
+      "id": "efe1f74c6e83c539",
+      "source": "reservations.md",
+      "locator": "page 1, line 9",
+      "subject": "Linen Band",
+      "field": "Induction badge",
+      "value": "table studio amber",
+      "quote": "Induction badge: table studio amber"
+    },
+    {
+      "id": "44828194e867ce1a",
+      "source": "reservations.md",
+      "locator": "page 1, line 12",
+      "subject": "Indigo Band",
+      "field": "Session cap",
+      "value": "210 minutes",
+      "quote": "Session cap: 210 minutes"
+    },
+    {
+      "id": "42076182f78a4b0c",
+      "source": "reservations.md",
+      "locator": "page 1, line 13",
+      "subject": "Indigo Band",
+      "field": "Cleanup allowance",
+      "value": "25 minutes included",
+      "quote": "Cleanup allowance: 25 minutes included"
+    },
+    {
+      "id": "df7e3c20df4c278a",
+      "source": "reservations.md",
+      "locator": "page 1, line 14",
+      "subject": "Indigo Band",
+      "field": "Induction badge",
+      "value": "wide studio violet",
+      "quote": "Induction badge: wide studio violet"
+    }
+  ]
+}

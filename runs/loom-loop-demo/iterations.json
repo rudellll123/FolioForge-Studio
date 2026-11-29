@@ -1,0 +1,22 @@
+[
+  {
+    "round": 1,
+    "category": "retrieval miss",
+    "path": "retrieval.follow_links",
+    "before": false,
+    "after": true,
+    "why": "Fetch records linked by an exact entity value.",
+    "addressed": [
+      "case-013",
+      "case-015",
+      "case-016",
+      "case-018",
+      "case-019"
+    ],
+    "score_before": 15,
+    "score_after": 20,
+    "total": 20,
+    "accepted": true,
+    "regressions": []
+  }
+]

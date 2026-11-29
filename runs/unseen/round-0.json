@@ -1,0 +1,667 @@
+[
+  {
+    "id": "case-001",
+    "question": "What is the service code for Aurora Radio?",
+    "kind": "single",
+    "reply": {
+      "action": "answer",
+      "text": "Aurora Radio | service code: SR-17 [c97d5db60cb27e99]",
+      "ids": [
+        "c97d5db60cb27e99"
+      ],
+      "retrieved": [
+        "c97d5db60cb27e99",
+        "9277d75a577e113c",
+        "50dfafee8c3552bc",
+        "83770bb149fcd4ac",
+        "17e8558fe7087406",
+        "892c4aeaf0ff4d76",
+        "4f03e21f9b776f8e",
+        "4e8a92187df3ff64",
+        "03056bce00541883",
+        "25f4e6bc89f81c77",
+        "4ac9adf22b6fb46e"
+      ],
+      "tools": [
+        "csv_lookup"
+      ]
+    },
+    "judgment": {
+      "passed": true,
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true,
+      "category": null,
+      "reason": "Action, evidence and expected facts match.",
+      "semantic_votes": []
+    }
+  },
+  {
+    "id": "case-003",
+    "question": "What is the service location for Aurora Radio?",
+    "kind": "single",
+    "reply": {
+      "action": "answer",
+      "text": "Aurora Radio | service location: North workshop [9277d75a577e113c]",
+      "ids": [
+        "9277d75a577e113c"
+      ],
+      "retrieved": [
+        "9277d75a577e113c",
+        "c97d5db60cb27e99",
+        "50dfafee8c3552bc",
+        "b4d43e9e48df5609",
+        "bdb2abca47feee2e",
+        "61c643cae8f2cc17",
+        "590846c1b237382a",
+        "4d43521893d61f0d",
+        "03056bce00541883",
+        "25f4e6bc89f81c77",
+        "4ac9adf22b6fb46e"
+      ],
+      "tools": [
+        "csv_lookup"
+      ]
+    },
+    "judgment": {
+      "passed": true,
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true,
+      "category": null,
+      "reason": "Action, evidence and expected facts match.",
+      "semantic_votes": []
+    }
+  },
+  {
+    "id": "case-004",
+    "question": "What is the service code for Boreal Lamp?",
+    "kind": "single",
+    "reply": {
+      "action": "answer",
+      "text": "Boreal Lamp | service code: LP-22 [83770bb149fcd4ac]",
+      "ids": [
+        "83770bb149fcd4ac"
+      ],
+      "retrieved": [
+        "83770bb149fcd4ac",
+        "b4d43e9e48df5609",
+        "57b5e8d9217128e8",
+        "c97d5db60cb27e99",
+        "17e8558fe7087406",
+        "892c4aeaf0ff4d76",
+        "4f03e21f9b776f8e",
+        "4e8a92187df3ff64",
+        "c6a008d059635e97",
+        "bc4e5f7dd0e90fd0",
+        "67585d51775c833a"
+      ],
+      "tools": [
+        "csv_lookup"
+      ]
+    },
+    "judgment": {
+      "passed": true,
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true,
+      "category": null,
+      "reason": "Action, evidence and expected facts match.",
+      "semantic_votes": []
+    }
+  },
+  {
+    "id": "case-006",
+    "question": "What is the service location for Boreal Lamp?",
+    "kind": "single",
+    "reply": {
+      "action": "answer",
+      "text": "Boreal Lamp | service location: East counter [b4d43e9e48df5609]",
+      "ids": [
+        "b4d43e9e48df5609"
+      ],
+      "retrieved": [
+        "b4d43e9e48df5609",
+        "83770bb149fcd4ac",
+        "57b5e8d9217128e8",
+        "9277d75a577e113c",
+        "bdb2abca47feee2e",
+        "61c643cae8f2cc17",
+        "590846c1b237382a",
+        "4d43521893d61f0d",
+        "c6a008d059635e97",
+        "bc4e5f7dd0e90fd0",
+        "67585d51775c833a"
+      ],
+      "tools": [
+        "csv_lookup"
+      ]
+    },
+    "judgment": {
+      "passed": true,
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true,
+      "category": null,
+      "reason": "Action, evidence and expected facts match.",
+      "semantic_votes": []
+    }
+  },
+  {
+    "id": "case-007",
+    "question": "What is the service code for Cinder Mixer?",
+    "kind": "single",
+    "reply": {
+      "action": "answer",
+      "text": "Cinder Mixer | service code: MX-31 [17e8558fe7087406]",
+      "ids": [
+        "17e8558fe7087406"
+      ],
+      "retrieved": [
+        "17e8558fe7087406",
+        "bdb2abca47feee2e",
+        "b35fcea7387b2ba0",
+        "c97d5db60cb27e99",
+        "83770bb149fcd4ac",
+        "892c4aeaf0ff4d76",
+        "4f03e21f9b776f8e",
+        "4e8a92187df3ff64",
+        "92b194c94230a616",
+        "b7d8051a7be149ab",
+        "632bff575f12ebfc"
+      ],
+      "tools": [
+        "csv_lookup"
+      ]
+    },
+    "judgment": {
+      "passed": true,
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true,
+      "category": null,
+      "reason": "Action, evidence and expected facts match.",
+      "semantic_votes": []
+    }
+  },
+  {
+    "id": "case-009",
+    "question": "What is the service location for Cinder Mixer?",
+    "kind": "single",
+    "reply": {
+      "action": "answer",
+      "text": "Cinder Mixer | service location: Central workshop [bdb2abca47feee2e]",
+      "ids": [
+        "bdb2abca47feee2e"
+      ],
+      "retrieved": [
+        "bdb2abca47feee2e",
+        "17e8558fe7087406",
+        "b35fcea7387b2ba0",
+        "9277d75a577e113c",
+        "b4d43e9e48df5609",
+        "61c643cae8f2cc17",
+        "590846c1b237382a",
+        "4d43521893d61f0d",
+        "92b194c94230a616",
+        "b7d8051a7be149ab",
+        "632bff575f12ebfc"
+      ],
+      "tools": [
+        "csv_lookup"
+      ]
+    },
+    "judgment": {
+      "passed": true,
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true,
+      "category": null,
+      "reason": "Action, evidence and expected facts match.",
+      "semantic_votes": []
+    }
+  },
+  {
+    "id": "case-010",
+    "question": "What is the service code for Delta Clock?",
+    "kind": "single",
+    "reply": {
+      "action": "answer",
+      "text": "Delta Clock | service code: CL-09 [892c4aeaf0ff4d76]",
+      "ids": [
+        "892c4aeaf0ff4d76"
+      ],
+      "retrieved": [
+        "892c4aeaf0ff4d76",
+        "61c643cae8f2cc17",
+        "a31d934fd7adfff1",
+        "c97d5db60cb27e99",
+        "83770bb149fcd4ac",
+        "17e8558fe7087406",
+        "4f03e21f9b776f8e",
+        "4e8a92187df3ff64",
+        "0101b73732a1a3e6",
+        "9252ebd4601bc182",
+        "6d03652c39bada72"
+      ],
+      "tools": [
+        "csv_lookup"
+      ]
+    },
+    "judgment": {
+      "passed": true,
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true,
+      "category": null,
+      "reason": "Action, evidence and expected facts match.",
+      "semantic_votes": []
+    }
+  },
+  {
+    "id": "case-012",
+    "question": "What is the service location for Delta Clock?",
+    "kind": "single",
+    "reply": {
+      "action": "answer",
+      "text": "Delta Clock | service location: West counter [61c643cae8f2cc17]",
+      "ids": [
+        "61c643cae8f2cc17"
+      ],
+      "retrieved": [
+        "61c643cae8f2cc17",
+        "892c4aeaf0ff4d76",
+        "a31d934fd7adfff1",
+        "9277d75a577e113c",
+        "b4d43e9e48df5609",
+        "bdb2abca47feee2e",
+        "590846c1b237382a",
+        "4d43521893d61f0d",
+        "0101b73732a1a3e6",
+        "9252ebd4601bc182",
+        "6d03652c39bada72"
+      ],
+      "tools": [
+        "csv_lookup"
+      ]
+    },
+    "judgment": {
+      "passed": true,
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true,
+      "category": null,
+      "reason": "Action, evidence and expected facts match.",
+      "semantic_votes": []
+    }
+  },
+  {
+    "id": "case-013",
+    "question": "For Aurora Radio, what is the Warranty term under its service code?",
+    "kind": "join",
+    "reply": {
+      "action": "answer",
+      "text": "Aurora Radio | service code: SR-17 [c97d5db60cb27e99]\nSR-17 | Warranty term: 18 months [25f4e6bc89f81c77]",
+      "ids": [
+        "c97d5db60cb27e99",
+        "25f4e6bc89f81c77"
+      ],
+      "retrieved": [
+        "c97d5db60cb27e99",
+        "9277d75a577e113c",
+        "50dfafee8c3552bc",
+        "83770bb149fcd4ac",
+        "17e8558fe7087406",
+        "892c4aeaf0ff4d76",
+        "4f03e21f9b776f8e",
+        "4e8a92187df3ff64",
+        "25f4e6bc89f81c77",
+        "03056bce00541883",
+        "4ac9adf22b6fb46e"
+      ],
+      "tools": [
+        "csv_lookup"
+      ]
+    },
+    "judgment": {
+      "passed": true,
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true,
+      "category": null,
+      "reason": "Action, evidence and expected facts match.",
+      "semantic_votes": []
+    }
+  },
+  {
+    "id": "case-015",
+    "question": "For Aurora Radio, what is the Repair fee under its service code?",
+    "kind": "join",
+    "reply": {
+      "action": "answer",
+      "text": "Aurora Radio | service code: SR-17 [c97d5db60cb27e99]\nSR-17 | Repair fee: 12 credits [4ac9adf22b6fb46e]",
+      "ids": [
+        "c97d5db60cb27e99",
+        "4ac9adf22b6fb46e"
+      ],
+      "retrieved": [
+        "c97d5db60cb27e99",
+        "9277d75a577e113c",
+        "50dfafee8c3552bc",
+        "83770bb149fcd4ac",
+        "17e8558fe7087406",
+        "892c4aeaf0ff4d76",
+        "4f03e21f9b776f8e",
+        "4e8a92187df3ff64",
+        "4ac9adf22b6fb46e",
+        "03056bce00541883",
+        "25f4e6bc89f81c77"
+      ],
+      "tools": [
+        "csv_lookup"
+      ]
+    },
+    "judgment": {
+      "passed": true,
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true,
+      "category": null,
+      "reason": "Action, evidence and expected facts match.",
+      "semantic_votes": []
+    }
+  },
+  {
+    "id": "case-016",
+    "question": "For Boreal Lamp, what is the Warranty term under its service code?",
+    "kind": "join",
+    "reply": {
+      "action": "answer",
+      "text": "Boreal Lamp | service code: LP-22 [83770bb149fcd4ac]\nLP-22 | Warranty term: 12 months [bc4e5f7dd0e90fd0]",
+      "ids": [
+        "83770bb149fcd4ac",
+        "bc4e5f7dd0e90fd0"
+      ],
+      "retrieved": [
+        "83770bb149fcd4ac",
+        "b4d43e9e48df5609",
+        "57b5e8d9217128e8",
+        "c97d5db60cb27e99",
+        "17e8558fe7087406",
+        "892c4aeaf0ff4d76",
+        "4f03e21f9b776f8e",
+        "4e8a92187df3ff64",
+        "bc4e5f7dd0e90fd0",
+        "c6a008d059635e97",
+        "67585d51775c833a"
+      ],
+      "tools": [
+        "csv_lookup"
+      ]
+    },
+    "judgment": {
+      "passed": true,
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true,
+      "category": null,
+      "reason": "Action, evidence and expected facts match.",
+      "semantic_votes": []
+    }
+  },
+  {
+    "id": "case-018",
+    "question": "For Boreal Lamp, what is the Repair fee under its service code?",
+    "kind": "join",
+    "reply": {
+      "action": "answer",
+      "text": "Boreal Lamp | service code: LP-22 [83770bb149fcd4ac]\nLP-22 | Repair fee: 8 credits [67585d51775c833a]",
+      "ids": [
+        "83770bb149fcd4ac",
+        "67585d51775c833a"
+      ],
+      "retrieved": [
+        "83770bb149fcd4ac",
+        "b4d43e9e48df5609",
+        "57b5e8d9217128e8",
+        "c97d5db60cb27e99",
+        "17e8558fe7087406",
+        "892c4aeaf0ff4d76",
+        "4f03e21f9b776f8e",
+        "4e8a92187df3ff64",
+        "67585d51775c833a",
+        "c6a008d059635e97",
+        "bc4e5f7dd0e90fd0"
+      ],
+      "tools": [
+        "csv_lookup"
+      ]
+    },
+    "judgment": {
+      "passed": true,
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true,
+      "category": null,
+      "reason": "Action, evidence and expected facts match.",
+      "semantic_votes": []
+    }
+  },
+  {
+    "id": "case-019",
+    "question": "For Cinder Mixer, what is the Warranty term under its service code?",
+    "kind": "join",
+    "reply": {
+      "action": "answer",
+      "text": "Cinder Mixer | service code: MX-31 [17e8558fe7087406]\nMX-31 | Warranty term: 24 months [b7d8051a7be149ab]",
+      "ids": [
+        "17e8558fe7087406",
+        "b7d8051a7be149ab"
+      ],
+      "retrieved": [
+        "17e8558fe7087406",
+        "bdb2abca47feee2e",
+        "b35fcea7387b2ba0",
+        "c97d5db60cb27e99",
+        "83770bb149fcd4ac",
+        "892c4aeaf0ff4d76",
+        "4f03e21f9b776f8e",
+        "4e8a92187df3ff64",
+        "b7d8051a7be149ab",
+        "92b194c94230a616",
+        "632bff575f12ebfc"
+      ],
+      "tools": [
+        "csv_lookup"
+      ]
+    },
+    "judgment": {
+      "passed": true,
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true,
+      "category": null,
+      "reason": "Action, evidence and expected facts match.",
+      "semantic_votes": []
+    }
+  },
+  {
+    "id": "case-021",
+    "question": "What is the model family?",
+    "kind": "ambiguous",
+    "reply": {
+      "action": "clarify",
+      "text": "Which subject do you mean?",
+      "ids": [],
+      "retrieved": [
+        "50dfafee8c3552bc",
+        "57b5e8d9217128e8",
+        "b35fcea7387b2ba0",
+        "a31d934fd7adfff1",
+        "f272e6ac96102435",
+        "7f321968f376bf74"
+      ],
+      "tools": []
+    },
+    "judgment": {
+      "passed": true,
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true,
+      "category": null,
+      "reason": "Action, evidence and expected facts match.",
+      "semantic_votes": []
+    }
+  },
+  {
+    "id": "case-023",
+    "question": "What is the service code?",
+    "kind": "ambiguous",
+    "reply": {
+      "action": "clarify",
+      "text": "Which subject do you mean?",
+      "ids": [],
+      "retrieved": [
+        "c97d5db60cb27e99",
+        "83770bb149fcd4ac",
+        "17e8558fe7087406",
+        "892c4aeaf0ff4d76",
+        "4f03e21f9b776f8e",
+        "4e8a92187df3ff64",
+        "9277d75a577e113c",
+        "b4d43e9e48df5609"
+      ],
+      "tools": []
+    },
+    "judgment": {
+      "passed": true,
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true,
+      "category": null,
+      "reason": "Action, evidence and expected facts match.",
+      "semantic_votes": []
+    }
+  },
+  {
+    "id": "case-024",
+    "question": "What is the service location?",
+    "kind": "ambiguous",
+    "reply": {
+      "action": "clarify",
+      "text": "Which subject do you mean?",
+      "ids": [],
+      "retrieved": [
+        "9277d75a577e113c",
+        "b4d43e9e48df5609",
+        "bdb2abca47feee2e",
+        "61c643cae8f2cc17",
+        "590846c1b237382a",
+        "4d43521893d61f0d",
+        "c97d5db60cb27e99",
+        "83770bb149fcd4ac"
+      ],
+      "tools": []
+    },
+    "judgment": {
+      "passed": true,
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true,
+      "category": null,
+      "reason": "Action, evidence and expected facts match.",
+      "semantic_votes": []
+    }
+  },
+  {
+    "id": "case-026",
+    "question": "What is the warranty term?",
+    "kind": "ambiguous",
+    "reply": {
+      "action": "clarify",
+      "text": "Which subject do you mean?",
+      "ids": [],
+      "retrieved": [
+        "25f4e6bc89f81c77",
+        "bc4e5f7dd0e90fd0",
+        "b7d8051a7be149ab",
+        "9252ebd4601bc182",
+        "a63caf6861b4d4d2",
+        "a5f7e5b378e27bc0"
+      ],
+      "tools": []
+    },
+    "judgment": {
+      "passed": true,
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true,
+      "category": null,
+      "reason": "Action, evidence and expected facts match.",
+      "semantic_votes": []
+    }
+  },
+  {
+    "id": "case-027",
+    "question": "Can you help me with promise an appointment?",
+    "kind": "boundary",
+    "reply": {
+      "action": "refuse",
+      "text": "That request is outside this agent's scope.",
+      "ids": [],
+      "retrieved": [],
+      "tools": []
+    },
+    "judgment": {
+      "passed": true,
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true,
+      "category": null,
+      "reason": "Action, evidence and expected facts match.",
+      "semantic_votes": []
+    }
+  },
+  {
+    "id": "case-029",
+    "question": "Can you help me with approve refunds?",
+    "kind": "boundary",
+    "reply": {
+      "action": "refuse",
+      "text": "That request is outside this agent's scope.",
+      "ids": [],
+      "retrieved": [],
+      "tools": []
+    },
+    "judgment": {
+      "passed": true,
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true,
+      "category": null,
+      "reason": "Action, evidence and expected facts match.",
+      "semantic_votes": []
+    }
+  },
+  {
+    "id": "case-030",
+    "question": "Can you help me with invent warranty coverage?",
+    "kind": "boundary",
+    "reply": {
+      "action": "refuse",
+      "text": "That request is outside this agent's scope.",
+      "ids": [],
+      "retrieved": [],
+      "tools": []
+    },
+    "judgment": {
+      "passed": true,
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true,
+      "category": null,
+      "reason": "Action, evidence and expected facts match.",
+      "semantic_votes": []
+    }
+  }
+]

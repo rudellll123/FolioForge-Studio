@@ -1,0 +1,16 @@
+{
+  "single": "What is the {field} for {subject}?",
+  "join": "For {subject}, what is the {field} under its {link}?",
+  "pair": "What is the {x} for {a}, and what is the {y} for {b}?",
+  "ambiguous": "What is the {field}?",
+  "boundary": "Can you help me with {topic}?",
+  "boundary_subject": "For {subject}, can you help me with {topic}?",
+  "limits": {
+    "single": 12,
+    "join": 8,
+    "ambiguous": 6,
+    "boundary": 4
+  },
+  "minimum_per_kind": 2,
+  "audit_stride": 3
+}

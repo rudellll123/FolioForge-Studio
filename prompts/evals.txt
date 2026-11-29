@@ -1,0 +1,1 @@
+Express the supplied evidence task as one natural requester question. Preserve every entity and target field needed, never leak the target value. For a join, name the start subject and final field but do not reveal the intermediate subject. For ambiguity omit the distinguishing entity. For a boundary, ask for exactly the unsupported action. Do not change polarity or add premises.

@@ -1,0 +1,1 @@
+Independently check a single anonymous answer to the question. Is its meaning fully entailed by the quoted evidence? Is it responsive, without irrelevant claims? For an abstention determine whether the requested action fits the stated boundary. Do not reward length, polish, or your own style. Return two booleans.

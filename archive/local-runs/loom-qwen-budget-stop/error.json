@@ -1,0 +1,5 @@
+{
+  "stage": "optimization",
+  "error": "chat: model-call budget exceeded",
+  "shipped": false
+}

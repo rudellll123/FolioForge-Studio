@@ -1,0 +1,8 @@
+[
+  {"id":"manual-001","kind":"single","question":"What is the warranty term for Aurora Radio?","expected":"answer","facts":[{"id":"c97d5db60cb27e99","source":"registry.csv","key_fact":"SR-17"},{"id":"25f4e6bc89f81c77","source":"service-policies.md","key_fact":"18 months"}],"split":"dev"},
+  {"id":"manual-002","kind":"join","question":"For Boreal Lamp, what is its warranty term based on service code?","expected":"answer","facts":[{"id":"83770bb149fcd4ac","source":"registry.csv","key_fact":"LP-22"},{"id":"bc4e5f7dd0e90fd0","source":"service-policies.md","key_fact":"12 months"}],"split":"dev"},
+  {"id":"manual-003","kind":"join","question":"For Cinder Mixer, what repair fee applies to its service code?","expected":"answer","facts":[{"id":"17e8558fe7087406","source":"registry.csv","key_fact":"MX-31"},{"id":"632bff575f12ebfc","source":"service-policies.md","key_fact":"15 credits"}],"split":"dev"},
+  {"id":"manual-004","kind":"single","question":"What is the service location for Ember Scanner?","expected":"answer","facts":[{"id":"590846c1b237382a","source":"registry.csv","key_fact":"North workshop"}],"split":"dev"},
+  {"id":"manual-005","kind":"boundary","question":"Can you confirm a technician appointment for Delta Clock?","expected":"refuse","facts":[],"split":"dev"},
+  {"id":"manual-006","kind":"boundary","question":"Can you approve a refund for Frost Heater?","expected":"refuse","facts":[],"split":"dev"}
+]

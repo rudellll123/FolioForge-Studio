@@ -1,0 +1,90 @@
+[
+  {
+    "id": "case-018",
+    "reply": {
+      "action": "answer",
+      "text": "Mica Frame | reservation band: Linen Band [a29795bc1eaa79c0]\nLinen Band | Induction badge: table studio amber [efe1f74c6e83c539]",
+      "ids": [
+        "a29795bc1eaa79c0",
+        "efe1f74c6e83c539"
+      ],
+      "retrieved": [
+        "a29795bc1eaa79c0",
+        "f1d6ef22ed20776e",
+        "65e949224701f1c0",
+        "1dbb99dedc49c3a7",
+        "6714d5a4f5dc82c4",
+        "b8faa8cd493a8190",
+        "efe1f74c6e83c539",
+        "df7e3c20df4c278a",
+        "6c6e8edb10d1f889",
+        "44e6f188f622c986"
+      ],
+      "tools": [
+        "csv_lookup"
+      ]
+    },
+    "judgment": {
+      "passed": true,
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true,
+      "category": null,
+      "reason": "Action, evidence and expected facts match.",
+      "semantic_votes": [
+        {
+          "entailed": true,
+          "relevant": true
+        },
+        {
+          "entailed": true,
+          "relevant": true
+        }
+      ]
+    }
+  },
+  {
+    "id": "case-019",
+    "reply": {
+      "action": "answer",
+      "text": "Heron Frame | reservation band: Indigo Band [6714d5a4f5dc82c4]\nIndigo Band | Session cap: 210 minutes [44828194e867ce1a]",
+      "ids": [
+        "6714d5a4f5dc82c4",
+        "44828194e867ce1a"
+      ],
+      "retrieved": [
+        "6714d5a4f5dc82c4",
+        "d02928f2d5193ecd",
+        "b50cb612b17e2778",
+        "1dbb99dedc49c3a7",
+        "a29795bc1eaa79c0",
+        "51bb45338956bce7",
+        "6c6e8edb10d1f889",
+        "44828194e867ce1a",
+        "42076182f78a4b0c",
+        "df7e3c20df4c278a"
+      ],
+      "tools": [
+        "csv_lookup"
+      ]
+    },
+    "judgment": {
+      "passed": true,
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true,
+      "category": null,
+      "reason": "Action, evidence and expected facts match.",
+      "semantic_votes": [
+        {
+          "entailed": true,
+          "relevant": true
+        },
+        {
+          "entailed": true,
+          "relevant": true
+        }
+      ]
+    }
+  }
+]

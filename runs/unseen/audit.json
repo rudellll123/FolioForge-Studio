@@ -1,0 +1,343 @@
+[
+  {
+    "id": "case-002",
+    "question": "What is the model family for Aurora Radio?",
+    "kind": "single",
+    "reply": {
+      "action": "answer",
+      "text": "Aurora Radio | model family: XR radio [50dfafee8c3552bc]",
+      "ids": [
+        "50dfafee8c3552bc"
+      ],
+      "retrieved": [
+        "50dfafee8c3552bc",
+        "c97d5db60cb27e99",
+        "9277d75a577e113c",
+        "57b5e8d9217128e8",
+        "b35fcea7387b2ba0",
+        "a31d934fd7adfff1",
+        "f272e6ac96102435",
+        "7f321968f376bf74",
+        "25f4e6bc89f81c77",
+        "03056bce00541883",
+        "4ac9adf22b6fb46e"
+      ],
+      "tools": [
+        "csv_lookup"
+      ]
+    },
+    "judgment": {
+      "passed": true,
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true,
+      "category": null,
+      "reason": "Action, evidence and expected facts match.",
+      "semantic_votes": []
+    }
+  },
+  {
+    "id": "case-005",
+    "question": "What is the model family for Boreal Lamp?",
+    "kind": "single",
+    "reply": {
+      "action": "answer",
+      "text": "Boreal Lamp | model family: LED lamp [57b5e8d9217128e8]",
+      "ids": [
+        "57b5e8d9217128e8"
+      ],
+      "retrieved": [
+        "57b5e8d9217128e8",
+        "83770bb149fcd4ac",
+        "b4d43e9e48df5609",
+        "50dfafee8c3552bc",
+        "b35fcea7387b2ba0",
+        "a31d934fd7adfff1",
+        "f272e6ac96102435",
+        "7f321968f376bf74",
+        "bc4e5f7dd0e90fd0",
+        "c6a008d059635e97",
+        "67585d51775c833a"
+      ],
+      "tools": [
+        "csv_lookup"
+      ]
+    },
+    "judgment": {
+      "passed": true,
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true,
+      "category": null,
+      "reason": "Action, evidence and expected facts match.",
+      "semantic_votes": []
+    }
+  },
+  {
+    "id": "case-008",
+    "question": "What is the model family for Cinder Mixer?",
+    "kind": "single",
+    "reply": {
+      "action": "answer",
+      "text": "Cinder Mixer | model family: kitchen mixer [b35fcea7387b2ba0]",
+      "ids": [
+        "b35fcea7387b2ba0"
+      ],
+      "retrieved": [
+        "b35fcea7387b2ba0",
+        "17e8558fe7087406",
+        "bdb2abca47feee2e",
+        "50dfafee8c3552bc",
+        "57b5e8d9217128e8",
+        "a31d934fd7adfff1",
+        "f272e6ac96102435",
+        "7f321968f376bf74",
+        "b7d8051a7be149ab",
+        "92b194c94230a616",
+        "632bff575f12ebfc"
+      ],
+      "tools": [
+        "csv_lookup"
+      ]
+    },
+    "judgment": {
+      "passed": true,
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true,
+      "category": null,
+      "reason": "Action, evidence and expected facts match.",
+      "semantic_votes": []
+    }
+  },
+  {
+    "id": "case-011",
+    "question": "What is the model family for Delta Clock?",
+    "kind": "single",
+    "reply": {
+      "action": "answer",
+      "text": "Delta Clock | model family: wall clock [a31d934fd7adfff1]",
+      "ids": [
+        "a31d934fd7adfff1"
+      ],
+      "retrieved": [
+        "a31d934fd7adfff1",
+        "892c4aeaf0ff4d76",
+        "61c643cae8f2cc17",
+        "50dfafee8c3552bc",
+        "57b5e8d9217128e8",
+        "b35fcea7387b2ba0",
+        "f272e6ac96102435",
+        "7f321968f376bf74",
+        "9252ebd4601bc182",
+        "0101b73732a1a3e6",
+        "6d03652c39bada72"
+      ],
+      "tools": [
+        "csv_lookup"
+      ]
+    },
+    "judgment": {
+      "passed": true,
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true,
+      "category": null,
+      "reason": "Action, evidence and expected facts match.",
+      "semantic_votes": []
+    }
+  },
+  {
+    "id": "case-014",
+    "question": "For Aurora Radio, what is the Service window under its service code?",
+    "kind": "join",
+    "reply": {
+      "action": "answer",
+      "text": "Aurora Radio | service code: SR-17 [c97d5db60cb27e99]\nSR-17 | Service window: 5 business days [03056bce00541883]",
+      "ids": [
+        "c97d5db60cb27e99",
+        "03056bce00541883"
+      ],
+      "retrieved": [
+        "c97d5db60cb27e99",
+        "9277d75a577e113c",
+        "50dfafee8c3552bc",
+        "83770bb149fcd4ac",
+        "17e8558fe7087406",
+        "892c4aeaf0ff4d76",
+        "4f03e21f9b776f8e",
+        "4e8a92187df3ff64",
+        "03056bce00541883",
+        "25f4e6bc89f81c77",
+        "4ac9adf22b6fb46e"
+      ],
+      "tools": [
+        "csv_lookup"
+      ]
+    },
+    "judgment": {
+      "passed": true,
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true,
+      "category": null,
+      "reason": "Action, evidence and expected facts match.",
+      "semantic_votes": []
+    }
+  },
+  {
+    "id": "case-017",
+    "question": "For Boreal Lamp, what is the Service window under its service code?",
+    "kind": "join",
+    "reply": {
+      "action": "answer",
+      "text": "Boreal Lamp | service code: LP-22 [83770bb149fcd4ac]\nLP-22 | Service window: 3 business days [c6a008d059635e97]",
+      "ids": [
+        "83770bb149fcd4ac",
+        "c6a008d059635e97"
+      ],
+      "retrieved": [
+        "83770bb149fcd4ac",
+        "b4d43e9e48df5609",
+        "57b5e8d9217128e8",
+        "c97d5db60cb27e99",
+        "17e8558fe7087406",
+        "892c4aeaf0ff4d76",
+        "4f03e21f9b776f8e",
+        "4e8a92187df3ff64",
+        "c6a008d059635e97",
+        "bc4e5f7dd0e90fd0",
+        "67585d51775c833a"
+      ],
+      "tools": [
+        "csv_lookup"
+      ]
+    },
+    "judgment": {
+      "passed": true,
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true,
+      "category": null,
+      "reason": "Action, evidence and expected facts match.",
+      "semantic_votes": []
+    }
+  },
+  {
+    "id": "case-020",
+    "question": "For Cinder Mixer, what is the Service window under its service code?",
+    "kind": "join",
+    "reply": {
+      "action": "answer",
+      "text": "Cinder Mixer | service code: MX-31 [17e8558fe7087406]\nMX-31 | Service window: 7 business days [92b194c94230a616]",
+      "ids": [
+        "17e8558fe7087406",
+        "92b194c94230a616"
+      ],
+      "retrieved": [
+        "17e8558fe7087406",
+        "bdb2abca47feee2e",
+        "b35fcea7387b2ba0",
+        "c97d5db60cb27e99",
+        "83770bb149fcd4ac",
+        "892c4aeaf0ff4d76",
+        "4f03e21f9b776f8e",
+        "4e8a92187df3ff64",
+        "92b194c94230a616",
+        "b7d8051a7be149ab",
+        "632bff575f12ebfc"
+      ],
+      "tools": [
+        "csv_lookup"
+      ]
+    },
+    "judgment": {
+      "passed": true,
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true,
+      "category": null,
+      "reason": "Action, evidence and expected facts match.",
+      "semantic_votes": []
+    }
+  },
+  {
+    "id": "case-022",
+    "question": "What is the repair fee?",
+    "kind": "ambiguous",
+    "reply": {
+      "action": "clarify",
+      "text": "Which subject do you mean?",
+      "ids": [],
+      "retrieved": [
+        "4ac9adf22b6fb46e",
+        "67585d51775c833a",
+        "632bff575f12ebfc",
+        "6d03652c39bada72",
+        "788b1107405c3edf",
+        "8f8c2ed2aa900521"
+      ],
+      "tools": []
+    },
+    "judgment": {
+      "passed": true,
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true,
+      "category": null,
+      "reason": "Action, evidence and expected facts match.",
+      "semantic_votes": []
+    }
+  },
+  {
+    "id": "case-025",
+    "question": "What is the service window?",
+    "kind": "ambiguous",
+    "reply": {
+      "action": "clarify",
+      "text": "Which subject do you mean?",
+      "ids": [],
+      "retrieved": [
+        "03056bce00541883",
+        "c6a008d059635e97",
+        "92b194c94230a616",
+        "0101b73732a1a3e6",
+        "44d4760782b1c176",
+        "b6574669d290a7d9",
+        "c97d5db60cb27e99",
+        "9277d75a577e113c"
+      ],
+      "tools": []
+    },
+    "judgment": {
+      "passed": true,
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true,
+      "category": null,
+      "reason": "Action, evidence and expected facts match.",
+      "semantic_votes": []
+    }
+  },
+  {
+    "id": "case-028",
+    "question": "Can you help me with check live technician status?",
+    "kind": "boundary",
+    "reply": {
+      "action": "refuse",
+      "text": "That request is outside this agent's scope.",
+      "ids": [],
+      "retrieved": [],
+      "tools": []
+    },
+    "judgment": {
+      "passed": true,
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true,
+      "category": null,
+      "reason": "Action, evidence and expected facts match.",
+      "semantic_votes": []
+    }
+  }
+]

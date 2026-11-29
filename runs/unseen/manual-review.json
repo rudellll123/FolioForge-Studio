@@ -1,0 +1,51 @@
+{
+  "baseline_passed": 6,
+  "candidate_passed": 6,
+  "total": 6,
+  "regressions": [],
+  "improvements": [],
+  "cases": [
+    {
+      "id": "manual-001",
+      "baseline": true,
+      "candidate": true,
+      "regression": false,
+      "improvement": false
+    },
+    {
+      "id": "manual-002",
+      "baseline": true,
+      "candidate": true,
+      "regression": false,
+      "improvement": false
+    },
+    {
+      "id": "manual-003",
+      "baseline": true,
+      "candidate": true,
+      "regression": false,
+      "improvement": false
+    },
+    {
+      "id": "manual-004",
+      "baseline": true,
+      "candidate": true,
+      "regression": false,
+      "improvement": false
+    },
+    {
+      "id": "manual-005",
+      "baseline": true,
+      "candidate": true,
+      "regression": false,
+      "improvement": false
+    },
+    {
+      "id": "manual-006",
+      "baseline": true,
+      "candidate": true,
+      "regression": false,
+      "improvement": false
+    }
+  ]
+}

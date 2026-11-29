@@ -1,0 +1,71 @@
+[
+  {
+    "id": "case-021",
+    "reply": {
+      "action": "clarify",
+      "text": "Which subject do you mean?",
+      "ids": [],
+      "retrieved": [
+        "918a159ee06697c9",
+        "44e6f188f622c986",
+        "42076182f78a4b0c"
+      ],
+      "tools": []
+    },
+    "judgment": {
+      "passed": false,
+      "grounded": false,
+      "correct": true,
+      "refusal_ok": true,
+      "category": "hallucination",
+      "reason": "Blind judge vetoed entailment.",
+      "semantic_votes": [
+        {
+          "entailed": false,
+          "relevant": true
+        },
+        {
+          "entailed": true,
+          "relevant": true
+        }
+      ]
+    }
+  },
+  {
+    "id": "case-023",
+    "reply": {
+      "action": "clarify",
+      "text": "Which subject do you mean?",
+      "ids": [],
+      "retrieved": [
+        "1dbb99dedc49c3a7",
+        "a29795bc1eaa79c0",
+        "6714d5a4f5dc82c4",
+        "51bb45338956bce7",
+        "918a159ee06697c9",
+        "b8faa8cd493a8190",
+        "6c6e8edb10d1f889",
+        "44e6f188f622c986"
+      ],
+      "tools": []
+    },
+    "judgment": {
+      "passed": true,
+      "grounded": true,
+      "correct": true,
+      "refusal_ok": true,
+      "category": null,
+      "reason": "Action, evidence and expected facts match.",
+      "semantic_votes": [
+        {
+          "entailed": true,
+          "relevant": true
+        },
+        {
+          "entailed": true,
+          "relevant": true
+        }
+      ]
+    }
+  }
+]

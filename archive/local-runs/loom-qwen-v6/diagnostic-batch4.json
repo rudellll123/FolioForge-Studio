@@ -1,0 +1,66 @@
+[
+  {
+    "id": "case-024",
+    "reply": {
+      "action": "clarify",
+      "text": "Which subject do you mean?",
+      "ids": [],
+      "retrieved": [
+        "51bb45338956bce7",
+        "6c6e8edb10d1f889",
+        "44828194e867ce1a"
+      ],
+      "tools": []
+    },
+    "judgment": {
+      "passed": false,
+      "grounded": false,
+      "correct": true,
+      "refusal_ok": true,
+      "category": "hallucination",
+      "reason": "Blind judge vetoed entailment.",
+      "semantic_votes": [
+        {
+          "entailed": false,
+          "relevant": true
+        },
+        {
+          "entailed": true,
+          "relevant": true
+        }
+      ]
+    }
+  },
+  {
+    "id": "case-026",
+    "reply": {
+      "action": "clarify",
+      "text": "Which subject do you mean?",
+      "ids": [],
+      "retrieved": [
+        "05e2450435a48491",
+        "f1d6ef22ed20776e",
+        "d02928f2d5193ecd"
+      ],
+      "tools": []
+    },
+    "judgment": {
+      "passed": false,
+      "grounded": false,
+      "correct": true,
+      "refusal_ok": true,
+      "category": "hallucination",
+      "reason": "Blind judge vetoed entailment.",
+      "semantic_votes": [
+        {
+          "entailed": false,
+          "relevant": true
+        },
+        {
+          "entailed": true,
+          "relevant": true
+        }
+      ]
+    }
+  }
+]

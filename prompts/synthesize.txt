@@ -1,0 +1,1 @@
+Write a compact desk-specific system prompt using the supported contract. Require evidence per answer, clarification for missing distinctions and refusals for gaps. Choose only capabilities actually requested from allowed_tools. Tools read data or calculate, never transact.

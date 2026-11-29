@@ -1,0 +1,30 @@
+{
+  "profile": "reference",
+  "model": null,
+  "judge_model": null,
+  "python": "3.13.5",
+  "inputs": [
+    {
+      "path": "inventory.csv",
+      "sha256": "9018c4390ff5e5731865922dfbfcb9d68ed6bd38ec7ce3b36012cd22b498267a"
+    },
+    {
+      "path": "reservations.md",
+      "sha256": "6b623196feff48d91b64e9f4c96cb4d0e0e9eff05e2eb8b83b7d9f89f7db45ac"
+    }
+  ],
+  "prompts": {
+    "chat.txt": "3d66f54a6c75f47391941a41693b57297138b3909422802de0410f14e79a77e6",
+    "demo-synthesis.txt": "0f3c2ec543bf4a6c677d2415cfc8c3173e4a73003810fb42f4d0a837de97302b",
+    "evals.txt": "787a36309e6168f9f0d3e4ae8141954e522aafb70d7b1c803a39e7270b412468",
+    "guard.txt": "07cba54504c5fa6963b67c6419c973977eafaf4cfcda429e26f03c122692de51",
+    "index.txt": "fa16021390a9eee2b2a4f4f12f5d7bdd56983fc3bebd03d2eb4347c51f9cd81d",
+    "intake.txt": "7ac8095c596dd6fd7a5e04557f36798330ec65f1ce07309fcb31c0e82f57a908",
+    "judge.txt": "5652cd05347ca3ac85d0a148efa4069e3566c16def83698ae3edf9bfd2fb4cb9",
+    "reference-evals.json": "278f19ce026148f4491650298fe49175f9850c657009b230fc2d2427bdf18df2",
+    "synthesize.txt": "7f9a46088d90b925e277cb32b97327766631a1eef9cef7e2b5e81fec373e8f25"
+  },
+  "seed": 41,
+  "temperature": 0,
+  "max_evaluation_rounds": 3
+}

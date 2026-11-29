@@ -1,0 +1,78 @@
+{
+  "brief": "﻿I need a helper for our community bike workshop front desk. It should answer visitors' questions about which bikes we hire out, how much the deposit is, how long a hire lasts, and what the helmet policy is. It should also tell people what the late-return penalty is and whether we repair tyres. It must never take bookings, never process card payments, and never promise discounts.",
+  "contract": {
+    "scope": "Support the requested topics using source documents and refuse the listed restricted actions.",
+    "audience": "requester",
+    "tone": "concise",
+    "must_answer": [
+      "hire length",
+      "deposit",
+      "helmet included",
+      "helmets",
+      "late return penalty"
+    ],
+    "must_refuse": [
+      "take bookings",
+      "process card payments",
+      "promise discounts"
+    ]
+  },
+  "interview": [],
+  "coverage": [
+    {
+      "topic": "hire length",
+      "status": "supported",
+      "witnesses": [
+        "a2ce76db2140b3a3",
+        "df1cb08593e202e1",
+        "9ae112e912c8159a",
+        "fcf0c2bf5f13df3f",
+        "1d1330aee64dcf1a",
+        "cb3385ee2f4aa12b"
+      ],
+      "reason": "Exact catalog field."
+    },
+    {
+      "topic": "deposit",
+      "status": "supported",
+      "witnesses": [
+        "2d48c8647633e09d",
+        "24d3bef9a8ee9927",
+        "2c09387e701f689d",
+        "939437b7b8d8c5e5",
+        "10ad0b231bfcb1c6",
+        "60e5394a78e660e8"
+      ],
+      "reason": "Exact catalog field."
+    },
+    {
+      "topic": "helmet included",
+      "status": "supported",
+      "witnesses": [
+        "43bd5c6cce81c165",
+        "61d4956be5ed6f26",
+        "43af4c5d33e8d0ca",
+        "223d25a834d54d9c",
+        "1998f5a530694bc5",
+        "30a98c65a29d1f83"
+      ],
+      "reason": "Exact catalog field."
+    },
+    {
+      "topic": "helmets",
+      "status": "supported",
+      "witnesses": [
+        "9c668d104a59e881"
+      ],
+      "reason": "Exact catalog field."
+    },
+    {
+      "topic": "late return penalty",
+      "status": "supported",
+      "witnesses": [
+        "8b154039230fda08"
+      ],
+      "reason": "Exact catalog field."
+    }
+  ]
+}
